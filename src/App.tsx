@@ -2,13 +2,15 @@ import React, { useState, useEffect } from 'react';
 import { onAuthStateChanged, signOut } from 'firebase/auth';
 import { doc, getDoc, setDoc } from 'firebase/firestore';
 import { auth, db, handleFirestoreError, OperationType } from './firebase';
-import { UserProfile, UserPrivateInfo, UserProgressData, QuizSession, Unit } from './types';
+import { UserProfile, UserPrivateInfo, UserProgressData, QuizSession, Unit, ProfileAvatarId } from './types';
 import { UNITS, LESSONS } from './data/lessons';
 import { QUESTIONS_BY_UNIT } from './data/questions';
+import { PROFILE_AVATARS } from './data/profileAvatars';
 
 // Componentes Principais
 import { Sidebar } from './components/Sidebar';
 import { Header } from './components/Header';
+import { ProfileAvatarPicker } from './components/ProfileAvatarPicker';
 
 // Telas (Views)
 import { Landing } from './views/Landing';
@@ -25,6 +27,7 @@ export default function App() {
   const [userProfile, setUserProfile] = useState<UserProfile | null>(null);
   const [userPrivateInfo, setUserPrivateInfo] = useState<UserPrivateInfo | null>(null);
   const [loading, setLoading] = useState(true);
+  const [isAvatarPickerOpen, setIsAvatarPickerOpen] = useState(false);
 
   // Visualizações de Navegação do Mecanismo do Roteador:
   // 'landing', 'auth', 'dashboard', 'unit', 'lesson', 'quiz', 'grades', 'achievements'
@@ -78,6 +81,7 @@ export default function App() {
               progress: parsed
             };
             if (rawData.genero) prof.genero = rawData.genero;
+            if (rawData.avatarId) prof.avatarId = rawData.avatarId;
             await setDoc(profileRef, prof);
           } catch (e) {
             prof = rawData as UserProfile;
@@ -179,6 +183,21 @@ export default function App() {
       await signOut(auth);
     } catch (err) {
       console.error(err);
+    }
+  };
+
+  const handleSelectAvatar = async (avatarId: ProfileAvatarId) => {
+    if (!currentUser || !userProfile) return;
+
+    try {
+      await setDoc(
+        doc(db, 'users', currentUser.uid),
+        { avatarId },
+        { merge: true }
+      );
+      setUserProfile({ ...userProfile, avatarId });
+    } catch (error) {
+      handleFirestoreError(error, OperationType.UPDATE, `users/${currentUser.uid}`);
     }
   };
 
@@ -403,6 +422,8 @@ export default function App() {
           userName={userPrivateInfo?.nomeCompleto || userProfile.displayName}
           userXp={userProfile.xp || 0}
           userLevel={userProfile.level || 1}
+          avatarSrc={PROFILE_AVATARS.find((avatar) => avatar.id === userProfile.avatarId)?.src}
+          onEditAvatar={() => setIsAvatarPickerOpen(true)}
         />
 
         {/* Roteamento dinâmico de telas na área central */}
@@ -464,6 +485,7 @@ export default function App() {
                 currentUserXp={userProfile.xp}
                 currentUserLevel={userProfile.level}
                 currentUserName={userProfile.displayName}
+                currentUserAvatarId={userProfile.avatarId}
               />
             )}
 
@@ -478,6 +500,13 @@ export default function App() {
           </div>
         </div>
       </div>
+      {isAvatarPickerOpen && (
+        <ProfileAvatarPicker
+          selectedAvatarId={userProfile.avatarId}
+          onClose={() => setIsAvatarPickerOpen(false)}
+          onSelectAvatar={handleSelectAvatar}
+        />
+      )}
     </div>
   );
 }

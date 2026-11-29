@@ -1,13 +1,21 @@
 import React from 'react';
-import { Zap } from 'lucide-react';
+import { UserRound, Zap } from 'lucide-react';
 
 interface HeaderProps {
   userName: string;
   userXp: number;
   userLevel: number;
+  avatarSrc?: string;
+  onEditAvatar: () => void;
 }
 
-export const Header: React.FC<HeaderProps> = ({ userName, userXp, userLevel }) => {
+export const Header: React.FC<HeaderProps> = ({
+  userName,
+  userXp,
+  userLevel,
+  avatarSrc,
+  onEditAvatar,
+}) => {
   // Verificação simples para o primeiro nome
   const firstName = userName ? userName.split(' ')[0] : 'Estudante';
 
@@ -31,7 +39,7 @@ export const Header: React.FC<HeaderProps> = ({ userName, userXp, userLevel }) =
       {/* Rastreador de nível e XP */}
       <div className="flex items-center space-x-4">
         <div className="flex flex-col items-end">
-          <div className="flex items-center space-x-2">
+          <div className="flex items-center gap-2">
             <span className="text-xs font-bold text-[#00702c] font-mono flex items-center bg-green-50/80 px-2.5 py-1 rounded-lg border border-green-100">
               <Zap className="w-3.5 h-3.5 text-amber-500 mr-1 fill-amber-500" />
               {userXp} XP
@@ -40,10 +48,23 @@ export const Header: React.FC<HeaderProps> = ({ userName, userXp, userLevel }) =
             <span className="text-xs font-black text-slate-800 uppercase tracking-wider">
               Nível {userLevel}
             </span>
+            <button
+              type="button"
+              onClick={onEditAvatar}
+              aria-label="Escolher ícone de perfil"
+              title="Escolher ícone de perfil"
+              className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-full border-2 border-green-100 bg-green-50 text-[#00702c] transition-colors hover:border-emerald-400 hover:bg-emerald-50"
+            >
+              {avatarSrc ? (
+                <img src={avatarSrc} alt="" className="h-full w-full object-contain" />
+              ) : (
+                <UserRound className="h-5 w-5" />
+              )}
+            </button>
           </div>
 
           {/* Barra de progressão estilizada em tema claro */}
-          <div className="w-40 sm:w-48 h-2 bg-slate-100 rounded-full mt-1.5 overflow-hidden border border-slate-200/40">
+          <div className="w-full h-2 bg-slate-100 rounded-full mt-1.5 overflow-hidden border border-slate-200/40">
             <div
               className="h-full bg-gradient-to-r from-[#00702c] to-emerald-400 rounded-full transition-all duration-500 ease-out"
               style={{ width: `${progressPercent}%` }}

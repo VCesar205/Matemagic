@@ -21,6 +21,30 @@ export interface UserProgressData {
   unit4: UnitProgress;
 }
 
+export type ProfileAvatarId =
+  | 'abelha'
+  | 'aranha'
+  | 'arara'
+  | 'borboleta'
+  | 'crocodilo'
+  | 'jacutinga'
+  | 'joaninha'
+  | 'leao'
+  | 'onca'
+  | 'pantera'
+  | 'pavao'
+  | 'peixe'
+  | 'pinguim'
+  | 'rato'
+  | 'sucuri'
+  | 'tartaruga'
+  | 'tatu'
+  | 'tucano'
+  | 'urso-panda'
+  | 'urso-pardo'
+  | 'vaca'
+  | 'veado';
+
 export interface UserProfile {
   displayName: string;
   level: number;
@@ -28,6 +52,7 @@ export interface UserProfile {
   medalhas: string[];
   progress: UserProgressData; // Mapeamento nativo aninhado no Firestore
   genero?: string;
+  avatarId?: ProfileAvatarId;
 }
 
 export interface UserPrivateInfo {
@@ -45,6 +70,7 @@ export interface Lesson {
   sections: {
     title?: string;
     content: string[]; // Lista de parágrafos informativos
+    contentHtml?: string; // Conteúdo estático sanitizado importado das aulas
     image?: string; // Chave de imagem opcional
     highlight?: string; // Texto destacado em caixa opcional
   }[];
@@ -91,6 +117,7 @@ export interface LeaderboardEntry {
   level: number;
   xp: number;
   medalhas: string[];
+  avatarId?: ProfileAvatarId;
   isCurrentUser?: boolean;
 }
 

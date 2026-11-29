@@ -2,11 +2,13 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Lesson } from '../types';
 import { 
   ArrowLeft, BookOpen, ChevronLeft, ChevronRight, CheckCircle, Video, Sparkles,
-  Lock, Unlock, FileText, FileSpreadsheet, Trash2, UploadCloud, Download, ExternalLink, Link, Loader2
+  Lock, Unlock, FileText, FileSpreadsheet, Trash2, UploadCloud, Download, ExternalLink, Link, Loader2, FolderOpen
 } from 'lucide-react';
 import { collection, query, where, getDocs, doc, setDoc, deleteDoc } from 'firebase/firestore';
 import { db, handleFirestoreError, OperationType } from '../firebase';
 import { ComplementaryMaterial } from '../types';
+
+type LessonTab = 'video' | 'text' | 'materials';
 
 interface LessonViewProps {
   lesson: Lesson;
@@ -24,6 +26,7 @@ export const LessonView: React.FC<LessonViewProps> = ({
   onCompleteLesson
 }) => {
   const [activeSectionIdx, setActiveSectionIdx] = useState(0);
+  const [activeTab, setActiveTab] = useState<LessonTab>('video');
 
   const [materials, setMaterials] = useState<ComplementaryMaterial[]>([]);
   const [isLoadingMaterials, setIsLoadingMaterials] = useState(false);
@@ -84,6 +87,8 @@ export const LessonView: React.FC<LessonViewProps> = ({
 
   useEffect(() => {
     fetchMaterials();
+    setActiveSectionIdx(0);
+    setActiveTab(lesson.videoUrl ? 'video' : 'text');
     // Reseta campos do formulário para novo upload ao mudar de aula
     setNewMaterialTitle('');
     setNewMaterialUrl('');
@@ -314,12 +319,61 @@ export const LessonView: React.FC<LessonViewProps> = ({
         )}
       </div>
 
+      <nav
+        role="tablist"
+        aria-label="Conteúdo da aula"
+        className="flex flex-wrap gap-3"
+      >
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeTab === 'video'}
+          onClick={() => setActiveTab('video')}
+          className={`inline-flex items-center gap-2 rounded-xl border px-4 py-3 text-sm font-bold transition-colors ${
+            activeTab === 'video'
+              ? 'border-[#03ad3c] bg-[#03ad3c] text-white shadow-sm'
+              : 'border-slate-200 bg-white text-slate-600 hover:border-[#03ad3c] hover:text-[#00702c]'
+          }`}
+        >
+          <Video className="h-4 w-4" />
+          Videoaula
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeTab === 'text'}
+          onClick={() => setActiveTab('text')}
+          className={`inline-flex items-center gap-2 rounded-xl border px-4 py-3 text-sm font-bold transition-colors ${
+            activeTab === 'text'
+              ? 'border-[#03ad3c] bg-[#03ad3c] text-white shadow-sm'
+              : 'border-slate-200 bg-white text-slate-600 hover:border-[#03ad3c] hover:text-[#00702c]'
+          }`}
+        >
+          <BookOpen className="h-4 w-4" />
+          Texto da Aula
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeTab === 'materials'}
+          onClick={() => setActiveTab('materials')}
+          className={`inline-flex items-center gap-2 rounded-xl border px-4 py-3 text-sm font-bold transition-colors ${
+            activeTab === 'materials'
+              ? 'border-[#03ad3c] bg-[#03ad3c] text-white shadow-sm'
+              : 'border-slate-200 bg-white text-slate-600 hover:border-[#03ad3c] hover:text-[#00702c]'
+          }`}
+        >
+          <FolderOpen className="h-4 w-4" />
+          Materiais de Apoio
+        </button>
+      </nav>
+
       {/* Seção de vídeo aula */}
-      {lesson.videoUrl && (
+      {activeTab === 'video' && lesson.videoUrl && (
         <div className="bg-white border border-slate-100 rounded-3xl p-6 shadow-sm">
           <h3 className="text-sm font-bold text-slate-900 mb-4 flex items-center">
             <Video className="w-4.5 h-4.5 text-[#03ad3c] mr-2" />
-            Vídeo Aula Explicativa Recomendada
+            Videoaula
           </h3>
           <div className="aspect-video w-full rounded-2xl overflow-hidden border border-slate-100 shadow-inner">
             <iframe
@@ -336,6 +390,7 @@ export const LessonView: React.FC<LessonViewProps> = ({
       )}
 
       {/* Seção de Materiais Complementares */}
+      {activeTab === 'materials' && (
       <div className="bg-white border border-slate-100 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-slate-100 pb-4 gap-4">
           <div className="flex items-center space-x-3">
@@ -633,13 +688,15 @@ export const LessonView: React.FC<LessonViewProps> = ({
           </div>
         )}
       </div>
+      )}
 
       {/* Conteúdo Teórico de Estudo com Paginação */}
+      {activeTab === 'text' && (
       <div className="bg-white border border-slate-100 rounded-3xl p-6 sm:p-8 space-y-6 shadow-sm min-h-[350px] flex flex-col justify-between">
         <div className="space-y-6">
           <div className="flex justify-between items-center border-b border-slate-100 pb-4">
             <h4 id="lesson-section-headline" className="text-base font-extrabold text-slate-900">
-              {currentSection.title || 'Resumos Teóricos'}
+              {currentSection.title || 'Texto da Aula'}
             </h4>
             <span className="text-[10px] text-slate-400 font-mono tracking-widest uppercase">
               Seção {activeSectionIdx + 1} de {sectionsCount}
@@ -647,10 +704,18 @@ export const LessonView: React.FC<LessonViewProps> = ({
           </div>
 
           {/* Parágrafos explicativos da trilha teórica */}
-          <div id="lesson-text-body" className="space-y-4 text-slate-600 text-sm leading-relaxed font-sans">
-            {currentSection.content.map((para, i) => (
-              <p key={i}>{para}</p>
-            ))}
+          <div
+            id="lesson-text-body"
+            className="space-y-4 text-slate-600 text-sm leading-relaxed font-sans"
+          >
+            {currentSection.contentHtml ? (
+              <div
+                className="lesson-rich-content"
+                dangerouslySetInnerHTML={{ __html: currentSection.contentHtml }}
+              />
+            ) : (
+              currentSection.content.map((para, i) => <p key={i}>{para}</p>)
+            )}
           </div>
 
           {/* Card de destaque pedagógico opcional */}
@@ -696,6 +761,7 @@ export const LessonView: React.FC<LessonViewProps> = ({
           )}
         </div>
       </div>
+      )}
     </div>
   );
 };

@@ -1,16 +1,18 @@
 import React, { useState, useEffect } from 'react';
-import { UserProgressData, LeaderboardEntry } from '../types';
+import { UserProgressData, LeaderboardEntry, ProfileAvatarId } from '../types';
 import { UNITS } from '../data/lessons';
 import { QUESTIONS_BY_UNIT } from '../data/questions';
+import { PROFILE_AVATARS } from '../data/profileAvatars';
 import { db, auth } from '../firebase';
 import { collection, getDocs, query, orderBy, limit } from 'firebase/firestore';
-import { Trophy, Bookmark, CheckCircle, Clock } from 'lucide-react';
+import { Trophy, Bookmark, CheckCircle, Clock, UserRound } from 'lucide-react';
 
 interface GradesViewProps {
   progress: UserProgressData;
   currentUserXp: number;
   currentUserLevel: number;
   currentUserName: string;
+  currentUserAvatarId?: ProfileAvatarId;
 }
 
 export const GradesView: React.FC<GradesViewProps> = ({
@@ -18,6 +20,7 @@ export const GradesView: React.FC<GradesViewProps> = ({
   currentUserXp,
   currentUserLevel,
   currentUserName,
+  currentUserAvatarId,
 }) => {
   const [selectedUnitId, setSelectedUnitId] = useState('unit1');
   const [leaderboard, setLeaderboard] = useState<LeaderboardEntry[]>([]);
@@ -46,6 +49,7 @@ export const GradesView: React.FC<GradesViewProps> = ({
             level: data.level || 1,
             xp: data.xp || 0,
             medalhas: data.medalhas || [],
+            avatarId: data.avatarId,
             isCurrentUser: isMe,
           });
         });
@@ -58,6 +62,7 @@ export const GradesView: React.FC<GradesViewProps> = ({
             level: currentUserLevel,
             xp: currentUserXp,
             medalhas: ['iniciante'],
+            avatarId: currentUserAvatarId,
             isCurrentUser: true,
           });
         }
@@ -70,7 +75,7 @@ export const GradesView: React.FC<GradesViewProps> = ({
         console.warn('Leaderboard fetch warning (permissions/indices config):', err);
         // Fallback suave mostrando apenas o usuário conectado real
         const fallbackList: LeaderboardEntry[] = [
-          { userId: auth.currentUser?.uid || 'curr', displayName: currentUserName || 'Seu Nome', level: currentUserLevel, xp: currentUserXp, medalhas: [], isCurrentUser: true }
+          { userId: auth.currentUser?.uid || 'curr', displayName: currentUserName || 'Seu Nome', level: currentUserLevel, xp: currentUserXp, medalhas: [], avatarId: currentUserAvatarId, isCurrentUser: true }
         ];
         setLeaderboard(fallbackList);
       } finally {
@@ -79,7 +84,7 @@ export const GradesView: React.FC<GradesViewProps> = ({
     };
 
     fetchLeaderboard();
-  }, [currentUserXp, currentUserLevel, currentUserName]);
+  }, [currentUserXp, currentUserLevel, currentUserName, currentUserAvatarId]);
 
   const selectedUnit = UNITS.find((u) => u.id === selectedUnitId) || UNITS[0];
   const unitProgress = progress[selectedUnitId as keyof UserProgressData] || {
@@ -291,6 +296,18 @@ export const GradesView: React.FC<GradesViewProps> = ({
                       <span className={`w-6 text-center font-mono text-xs ${getMedalStyle(idx)}`}>
                         #{idx + 1}
                       </span>
+                      {(() => {
+                        const avatarSrc = PROFILE_AVATARS.find((avatar) => avatar.id === player.avatarId)?.src;
+                        return (
+                          <span className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full border border-green-100 bg-green-50 text-[#00702c]">
+                            {avatarSrc ? (
+                              <img src={avatarSrc} alt="" className="h-full w-full object-contain" />
+                            ) : (
+                              <UserRound className="h-4 w-4" />
+                            )}
+                          </span>
+                        );
+                      })()}
                       {/* Nome do estudante */}
                       <span className="text-sm truncate font-medium">{player.displayName}</span>
                     </div>

@@ -1,7 +1,7 @@
 import React from 'react';
 import { UNITS } from '../data/lessons';
 import { UserProgressData } from '../types';
-import { ChevronRight, BookOpen, Trophy } from 'lucide-react';
+import { ChevronRight, BookOpen, Trophy, Lock } from 'lucide-react';
 
 interface DashboardProps {
   progress: UserProgressData;
@@ -42,6 +42,19 @@ export const Dashboard: React.FC<DashboardProps> = ({ progress, onSelectUnit }) 
     };
   };
 
+  const isUnitComplete = (unitId: string) => {
+    const unit = UNITS.find((item) => item.id === unitId);
+    const unitProgress = progress[unitId as keyof UserProgressData];
+
+    return Boolean(
+      unit &&
+      unitProgress &&
+      unit.topics.every((topic) => unitProgress.exercisesCompleted?.includes(topic.id)) &&
+      unitProgress.simulado1Completed &&
+      unitProgress.simulado2Completed
+    );
+  };
+
   return (
     <div className="space-y-8 animate-fade-in text-slate-800">
       {/* Banner visual institucional */}
@@ -59,16 +72,34 @@ export const Dashboard: React.FC<DashboardProps> = ({ progress, onSelectUnit }) 
 
       {/* Grade de exibição dos módulos (unidades) */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pb-12">
-        {UNITS.map((unit) => {
+        {UNITS.map((unit, index) => {
           const mathChar = MATH_NOTATIONS[unit.id] || '±';
           const { percentage, completedCount, totalItems, lessonsCount } = getUnitProgressMetrics(unit.id);
+          const previousUnit = UNITS[index - 1];
+          const isLocked = Boolean(previousUnit && !isUnitComplete(previousUnit.id));
+          const isComplete = isUnitComplete(unit.id);
 
           return (
             <div
               key={unit.id}
               id={`unit-card-${unit.id}`}
-              onClick={() => onSelectUnit(unit.id)}
-              className="bg-white border border-slate-100/90 hover:border-slate-200 hover:shadow-lg rounded-3xl p-8 pb-20 transition-all duration-300 flex flex-col justify-between group cursor-pointer relative"
+              role="button"
+              tabIndex={0}
+              aria-disabled={isLocked}
+              onClick={() => {
+                if (!isLocked) onSelectUnit(unit.id);
+              }}
+              onKeyDown={(event) => {
+                if (!isLocked && (event.key === 'Enter' || event.key === ' ')) {
+                  event.preventDefault();
+                  onSelectUnit(unit.id);
+                }
+              }}
+              className={`bg-white border border-slate-100/90 rounded-3xl p-8 pb-20 transition-all duration-300 flex flex-col justify-between relative ${
+                isLocked
+                  ? 'cursor-not-allowed opacity-75'
+                  : 'hover:border-slate-200 hover:shadow-lg group cursor-pointer'
+              }`}
             >
               <div>
                 {/* Símbolo de notação matemática correspondente ao design */}
@@ -104,16 +135,30 @@ export const Dashboard: React.FC<DashboardProps> = ({ progress, onSelectUnit }) 
                     </span>
                     <span className="flex items-center">
                       <Trophy className="w-3.5 h-3.5 mr-1 text-amber-500" />
-                      {percentage === 100 ? 'Unidade concluída' : 'Em andamento'}
+                      {isComplete ? 'Unidade concluída' : 'Em andamento'}
                     </span>
                   </div>
                 </div>
+                {isLocked && (
+                  <p className="mt-4 flex items-center gap-1.5 text-xs font-semibold text-slate-500">
+                    <Lock className="h-3.5 w-3.5 shrink-0" />
+                    Conclua todos os tópicos e simulados de {previousUnit?.title} para desbloquear.
+                  </p>
+                )}
               </div>
 
               {/* Botão circular verde preciso de navegação no canto inferior direito */}
               <div className="absolute bottom-6 right-8">
-                <div className="w-11 h-11 rounded-full bg-[#00702c] group-hover:bg-[#005a23] text-white flex items-center justify-center transition-all duration-250 shadow-md shadow-green-900/10 scale-100 group-hover:scale-105">
-                  <ChevronRight className="w-5 h-5 stroke-[2.5px] text-white" />
+                <div className={`w-11 h-11 rounded-full flex items-center justify-center transition-all duration-250 ${
+                  isLocked
+                    ? 'bg-slate-200 text-slate-500'
+                    : 'bg-[#00702c] group-hover:bg-[#005a23] text-white shadow-md shadow-green-900/10 scale-100 group-hover:scale-105'
+                }`}>
+                  {isLocked ? (
+                    <Lock className="w-4 h-4" />
+                  ) : (
+                    <ChevronRight className="w-5 h-5 stroke-[2.5px] text-white" />
+                  )}
                 </div>
               </div>
             </div>

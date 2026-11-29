@@ -28,6 +28,34 @@
         "genero": {
           "type": "string",
           "description": "User's self-declared gender identity"
+        },
+        "avatarId": {
+          "type": "string",
+          "description": "ID of the profile avatar selected by the user",
+          "enum": [
+            "abelha",
+            "aranha",
+            "arara",
+            "borboleta",
+            "crocodilo",
+            "jacutinga",
+            "joaninha",
+            "leao",
+            "onca",
+            "pantera",
+            "pavao",
+            "peixe",
+            "pinguim",
+            "rato",
+            "sucuri",
+            "tartaruga",
+            "tatu",
+            "tucano",
+            "urso-panda",
+            "urso-pardo",
+            "vaca",
+            "veado"
+          ]
         }
       },
       "required": ["displayName", "level", "xp", "medalhas", "progress"]
