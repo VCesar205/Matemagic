@@ -6,6 +6,7 @@ import { UserProfile, UserPrivateInfo, UserProgressData, QuizSession, Unit, Prof
 import { UNITS, LESSONS } from './data/lessons';
 import { QUESTIONS_BY_UNIT } from './data/questions';
 import { PROFILE_AVATARS } from './data/profileAvatars';
+import { getAssessmentAvailability, MAX_ASSESSMENT_ATTEMPTS } from './utils/assessmentRules';
 
 // Componentes Principais
 import { Sidebar } from './components/Sidebar';
@@ -276,6 +277,10 @@ export default function App() {
         unitProgress.simulado2Completed = true;
         unitProgress.simulado2Score = score;
       } else if (type === 'avaliacao') {
+        if ((unitProgress.avaliacaoAttempts || 0) >= MAX_ASSESSMENT_ATTEMPTS) {
+          setActiveView('unit');
+          return;
+        }
         unitProgress.avaliacaoCompleted = true;
         unitProgress.avaliacaoScore = score;
         unitProgress.avaliacaoAttempts = (unitProgress.avaliacaoAttempts || 0) + 1;
@@ -324,6 +329,14 @@ export default function App() {
 
     // Busca o banco de questões correspondente
     const unitMap = QUESTIONS_BY_UNIT[selectedUnitId] || QUESTIONS_BY_UNIT['unit1'];
+    if (type === 'avaliacao') {
+      const progress = userProfile?.progress?.[selectedUnitId as keyof UserProgressData];
+      if (!progress) return;
+
+      const availability = getAssessmentAvailability(progress, unitMap.avaliacao?.length || 0);
+      if (!availability.canStart) return;
+    }
+
     let listQuestions = unitMap.exercises;
 
     if (type === 'exercise' && topicId) {

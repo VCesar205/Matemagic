@@ -1,7 +1,12 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Unit, UnitProgress } from '../types';
 import { ArrowLeft, BookOpen, Lock, CheckCircle2, AlertTriangle, Play, HelpCircle, FileText } from 'lucide-react';
 import { QUESTIONS_BY_UNIT } from '../data/questions';
+import {
+  ASSESSMENT_RETRY_DELAY_MS,
+  getAssessmentAvailability,
+  MAX_ASSESSMENT_ATTEMPTS
+} from '../utils/assessmentRules';
 
 interface UnitViewProps {
   unit: Unit;
@@ -18,6 +23,8 @@ export const UnitView: React.FC<UnitViewProps> = ({
   onStudyLesson,
   onTakeQuiz
 }) => {
+  const [countdownNow, setCountdownNow] = useState(Date.now());
+
   // 1. Verifica se todos os exercícios dos capítulos foram concluídos
   const completedTopicsCount = unitProgress.exercisesCompleted?.length || 0;
   const totalTopicsCount = unit.topics.length;
@@ -40,27 +47,25 @@ export const UnitView: React.FC<UnitViewProps> = ({
     return normalized.toFixed(1);
   };
 
-  const attemptsCount = unitProgress.avaliacaoAttempts || 0;
   const avaliacaoTotalQuestions = QUESTIONS_BY_UNIT[unit.id]?.avaliacao?.length || 2;
-  const isAvaliacaoApproved = unitProgress.avaliacaoCompleted && ((unitProgress.avaliacaoScore / avaliacaoTotalQuestions) * 10) >= 7.5; // Aprovado se nota normalizada >= 7.5
-  const hasRemainingAttempts = attemptsCount < 2;
+  const assessment = getAssessmentAvailability(unitProgress, avaliacaoTotalQuestions, countdownNow);
+  const { attemptsCount, isApproved: isAvaliacaoApproved, isFinalized, isCoolingDown } = assessment;
+  const hasRemainingAttempts = attemptsCount < MAX_ASSESSMENT_ATTEMPTS;
+  const countdownHours = Math.floor(assessment.cooldownRemainingMs / (60 * 60 * 1000));
+  const countdownMinutes = Math.floor((assessment.cooldownRemainingMs % (60 * 60 * 1000)) / (60 * 1000));
+  const countdownSeconds = Math.floor((assessment.cooldownRemainingMs % (60 * 1000)) / 1000);
+  const cooldownProgress = (assessment.cooldownRemainingMs / ASSESSMENT_RETRY_DELAY_MS) * 100;
 
-  // Cálculo do tempo de carência de 24 horas
-  let cooldownHrsRemaining = 0;
-  let worksOnCooldown = false;
-  if (unitProgress.avaliacaoLastAttempt) {
-    const lastTime = new Date(unitProgress.avaliacaoLastAttempt).getTime();
-    const now = Date.now();
-    const diffMs = now - lastTime;
-    const hrsDiff = diffMs / (1000 * 60 * 60);
-    if (hrsDiff < 24) {
-      cooldownHrsRemaining = Math.ceil(24 - hrsDiff);
-      worksOnCooldown = true;
-    }
-  }
+  useEffect(() => {
+    setCountdownNow(Date.now());
+    if (!isCoolingDown || isAvaliacaoLocked) return;
 
-  // Lógica de desbloqueio da Prova Substitutiva de Recuperação: Ativada se a avaliação principal falhar e não restarem mais tentativas válidas
-  const isSubstitutaUnlocked = unitProgress.avaliacaoCompleted && !isAvaliacaoApproved && !hasRemainingAttempts;
+    const timerId = window.setInterval(() => setCountdownNow(Date.now()), 1000);
+    return () => window.clearInterval(timerId);
+  }, [assessment.cooldownUntil, isAvaliacaoLocked, isCoolingDown]);
+
+  // A avaliação substituta é liberada quando as duas tentativas regulares terminam sem aprovação.
+  const isSubstitutaUnlocked = unitProgress.avaliacaoCompleted && !isAvaliacaoApproved && isFinalized;
 
   return (
     <div className="space-y-8 animate-fade-in pb-16 text-slate-800">
@@ -274,19 +279,20 @@ export const UnitView: React.FC<UnitViewProps> = ({
                   <div>
                     <h4 className="text-sm font-bold text-slate-900 flex items-center">
                       Avaliação Regular
+                      {isFinalized && <span className="ml-1 font-semibold text-slate-500">(Finalizada)</span>}
                       {isAvaliacaoApproved && (
                         <CheckCircle2 className="w-4 h-4 ml-1.5 text-emerald-600" />
                       )}
                     </h4>
                     <p className="text-[11px] text-slate-500 mt-0.5">
                       {isAvaliacaoApproved
-                        ? `Aprovado! Nota: ${getExamScoreFormatted('avaliacao', unitProgress.avaliacaoScore)}/10`
-                        : unitProgress.avaliacaoCompleted && !hasRemainingAttempts
-                        ? `Nota Insuficiente (${getExamScoreFormatted('avaliacao', unitProgress.avaliacaoScore)}). Esgotada.`
+                        ? `Aprovado! Nota: ${getExamScoreFormatted('avaliacao', unitProgress.avaliacaoScore)}/10${isFinalized ? ' Avaliação finalizada.' : ''}`
+                        : isFinalized
+                        ? `Avaliação finalizada. Nota: ${getExamScoreFormatted('avaliacao', unitProgress.avaliacaoScore)}/10`
                         : 'Prova final do módulo escolar.'}
                     </p>
                   </div>
-                  {isAvaliacaoLocked ? (
+                  {isAvaliacaoLocked || isFinalized ? (
                     <Lock className="w-4 h-4 text-slate-400" />
                   ) : null}
                 </div>
@@ -303,22 +309,57 @@ export const UnitView: React.FC<UnitViewProps> = ({
                       <span className="text-emerald-600 font-bold text-center pt-1 font-sans">
                         Módulo Concluído com Aprovação!
                       </span>
-                    ) : worksOnCooldown ? (
-                      <div className="bg-red-50 border border-red-100 text-red-700 p-2.5 rounded-xl flex items-center space-x-1.5 mt-1 font-sans">
-                        <AlertTriangle className="w-4 h-4 shrink-0 text-red-500" />
-                        <span className="leading-tight">Nota insuficiente. Nova tentativa liberada em {cooldownHrsRemaining}h.</span>
-                      </div>
-                    ) : hasRemainingAttempts ? (
-                      <button
-                        id="btn-take-avaliacao"
-                        onClick={() => onTakeQuiz('avaliacao')}
-                        className="w-full py-2.5 bg-[#00702c] hover:bg-[#005a23] text-white font-extrabold rounded-lg text-center cursor-pointer shadow-sm"
+                    ) : isFinalized ? (
+                      <span className="text-red-600 text-center pt-1 font-bold font-sans">
+                        Limite de 2 tentativas atingido. Avaliação finalizada.
+                      </span>
+                    ) : isCoolingDown ? (
+                      <div
+                        role="status"
+                        aria-live="polite"
+                        className="bg-red-50 border border-red-100 text-red-700 p-3 rounded-xl space-y-2 mt-1 font-sans"
                       >
-                        {attemptsCount === 1 ? 'Iniciar Última Tentativa' : 'Iniciar Prova Principal'}
-                      </button>
+                        <div className="flex items-start space-x-1.5">
+                          <AlertTriangle className="w-4 h-4 shrink-0 text-red-500 mt-0.5" />
+                          <span className="leading-tight">
+                            Nota menor ou igual a 4. Última tentativa disponível em{' '}
+                            <strong>
+                              {countdownHours}h {String(countdownMinutes).padStart(2, '0')}m {String(countdownSeconds).padStart(2, '0')}s
+                            </strong>
+                          </span>
+                        </div>
+                        <div
+                          role="progressbar"
+                          aria-label="Tempo restante para liberar a última tentativa"
+                          aria-valuemin={0}
+                          aria-valuemax={100}
+                          aria-valuenow={Math.ceil(cooldownProgress)}
+                          className="h-1.5 overflow-hidden rounded-full bg-red-100"
+                        >
+                          <div
+                            className="h-full rounded-full bg-red-500 transition-[width] duration-1000"
+                            style={{ width: `${cooldownProgress}%` }}
+                          />
+                        </div>
+                      </div>
+                    ) : assessment.canStart && hasRemainingAttempts ? (
+                      <div className="space-y-2">
+                        {attemptsCount === 1 && (
+                          <span role="status" className="block text-center text-emerald-700 font-bold font-sans">
+                            Última tentativa disponível!
+                          </span>
+                        )}
+                        <button
+                          id="btn-take-avaliacao"
+                          onClick={() => onTakeQuiz('avaliacao')}
+                          className="w-full py-2.5 bg-[#00702c] hover:bg-[#005a23] text-white font-extrabold rounded-lg text-center cursor-pointer shadow-sm"
+                        >
+                          {attemptsCount === 1 ? 'Iniciar Última Tentativa' : 'Iniciar Prova Principal'}
+                        </button>
+                      </div>
                     ) : (
                       <span className="text-red-500 text-center pt-1 font-bold font-sans">
-                        Tentativas esgotadas. Faça a Recuperação!
+                        A avaliação não está disponível.
                       </span>
                     )}
                   </div>

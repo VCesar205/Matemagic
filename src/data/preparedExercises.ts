@@ -36,7 +36,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "Padaria."
         ],
         "correctIndex": 4,
-        "explanation": "Dividindo a distância total pela extensão da pista: 4125 / 500 = 8 voltas completas e sobra um resto de 125 metros. Como a pista tem 500m, 125m equivale exatamente a 1/4 de volta (ou 2/8). Caminhando no sentido anti-horário, 1/4 de volta a deixa exatamente em frente à Padaria.",
+        "explanation": "Dividindo a distância total pela extensão da pista: 4125 / 500 = 8 voltas completas e sobra um resto de 125 metros. Como a pista tem 500 m, 125 m equivale exatamente a 1/4 de volta (ou 2/8). Caminhando no sentido anti-horário, 1/4 de volta a deixa exatamente em frente à Padaria.",
         "contentHtml": "<strong>Questão 2 (ENEM/PPL ADAPTADA)</strong><br><br>\n                    Camile gosta de caminhar em uma calçada em torno de uma praça circular que possui 500 metros de extensão, localizada perto de casa. A praça, bem como alguns locais ao seu redor e o ponto de onde inicia a caminhada, estão representados na figura:<br>\n                    <img src=\"/imagens/praca.png\" alt=\"Esquema da Praça Circular\" class=\"img-center\"><br>\n                    Em uma tarde, Camile caminhou 4 125 metros, no sentido anti-horário, e parou. Qual dos locais indicados na figura é o mais próximo de sua parada?",
         "optionsHtml": [
           "Centro cultural.",
@@ -45,7 +45,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "Ponto de partida.",
           "Padaria."
         ],
-        "explanationHtml": "Dividindo a distância total pela extensão da pista: 4125 / 500 = 8 voltas completas e sobra um resto de 125 metros. Como a pista tem 500m, 125m equivale exatamente a 1/4 de volta (ou 2/8). Caminhando no sentido anti-horário, 1/4 de volta a deixa exatamente em frente à Padaria."
+        "explanationHtml": "Dividindo a distância total pela extensão da pista: 4125 / 500 = 8 voltas completas e sobra um resto de 125 metros. Como a pista tem 500 m, 125 m equivale exatamente a 1/4 de volta (ou 2/8). Caminhando no sentido anti-horário, 1/4 de volta a deixa exatamente em frente à Padaria."
       },
       {
         "id": "u1_t1_q3",
@@ -58,7 +58,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "R$ 22,52."
         ],
         "correctIndex": 2,
-        "explanation": "O novo consumo é de 34 m³. O cálculo detalhado fica: Primeiros 10 m³ = R$ 5,50 (tarifa mínima). Próximos 10 m³ (faixa 11 a 20) = 10 x 0,85 = R$ 8,50. Próximos 10 m³ (faixa 21 a 30) = 10 x 2,13 = R$ 21,30. Restante de 4 m³ (faixa 31 a 50) = 4 x 2,13 = R$ 8,52. Somando tudo: 5,50 + 8,50 + 21,30 + 8,52 = R$ 43,82.",
+        "explanation": "O novo consumo é de 34 m³. O cálculo detalhado fica: primeiros 10 m³ = R$ 5,50 (tarifa mínima). Próximos 10 m³ (faixa 11 a 20) = 10 × 0,85 = R$ 8,50. Próximos 10 m³ (faixa 21 a 30) = 10 × 2,13 = R$ 21,30. Restante de 4 m³ (faixa 31 a 50) = 4 × 2,13 = R$ 8,52. Somando tudo: 5,50 + 8,50 + 21,30 + 8,52 = R$ 43,82.",
         "contentHtml": "<strong>Questão 3 (ENEM ADAPTADA)</strong><br><br>\n                    No quadro a seguir, encontra-se a conta de água de uma mesma residência. Além do valor a pagar, a descrição mostra como calculá-lo, em função do consumo de água (em m³). Observe que, na conta de água, existe uma tarifa mínima e diferentes faixas de tarifação.<br><br>\n                    <div style=\"text-align: center; font-weight: bold; margin-bottom: 5px;\">Companhia de Saneamento</div>\n                    <div style=\"text-align: center; font-weight: bold; margin-bottom: 10px; font-size: 0.9rem;\">TARIFAS DE ÁGUA /m³</div>\n                    <table style=\"width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem;\">\n                        <thead>\n                            <tr style=\"background-color: #ecffeb; color: #03ad3c; border-bottom: 2px solid #e5e7eb;\">\n                                <th style=\"padding: 10px; text-align: left;\">Faixas de consumo</th>\n                                <th style=\"padding: 10px; text-align: center;\">Tarifa</th>\n                                <th style=\"padding: 10px; text-align: center;\">Consumo</th>\n                                <th style=\"padding: 10px; text-align: center;\">Valor -</th>\n                            </tr>\n                        </thead>\n                        <tbody>\n                            <tr style=\"border-bottom: 1px solid #edf2f7;\"><td style=\"padding: 10px;\">até 10</td><td style=\"padding: 10px; text-align: center;\">5,50</td><td style=\"padding: 10px; text-align: center;\">tarifa mínima</td><td style=\"padding: 10px; text-align: center;\">5,50</td></tr>\n                            <tr style=\"border-bottom: 1px solid #edf2f7;\"><td style=\"padding: 10px;\">11 a 20</td><td style=\"padding: 10px; text-align: center;\">0,85</td><td style=\"padding: 10px; text-align: center;\">7</td><td style=\"padding: 10px; text-align: center;\">5,95</td></tr>\n                            <tr style=\"border-bottom: 1px solid #edf2f7;\"><td style=\"padding: 10px;\">21 a 30</td><td style=\"padding: 10px; text-align: center;\">2,13</td><td style=\"padding: 10px; text-align: center;\">-</td><td style=\"padding: 10px; text-align: center;\">-</td></tr>\n                            <tr style=\"border-bottom: 1px solid #edf2f7;\"><td style=\"padding: 10px;\">31 a 50</td><td style=\"padding: 10px; text-align: center;\">2,13</td><td style=\"padding: 10px; text-align: center;\">-</td><td style=\"padding: 10px; text-align: center;\">-</td></tr>\n                            <tr style=\"border-bottom: 1px solid #edf2f7;\"><td style=\"padding: 10px;\">acima de 50</td><td style=\"padding: 10px; text-align: center;\">2,36</td><td style=\"padding: 10px; text-align: center;\">-</td><td style=\"padding: 10px; text-align: center;\">-</td></tr>\n                        </tbody>\n                    </table>\n                    Supondo que o consumo d'água duplique, o novo valor da conta será de",
         "optionsHtml": [
           "R$ 22,90.",
@@ -67,7 +67,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "R$ 17,40.",
           "R$ 22,52."
         ],
-        "explanationHtml": "O novo consumo é de 34 m³. O cálculo detalhado fica: Primeiros 10 m³ = R$ 5,50 (tarifa mínima). Próximos 10 m³ (faixa 11 a 20) = 10 x 0,85 = R$ 8,50. Próximos 10 m³ (faixa 21 a 30) = 10 x 2,13 = R$ 21,30. Restante de 4 m³ (faixa 31 a 50) = 4 x 2,13 = R$ 8,52. Somando tudo: 5,50 + 8,50 + 21,30 + 8,52 = R$ 43,82."
+        "explanationHtml": "O novo consumo é de 34 m³. O cálculo detalhado fica: primeiros 10 m³ = R$ 5,50 (tarifa mínima). Próximos 10 m³ (faixa 11 a 20) = 10 × 0,85 = R$ 8,50. Próximos 10 m³ (faixa 21 a 30) = 10 × 2,13 = R$ 21,30. Restante de 4 m³ (faixa 31 a 50) = 4 × 2,13 = R$ 8,52. Somando tudo: 5,50 + 8,50 + 21,30 + 8,52 = R$ 43,82."
       },
       {
         "id": "u1_t1_q4",
@@ -79,8 +79,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "B é eleito com 70 pontos.",
           "C é eleito com 68 pontos."
         ],
-        "correctIndex": 1,
-        "explanation": "Calculando a pontuação de A: 1º lugar: (10 + 4) x 3 = 42 pontos. 2º lugar: (2 + 3) x 2 = 10 pontos. 3º lugar: (7 + 7) x 1 = 14 pontos. Total de A = 42 + 10 + 14 = 68 pontos. Fazendo o mesmo para os outros, nota-se que A vence a disputa.",
+        "correctIndex": 2,
+        "explanation": "Calculando as pontuações: Candidato A = (10 + 4) × 3 + (2 + 3) × 2 + (7 + 7) × 1 = 42 + 10 + 14 = 66 pontos. Candidato B = (2 + 7) × 3 + (10 + 7) × 2 + (4 + 3) × 1 = 27 + 34 + 7 = 68 pontos. Candidato C = (3 + 7) × 3 + (4 + 2) × 2 + (10 + 7) × 1 = 30 + 12 + 17 = 59 pontos. Portanto, B é eleito com 68 pontos.",
         "contentHtml": "<strong>Questão 4 (ENEM)</strong><br><br>\n                    Imagine uma eleição envolvendo 3 candidatos, A, B, C e 33 eleitores (votantes). Cada eleitor vota fazendo uma ordenação dos três candidatos. Os resultados são os seguintes:<br><br>\n                    <table style=\"width: 100%; border-collapse: collapse; margin-bottom: 15px; font-size: 0.95rem;\">\n                        <thead>\n                            <tr style=\"background-color: #ecffeb; color: #03ad3c; border-bottom: 2px solid #e5e7eb;\">\n                                <th style=\"padding: 10px; text-align: left;\">ORDENAÇÃO</th>\n                                <th style=\"padding: 10px; text-align: center;\">Nº DE VOTANTES</th>\n                            </tr>\n                        </thead>\n                        <tbody>\n                            <tr style=\"border-bottom: 1px solid #edf2f7;\"><td style=\"padding: 10px;\">ABC</td><td style=\"padding: 10px; text-align: center;\">10</td></tr>\n                            <tr style=\"border-bottom: 1px solid #edf2f7;\"><td style=\"padding: 10px;\">ACB</td><td style=\"padding: 10px; text-align: center;\">04</td></tr>\n                            <tr style=\"border-bottom: 1px solid #edf2f7;\"><td style=\"padding: 10px;\">BAC</td><td style=\"padding: 10px; text-align: center;\">02</td></tr>\n                            <tr style=\"border-bottom: 1px solid #edf2f7;\"><td style=\"padding: 10px;\">BCA</td><td style=\"padding: 10px; text-align: center;\">07</td></tr>\n                            <tr style=\"border-bottom: 1px solid #edf2f7;\"><td style=\"padding: 10px;\">CAB</td><td style=\"padding: 10px; text-align: center;\">03</td></tr>\n                            <tr style=\"border-bottom: 1px solid #edf2f7;\"><td style=\"padding: 10px;\">CBA</td><td style=\"padding: 10px; text-align: center;\">07</td></tr>\n                            <tr style=\"background-color: #f8fafc; font-weight: bold;\"><td style=\"padding: 10px;\">Total de Votantes</td><td style=\"padding: 10px; text-align: center;\">33</td></tr>\n                        </tbody>\n                    </table>\n                    A primeira linha do quadro descreve que 10 eleitores escolheram A em 1º lugar, B em 2º lugar, C em 3º lugar e assim por diante. Considere o sistema de eleição no qual cada candidato ganha 3 pontos quando for escolhido em 1º lugar, 2 pontos quando for escolhido em 2º lugar e 1 ponto se for escolhido em 3º lugar. O candidato que acumular mais pontos é eleito.<br><br>\n                    Neste caso,",
         "optionsHtml": [
           "A é eleito com 66 pontos.",
@@ -89,11 +89,11 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "B é eleito com 70 pontos.",
           "C é eleito com 68 pontos."
         ],
-        "explanationHtml": "Calculando a pontuação de A: 1º lugar: (10 + 4) x 3 = 42 pontos. 2º lugar: (2 + 3) x 2 = 10 pontos. 3º lugar: (7 + 7) x 1 = 14 pontos. Total de A = 42 + 10 + 14 = 68 pontos. Fazendo o mesmo para os outros, nota-se que A vence a disputa."
+        "explanationHtml": "Calculando as pontuações: Candidato A = (10 + 4) × 3 + (2 + 3) × 2 + (7 + 7) × 1 = 42 + 10 + 14 = 66 pontos. Candidato B = (2 + 7) × 3 + (10 + 7) × 2 + (4 + 3) × 1 = 27 + 34 + 7 = 68 pontos. Candidato C = (3 + 7) × 3 + (4 + 2) × 2 + (10 + 7) × 1 = 30 + 12 + 17 = 59 pontos. Portanto, B é eleito com 68 pontos."
       },
       {
         "id": "u1_t1_q5",
-        "text": "Questão 5 (INÉDITA) Economia global pode estagnar Se a economia de um país cresce, em geral isso representa mais riqueza e mais empregos. Isso é medido a partir da análise de variações no Produto Interno Bruto, ou nos valores de serviços e bens produtos, em geral no período de um trimestre ou de um ano. Em razão do surto de coronavírus, a economia global pode crescer na taxa mais baixa desde 2009, segundo a Organização para a Cooperação e Desenvolvimento Econômico (OCDE), conhecida como \"clube dos países ricos\". A organização prevê um crescimento global de 2,4% em 2020, uma queda em relação à previsão feita em novembro, de 2,9%. Para a OCDE, se o surto for mais duradouro e intenso, ele pode derrubar essa taxa para 1,5% em 2020, em meio a fábricas fechadas e trabalhadores em casa para evitar a disseminação do vírus. OCDE reduz previsões de crescimento PIB deve desacelerar em 2020 Disponível em: www.bbc.com/portuguese/internacional-51766452. Acesso em: 15 jul. 2020. Os dados acima correspondem a uma matéria jornalística publicada no dia 7 de março de 2020. Segundo os dados desse período, pode-se considerar que",
+        "text": "Questão 5 (INÉDITA) Economia global pode estagnar Se a economia de um país cresce, em geral isso representa mais riqueza e mais empregos. Isso é medido a partir da análise de variações no Produto Interno Bruto, ou nos valores de serviços e bens produzidos, em geral no período de um trimestre ou de um ano. Em razão do surto de coronavírus, a economia global pode crescer na taxa mais baixa desde 2009, segundo a Organização para a Cooperação e Desenvolvimento Econômico (OCDE), conhecida como \"clube dos países ricos\". A organização prevê um crescimento global de 2,4% em 2020, uma queda em relação à previsão feita em novembro, de 2,9%. Para a OCDE, se o surto for mais duradouro e intenso, ele pode derrubar essa taxa para 1,5% em 2020, em meio a fábricas fechadas e trabalhadores em casa para evitar a disseminação do vírus. OCDE reduz previsões de crescimento PIB deve desacelerar em 2020 Disponível em: www.bbc.com/portuguese/internacional-51766452. Acesso em: 15 jul. 2020. Os dados acima correspondem a uma matéria jornalística publicada no dia 7 de março de 2020. Segundo os dados desse período, pode-se considerar que",
         "options": [
           "O PIB do Brasil não irá desacelerar em 2020.",
           "A queda no PIB mundial, em relação ao previsto em novembro de 2019, será de 1,5%.",
@@ -103,7 +103,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         ],
         "correctIndex": 2,
         "explanation": "A taxa prevista inicialmente em novembro era de 2,9%. Caso o surto se tornasse mais severo e duradouro, a nova projeção seria reduzida para 1,5%. A retração (redução imposta na estimativa do crescimento) é a diferença direta entre as previsões: 2,9% - 1,5% = 1,4%.",
-        "contentHtml": "<strong>Questão 5 (INÉDITA)</strong><br><br>\n                    <strong>Economia global pode estagnar</strong><br>\n                    Se a economia de um país cresce, em geral isso representa mais riqueza e mais empregos. Isso é medido a partir da análise de variações no Produto Interno Bruto, ou nos valores de serviços e bens produtos, em geral no período de um trimestre ou de um ano. Em razão do surto de coronavírus, a economia global pode crescer na taxa mais baixa desde 2009, segundo a Organização para a Cooperação e Desenvolvimento Econômico (OCDE), conhecida como \"clube dos países ricos\". A organização prevê um crescimento global de 2,4% em 2020, uma queda em relação à previsão feita em novembro, de 2,9%.<br><br>\n                    Para a OCDE, se o surto for mais duradouro e intenso, ele pode derrubar essa taxa para 1,5% em 2020, em meio a fábricas fechadas e trabalhadores em casa para evitar a disseminação do vírus.<br><br>\n                    <strong style=\"color: #2d3748;\">OCDE reduz previsões de crescimento</strong><br>\n                    <span style=\"font-size: 0.9rem; color: #718096;\">PIB deve desacelerar em 2020</span><br>\n                    <img src=\"/imagens/pib.png\" alt=\"Gráfico de Redução do PIB mundial pela OCDE\" class=\"img-center\"><br>\n                    <div style=\"font-size: 0.8rem; color: #718096; text-align: right; margin-bottom: 15px;\">Disponível em: www.bbc.com/portuguese/internacional-51766452. Acesso em: 15 jul. 2020.</div>\n                    Os dados acima correspondem a uma matéria jornalística publicada no dia 7 de março de 2020. Segundo os dados desse período, pode-se considerar que",
+        "contentHtml": "<strong>Questão 5 (INÉDITA)</strong><br><br>\n                    <strong>Economia global pode estagnar</strong><br>\n                    Se a economia de um país cresce, em geral isso representa mais riqueza e mais empregos. Isso é medido a partir da análise de variações no Produto Interno Bruto, ou nos valores de serviços e bens produzidos, em geral no período de um trimestre ou de um ano. Em razão do surto de coronavírus, a economia global pode crescer na taxa mais baixa desde 2009, segundo a Organização para a Cooperação e Desenvolvimento Econômico (OCDE), conhecida como \"clube dos países ricos\". A organização prevê um crescimento global de 2,4% em 2020, uma queda em relação à previsão feita em novembro, de 2,9%.<br><br>\n                    Para a OCDE, se o surto for mais duradouro e intenso, ele pode derrubar essa taxa para 1,5% em 2020, em meio a fábricas fechadas e trabalhadores em casa para evitar a disseminação do vírus.<br><br>\n                    <strong style=\"color: #2d3748;\">OCDE reduz previsões de crescimento</strong><br>\n                    <span style=\"font-size: 0.9rem; color: #718096;\">PIB deve desacelerar em 2020</span><br>\n                    <img src=\"/imagens/pib.png\" alt=\"Gráfico de Redução do PIB mundial pela OCDE\" class=\"img-center\"><br>\n                    <div style=\"font-size: 0.8rem; color: #718096; text-align: right; margin-bottom: 15px;\">Disponível em: www.bbc.com/portuguese/internacional-51766452. Acesso em: 15 jul. 2020.</div>\n                    Os dados acima correspondem a uma matéria jornalística publicada no dia 7 de março de 2020. Segundo os dados desse período, pode-se considerar que",
         "optionsHtml": [
           "O PIB do Brasil não irá desacelerar em 2020.",
           "A queda no PIB mundial, em relação ao previsto em novembro de 2019, será de 1,5%.",
@@ -125,8 +125,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "2 e 1.",
           "3 e 3."
         ],
-        "correctIndex": 3,
-        "explanation": "Análise das melhores opções: Para João (7 shows): P1 = 7x40 = R$280; P2 = 80 + 7x10 = R$150; P3 = 60 + 3x15 = R$105 (Melhor: Pacote 2 ou 3). Para Maria (4 shows): P1 = 4x40 = R$160; P2 = 80 + 4x10 = R$120; P3 = R$60 (Melhor: Pacote 1, pois ela quer apenas 4 shows fechados do P3). Cruzando as alternativas, a correta é 2 e 1.",
+        "correctIndex": 4,
+        "explanation": "Para João (7 shows): Pacote 1 = 7 × 40 = R$ 280; Pacote 2 = 80 + 7 × 10 = R$ 150; Pacote 3 = 60 + 3 × 15 = R$ 105 (mais barato). Para Maria (4 shows): Pacote 1 = 4 × 40 = R$ 160; Pacote 2 = 80 + 4 × 10 = R$ 120; Pacote 3 = R$ 60 (mais barato). Portanto, as melhores opções são 3 e 3.",
         "contentHtml": "<strong>Questão 1 (ENEM)</strong><br><br>\n                    Na cidade de João e Maria, haverá shows em uma boate. Pensando em todos, a boate propôs pacotes para que os fregueses escolhessem o que seria melhor para si. Pacote 1: taxa de 40 reais por show. Pacote 2: taxa de 80 reais mais 10 reais por show. Pacote 3: taxa de 60 reais para 4 shows, e 15 reais por cada show a mais. João assistirá a 7 shows e Maria, a 4. As melhores opções para João e Maria são, respectivamente, os pacotes",
         "optionsHtml": [
           "1 e 2.",
@@ -135,7 +135,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "2 e 1.",
           "3 e 3."
         ],
-        "explanationHtml": "Análise das melhores opções: Para João (7 shows): P1 = 7x40 = R$280; P2 = 80 + 7x10 = R$150; P3 = 60 + 3x15 = R$105 (Melhor: Pacote 2 ou 3). Para Maria (4 shows): P1 = 4x40 = R$160; P2 = 80 + 4x10 = R$120; P3 = R$60 (Melhor: Pacote 1, pois ela quer apenas 4 shows fechados do P3). Cruzando as alternativas, a correta é 2 e 1."
+        "explanationHtml": "Para João (7 shows): Pacote 1 = 7 × 40 = R$ 280; Pacote 2 = 80 + 7 × 10 = R$ 150; Pacote 3 = 60 + 3 × 15 = R$ 105 (mais barato). Para Maria (4 shows): Pacote 1 = 4 × 40 = R$ 160; Pacote 2 = 80 + 4 × 10 = R$ 120; Pacote 3 = R$ 60 (mais barato). Portanto, as melhores opções são 3 e 3."
       },
       {
         "id": "u1_t2_q2",
@@ -148,7 +148,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "1 710 litros."
         ],
         "correctIndex": 2,
-        "explanation": "João consome 7 litros a mais por dia do que o recomendado (57 - 50 = 7). Considerando um mês comercial padrão de 30 dias: 7 litros/dia x 30 dias = 210 litros no mês.",
+        "explanation": "João consome 7 litros a mais por dia do que o recomendado (57 - 50 = 7). Considerando um mês comercial padrão de 30 dias: 7 litros/dia × 30 dias = 210 litros no mês.",
         "contentHtml": "<strong>Questão 2 (INÉDITA)</strong><br><br>\n                    Estamos vivendo em um período em que a água está ficando escassa no planeta. De acordo com a Organização das Nações Unidas (ONU), cada pessoa deve consumir, diariamente, 50 litros de água para suprir suas necessidades diárias. Nesse sentido, João consome, em média, por dia, 57 litros de água. Mensalmente, ele ultrapassa a orientação da ONU em",
         "optionsHtml": [
           "7 litros.",
@@ -157,7 +157,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "1 500 litros.",
           "1 710 litros."
         ],
-        "explanationHtml": "João consome 7 litros a mais por dia do que o recomendado (57 - 50 = 7). Considerando um mês comercial padrão de 30 dias: 7 litros/dia x 30 dias = 210 litros no mês."
+        "explanationHtml": "João consome 7 litros a mais por dia do que o recomendado (57 - 50 = 7). Considerando um mês comercial padrão de 30 dias: 7 litros/dia × 30 dias = 210 litros no mês."
       },
       {
         "id": "u1_t2_q3",
@@ -170,7 +170,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "R$ 320,00."
         ],
         "correctIndex": 3,
-        "explanation": "Primeiro calcula-se o total da compra: 1800 + 960 + (4 x 75) = 1800 + 960 + 300 = R$ 3.060,00. Dividindo o valor total pelas 6 parcelas iguais: 3060 / 6 = R$ 510,00 por parcela.",
+        "explanation": "Primeiro calcula-se o total da compra: 1800 + 960 + (4 × 75) = 1800 + 960 + 300 = R$ 3.060,00. Dividindo o valor total pelas 6 parcelas iguais: 3060 / 6 = R$ 510,00 por parcela.",
         "contentHtml": "<strong>Questão 3 (INÉDITA)</strong><br><br>\n                    Lucas comprou, em uma loja de informática, 6 artigos: um laptop, no valor de R$ 1 800,00; uma impressora por R$ 960,00; e 4 cartuchos de tinta para impressora que custam R$ 75,00 a unidade. Se essas mercadorias foram pagas em 6 parcelas iguais, o valor de cada parcela, em reais, foi de",
         "optionsHtml": [
           "R$ 3 060,00.",
@@ -179,7 +179,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "R$ 510,00.",
           "R$ 320,00."
         ],
-        "explanationHtml": "Primeiro calcula-se o total da compra: 1800 + 960 + (4 x 75) = 1800 + 960 + 300 = R$ 3.060,00. Dividindo o valor total pelas 6 parcelas iguais: 3060 / 6 = R$ 510,00 por parcela."
+        "explanationHtml": "Primeiro calcula-se o total da compra: 1800 + 960 + (4 × 75) = 1800 + 960 + 300 = R$ 3.060,00. Dividindo o valor total pelas 6 parcelas iguais: 3060 / 6 = R$ 510,00 por parcela."
       },
       {
         "id": "u1_t2_q4",
@@ -192,7 +192,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "5."
         ],
         "correctIndex": 1,
-        "explanation": "Multiplicando o tempo pelo número de pessoas para obter a espera total de cada fila: M1 = 35x5 = 175s; M2 = 25x6 = 150s; M3 = 22x7 = 154s; M4 = 40x4 = 160s; M5 = 20x8 = 160s. O menor tempo de espera é na Máquina 2.",
+        "explanation": "Multiplicando o tempo pelo número de pessoas para obter a espera total de cada fila: Máquina 1 = 35 × 5 = 175 s; Máquina 2 = 25 × 6 = 150 s; Máquina 3 = 22 × 7 = 154 s; Máquina 4 = 40 × 4 = 160 s; Máquina 5 = 20 × 8 = 160 s. O menor tempo de espera é na Máquina 2.",
         "contentHtml": "<strong>Questão 4 (ENEM ADAPTADA)</strong><br><br>\n                    Em um aeroporto, os passageiros devem submeter suas bagagens a uma das cinco máquinas de raio-X disponíveis ao adentrarem a sala de embarque. Num dado instante, o tempo gasto por essas máquinas para escanear a bagagem de cada passageiro e o número de pessoas presentes em cada fila estão apresentados em um painel, como mostrado nas figuras abaixo.<br><br>\n                    <table style=\"width: 100%; border-collapse: collapse; margin-bottom: 15px; font-size: 0.9rem; text-align: center;\">\n                        <thead>\n                            <tr style=\"background-color: #ecffeb; color: #03ad3c; border-bottom: 2px solid #e5e7eb;\">\n                                <th style=\"padding: 8px;\">Máquina 1</th>\n                                <th style=\"padding: 8px;\">Máquina 2</th>\n                                <th style=\"padding: 8px;\">Máquina 3</th>\n                                <th style=\"padding: 8px;\">Máquina 4</th>\n                                <th style=\"padding: 8px;\">Máquina 5</th>\n                            </tr>\n                        </thead>\n                        <tbody>\n                            <tr>\n                                <td style=\"padding: 10px; border: 1px solid #e2e8f0; background: #fff;\">35 segundos<br><span style=\"color:#718096; font-size:0.8rem;\">5 pessoas</span></td>\n                                <td style=\"padding: 10px; border: 1px solid #e2e8f0; background: #fff;\">25 segundos<br><span style=\"color:#718096; font-size:0.8rem;\">6 pessoas</span></td>\n                                <td style=\"padding: 10px; border: 1px solid #e2e8f0; background: #fff;\">22 segundos<br><span style=\"color:#718096; font-size:0.8rem;\">7 pessoas</span></td>\n                                <td style=\"padding: 10px; border: 1px solid #e2e8f0; background: #fff;\">40 segundos<br><span style=\"color:#718096; font-size:0.8rem;\">4 pessoas</span></td>\n                                <td style=\"padding: 10px; border: 1px solid #e2e8f0; background: #fff;\">20 segundos<br><span style=\"color:#718096; font-size:0.8rem;\">8 pessoas</span></td>\n                            </tr>\n                        </tbody>\n                    </table>\n                    Um passageiro, ao chegar à sala de embarque desse aeroporto no instante indicado, visando esperar o menor tempo possível, deverá se dirigir à máquina",
         "optionsHtml": [
           "1.",
@@ -201,7 +201,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "4.",
           "5."
         ],
-        "explanationHtml": "Multiplicando o tempo pelo número de pessoas para obter a espera total de cada fila: M1 = 35x5 = 175s; M2 = 25x6 = 150s; M3 = 22x7 = 154s; M4 = 40x4 = 160s; M5 = 20x8 = 160s. O menor tempo de espera é na Máquina 2."
+        "explanationHtml": "Multiplicando o tempo pelo número de pessoas para obter a espera total de cada fila: Máquina 1 = 35 × 5 = 175 s; Máquina 2 = 25 × 6 = 150 s; Máquina 3 = 22 × 7 = 154 s; Máquina 4 = 40 × 4 = 160 s; Máquina 5 = 20 × 8 = 160 s. O menor tempo de espera é na Máquina 2."
       }
     ],
     "topic13": [
@@ -215,7 +215,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "Sorvete.",
           "CD."
         ],
-        "correctIndex": 3,
+        "correctIndex": 2,
         "explanation": "Como são 6 brindes que se repetem ciclicamente, dividimos 1000 por 6. O quociente é 166 (voltas completas no ciclo) e o resto é 4. O quarto brinde da sequência é o refrigerante (1º bola, 2º chaveiro, 3º caneta, 4º refrigerante).",
         "contentHtml": "<strong>Questão 1 (ENEM/PPL)</strong><br><br>\n                    Uma loja decide premiar seus clientes. Cada cliente receberá um dos seis possíveis brindes disponíveis, conforme sua ordem de chegada na loja. Os brindes a serem distribuídos são: uma bola, um chaveiro, uma caneta, um refrigerante, um sorvete e um CD, nessa ordem. O primeiro cliente da loja recebe uma bola, o segundo recebe um chaveiro, o terceiro recebe uma caneta, o quarto recebe um refrigerante, o quinto recebe um sorvete, o sexto recebe um CD, o sétimo recebe uma bola, o oitavo recebe um chaveiro, e assim sucessivamente, segundo a ordem dos brindes.<br>\n                    O milésimo cliente receberá de brinde um(a):",
         "optionsHtml": [
@@ -282,7 +282,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "Sexta-feira."
         ],
         "correctIndex": 1,
-        "explanation": "Contamos os dias de 31 de março até 12 de outubro: Abril (30), Maio (31), Junho (30), Julho (31), Agosto (31), Setembro (30) e 12 dias de Outubro. Total = 30+31+30+31+31+30+12 = 195 dias. Dividindo 195 por 7, temos resto 6. Avançando 6 dias a partir de terça-feira (ou voltando 1 dia), chegamos a uma segunda-feira.",
+        "explanation": "Contamos os dias de 31 de março até 12 de outubro: Abril (30), Maio (31), Junho (30), Julho (31), Agosto (31), Setembro (30) e 12 dias de Outubro. Total = 30 + 31 + 30 + 31 + 31 + 30 + 12 = 195 dias. Dividindo 195 por 7, temos resto 6. Avançando 6 dias a partir de terça-feira (ou voltando 1 dia), chegamos a uma segunda-feira.",
         "contentHtml": "<strong>Questão 4 (ENEM)</strong><br><br>\n                    Nosso calendário atual é embasado no antigo calendário romano, que, por sua vez, tinha como base as fases da lua. Os meses de janeiro, março, maio, julho, agosto, outubro e dezembro possuem 31 dias, e os demais, com exceção de fevereiro, possuem 30 dias. O dia 31 de março de certo ano ocorreu em uma terça-feira.<br>\n                    Nesse mesmo ano, qual dia da semana será o dia 12 de outubro?",
         "optionsHtml": [
           "Domingo.",
@@ -291,11 +291,11 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "Quinta-feira.",
           "Sexta-feira."
         ],
-        "explanationHtml": "Contamos os dias de 31 de março até 12 de outubro: Abril (30), Maio (31), Junho (30), Julho (31), Agosto (31), Setembro (30) e 12 dias de Outubro. Total = 30+31+30+31+31+30+12 = 195 dias. Dividindo 195 por 7, temos resto 6. Avançando 6 dias a partir de terça-feira (ou voltando 1 dia), chegamos a uma segunda-feira."
+        "explanationHtml": "Contamos os dias de 31 de março até 12 de outubro: Abril (30), Maio (31), Junho (30), Julho (31), Agosto (31), Setembro (30) e 12 dias de Outubro. Total = 30 + 31 + 30 + 31 + 31 + 30 + 12 = 195 dias. Dividindo 195 por 7, temos resto 6. Avançando 6 dias a partir de terça-feira (ou voltando 1 dia), chegamos a uma segunda-feira."
       },
       {
         "id": "u1_t3_q5",
-        "text": "Questão 5 (INÉDITA) Certa vez, um amigo me ligou para resolver um problemado seu cotidiano. Ele é proprietário de uma agência de turismo, chamada Alex Carioca Turismo. Em um determinado dia, ele estava com um grupo de 846 pessoas que iriam fazer um retiro religioso, e sua empresa dispõe de ônibus com capacidade máxima de 45 pessoas e vans com capacidade para 20 pessoas. A tabela abaixo mostra os preços cobrados pela empresa de turismo para o aluguel de ônibus e vans. Transporte (IDA E VOLTA) Preço ônibus R$ 600,00 van R$ 280,00 A quantidade mínima de ônibus e vans que esse grupo deve alugar para fazer essa viagem, de modo que todos se acomodem sentados e que tenham o menor custo possível para eles, é",
+        "text": "Questão 5 (INÉDITA) Certa vez, um amigo me ligou para resolver um problema do seu cotidiano. Ele é proprietário de uma agência de turismo, chamada Alex Carioca Turismo. Em um determinado dia, ele estava com um grupo de 846 pessoas que iriam fazer um retiro religioso, e sua empresa dispõe de ônibus com capacidade máxima de 45 pessoas e vans com capacidade para 20 pessoas. A tabela abaixo mostra os preços cobrados pela empresa de turismo para o aluguel de ônibus e vans. Transporte (IDA E VOLTA) Preço ônibus R$ 600,00 van R$ 280,00 A quantidade mínima de ônibus e vans que esse grupo deve alugar para fazer essa viagem, de modo que todos se acomodem sentados e que tenham o menor custo possível para eles, é",
         "options": [
           "18 ônibus.",
           "19 ônibus.",
@@ -304,8 +304,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "43 vans."
         ],
         "correctIndex": 3,
-        "explanation": "O custo por pessoa no ônibus cheio é R$600/45 ≈ R$13,33, e na van é R$280/20 = R$14,00. Logo, compensa usar o máximo de ônibus possível. 846 / 45 = 18 ônibus com resto de 36 pessoas. Para levar as 36 pessoas restantes: alugar mais 1 ônibus custa R$600. Alugar 2 vans (capacidade 40) custa 2 x R$280 = R$560. Como R$560 é mais barato que R$600, a combinação ideal é 18 ônibus e 2 vans.",
-        "contentHtml": "<strong>Questão 5 (INÉDITA)</strong><br><br>\n                    Certa vez, um amigo me ligou para resolver um problemado seu cotidiano. Ele é proprietário de uma agência de turismo, chamada Alex Carioca Turismo.<br>\n                    Em um determinado dia, ele estava com um grupo de 846 pessoas que iriam fazer um retiro religioso, e sua empresa dispõe de ônibus com capacidade máxima de 45 pessoas e vans com capacidade para 20 pessoas. A tabela abaixo mostra os preços cobrados pela empresa de turismo para o aluguel de ônibus e vans.<br><br>\n                    <table style=\"width: 100%; border-collapse: collapse; margin-bottom: 15px; font-size: 0.95rem;\">\n                        <thead>\n                            <tr style=\"background-color: #ecffeb; color: #03ad3c; border-bottom: 2px solid #e5e7eb;\">\n                                <th style=\"padding: 10px; text-align: left;\">Transporte (IDA E VOLTA)</th>\n                                <th style=\"padding: 10px; text-align: center;\">Preço</th>\n                            </tr>\n                        </thead>\n                        <tbody>\n                            <tr style=\"border-bottom: 1px solid #edf2f7;\"><td style=\"padding: 10px;\">ônibus</td><td style=\"padding: 10px; text-align: center;\">R$ 600,00</td></tr>\n                            <tr style=\"border-bottom: 1px solid #edf2f7;\"><td style=\"padding: 10px;\">van</td><td style=\"padding: 10px; text-align: center;\">R$ 280,00</td></tr>\n                        </tbody>\n                    </table>\n                    A quantidade mínima de ônibus e vans que esse grupo deve alugar para fazer essa viagem, de modo que todos se acomodem sentados e que tenham o menor custo possível para eles, é",
+        "explanation": "O custo por pessoa no ônibus cheio é R$ 600/45 ≈ R$ 13,33, e na van é R$ 280/20 = R$ 14,00. Logo, compensa usar o máximo de ônibus possível. 846 / 45 = 18 ônibus com resto de 36 pessoas. Para levar as 36 pessoas restantes: alugar mais 1 ônibus custa R$ 600. Alugar 2 vans (capacidade 40) custa 2 × R$ 280 = R$ 560. Como R$ 560 é mais barato que R$ 600, a combinação ideal é 18 ônibus e 2 vans.",
+        "contentHtml": "<strong>Questão 5 (INÉDITA)</strong><br><br>\n                    Certa vez, um amigo me ligou para resolver um problema do seu cotidiano. Ele é proprietário de uma agência de turismo, chamada Alex Carioca Turismo.<br>\n                    Em um determinado dia, ele estava com um grupo de 846 pessoas que iriam fazer um retiro religioso, e sua empresa dispõe de ônibus com capacidade máxima de 45 pessoas e vans com capacidade para 20 pessoas. A tabela abaixo mostra os preços cobrados pela empresa de turismo para o aluguel de ônibus e vans.<br><br>\n                    <table style=\"width: 100%; border-collapse: collapse; margin-bottom: 15px; font-size: 0.95rem;\">\n                        <thead>\n                            <tr style=\"background-color: #ecffeb; color: #03ad3c; border-bottom: 2px solid #e5e7eb;\">\n                                <th style=\"padding: 10px; text-align: left;\">Transporte (IDA E VOLTA)</th>\n                                <th style=\"padding: 10px; text-align: center;\">Preço</th>\n                            </tr>\n                        </thead>\n                        <tbody>\n                            <tr style=\"border-bottom: 1px solid #edf2f7;\"><td style=\"padding: 10px;\">ônibus</td><td style=\"padding: 10px; text-align: center;\">R$ 600,00</td></tr>\n                            <tr style=\"border-bottom: 1px solid #edf2f7;\"><td style=\"padding: 10px;\">van</td><td style=\"padding: 10px; text-align: center;\">R$ 280,00</td></tr>\n                        </tbody>\n                    </table>\n                    A quantidade mínima de ônibus e vans que esse grupo deve alugar para fazer essa viagem, de modo que todos se acomodem sentados e que tenham o menor custo possível para eles, é",
         "optionsHtml": [
           "18 ônibus.",
           "19 ônibus.",
@@ -313,7 +313,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "18 ônibus e 2 vans.",
           "43 vans."
         ],
-        "explanationHtml": "O custo por pessoa no ônibus cheio é R$600/45 ≈ R$13,33, e na van é R$280/20 = R$14,00. Logo, compensa usar o máximo de ônibus possível. 846 / 45 = 18 ônibus com resto de 36 pessoas. Para levar as 36 pessoas restantes: alugar mais 1 ônibus custa R$600. Alugar 2 vans (capacidade 40) custa 2 x R$280 = R$560. Como R$560 é mais barato que R$600, a combinação ideal é 18 ônibus e 2 vans."
+        "explanationHtml": "O custo por pessoa no ônibus cheio é R$ 600/45 ≈ R$ 13,33, e na van é R$ 280/20 = R$ 14,00. Logo, compensa usar o máximo de ônibus possível. 846 / 45 = 18 ônibus com resto de 36 pessoas. Para levar as 36 pessoas restantes: alugar mais 1 ônibus custa R$ 600. Alugar 2 vans (capacidade 40) custa 2 × R$ 280 = R$ 560. Como R$ 560 é mais barato que R$ 600, a combinação ideal é 18 ônibus e 2 vans."
       },
       {
         "id": "u1_t3_q6",
@@ -383,7 +383,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
       },
       {
         "id": "u1_t3_q9",
-        "text": "Questão 9 (ENEM) Um arquiteto está reformando uma casa. De modo a contribuir com o meio ambiente, decide reaproveitar 20 tábuas de madeira retiradas da casa. Ele dispõe de 40 tábuas de 540 cm, 30 de 810 cm e 10 de 1 080 cm, todas de mesma largura e espessura. Ele pediu a um carpinteiro que cortasse as tábuas em pedaços de mesmo comprimento, sem deixar sobras, e de modo que as novas peças ficassem com o maior tamanho possível, mas de comprimento menor que 2 m. Atendendo ao pedido do arquiteto, o carpinteiro deverá produzir",
+        "text": "Questão 9 (ENEM) Um arquiteto está reformando uma casa. De modo a contribuir com o meio ambiente, decide reaproveitar tábuas de madeira retiradas da casa. Ele dispõe de 40 tábuas de 540 cm, 30 de 810 cm e 10 de 1 080 cm, todas de mesma largura e espessura. Ele pediu a um carpinteiro que cortasse as tábuas em pedaços de mesmo comprimento, sem deixar sobras, e de modo que as novas peças ficassem com o maior tamanho possível, mas de comprimento menor que 2 m. Atendendo ao pedido do arquiteto, o carpinteiro deverá produzir",
         "options": [
           "105 peças.",
           "120 peças.",
@@ -392,8 +392,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "420 peças."
         ],
         "correctIndex": 4,
-        "explanation": "O MDC das dimensões originais (540, 810, 1080) é 270 cm (2,7 m). Porém, os pedaços devem ter menos de 2 m (200 cm). O maior divisor comum abaixo de 200 cm é 270 / 2 = 135 cm. Calculando o número de peças produzidas: Dimensão total = (40x540) + (30x810) + (10x1080) = 21600 + 24300 + 10800 = 56700 cm. Total de peças = 56700 / 135 = 423 peças. Opa, revendo o enunciado das tábuas disponíveis: são 40 tábuas de 540 cm, 30 de 810 cm e 10 de 1080 cm. Vamos refazer: 40*(540/135) + 30*(810/135) + 10*(1080/135) = 40*4 + 30*6 + 10*8 = 160 + 180 + 80 = 420 peças. Mas espere, na transcrição original da questão do ENEM tradicional: MDC(540, 810, 1080)=270. Divisores de 270: 270, 135, 90... O maior menor que 200 é 135. Total de peças: 40*4 + 30*6 + 10*8 = 420 peças.",
-        "contentHtml": "<strong>Questão 9 (ENEM)</strong><br><br>\n                    Um arquiteto está reformando uma casa. De modo a contribuir com o meio ambiente, decide reaproveitar 20 tábuas de madeira retiradas da casa. Ele dispõe de 40 tábuas de 540 cm, 30 de 810 cm e 10 de 1 080 cm, todas de mesma largura e espessura. Ele pediu a um carpinteiro que cortasse as tábuas em pedaços de mesmo comprimento, sem deixar sobras, e de modo que as novas peças ficassem com o maior tamanho possível, mas de comprimento menor que 2 m. Atendendo ao pedido do arquiteto, o carpinteiro deverá produzir",
+        "explanation": "O MDC das dimensões originais (540, 810, 1080) é 270 cm (2,7 m). Porém, os pedaços devem ter menos de 2 m (200 cm). O maior divisor comum abaixo de 200 cm é 270 / 2 = 135 cm. Calculando o número de peças produzidas: 40 × (540/135) + 30 × (810/135) + 10 × (1080/135) = 40 × 4 + 30 × 6 + 10 × 8 = 160 + 180 + 80 = 420 peças.",
+        "contentHtml": "<strong>Questão 9 (ENEM)</strong><br><br>\n                    Um arquiteto está reformando uma casa. De modo a contribuir com o meio ambiente, decide reaproveitar tábuas de madeira retiradas da casa. Ele dispõe de 40 tábuas de 540 cm, 30 de 810 cm e 10 de 1 080 cm, todas de mesma largura e espessura. Ele pediu a um carpinteiro que cortasse as tábuas em pedaços de mesmo comprimento, sem deixar sobras, e de modo que as novas peças ficassem com o maior tamanho possível, mas de comprimento menor que 2 m. Atendendo ao pedido do arquiteto, o carpinteiro deverá produzir",
         "optionsHtml": [
           "105 peças.",
           "120 peças.",
@@ -401,7 +401,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "243 peças.",
           "420 peças."
         ],
-        "explanationHtml": "O MDC das dimensões originais (540, 810, 1080) é 270 cm (2,7 m). Porém, os pedaços devem ter menos de 2 m (200 cm). O maior divisor comum abaixo de 200 cm é 270 / 2 = 135 cm. Calculando o número de peças produzidas: Dimensão total = (40x540) + (30x810) + (10x1080) = 21600 + 24300 + 10800 = 56700 cm. Total de peças = 56700 / 135 = 423 peças. Opa, revendo o enunciado das tábuas disponíveis: são 40 tábuas de 540 cm, 30 de 810 cm e 10 de 1080 cm. Vamos refazer: 40*(540/135) + 30*(810/135) + 10*(1080/135) = 40*4 + 30*6 + 10*8 = 160 + 180 + 80 = 420 peças. Mas espere, na transcrição original da questão do ENEM tradicional: MDC(540, 810, 1080)=270. Divisores de 270: 270, 135, 90... O maior menor que 200 é 135. Total de peças: 40*4 + 30*6 + 10*8 = 420 peças."
+        "explanationHtml": "O MDC das dimensões originais (540, 810, 1080) é 270 cm (2,7 m). Porém, os pedaços devem ter menos de 2 m (200 cm). O maior divisor comum abaixo de 200 cm é 270 / 2 = 135 cm. Calculando o número de peças produzidas: 40 × (540/135) + 30 × (810/135) + 10 × (1080/135) = 40 × 4 + 30 × 6 + 10 × 8 = 160 + 180 + 80 = 420 peças."
       }
     ],
     "topic14": [
@@ -416,7 +416,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "192 324"
         ],
         "correctIndex": 2,
-        "explanation": "Para descobrir o fator multiplicador, basta efetuar a operação inversa (divisão): (3/4) ÷ (64/81) = (3/4) * (81/64) = 243/256.",
+        "explanation": "Para descobrir o fator multiplicador, basta efetuar a operação inversa (divisão): (3/4) ÷ (64/81) = (3/4) × (81/64) = 243/256.",
         "contentHtml": "<strong>Questão 1 (PUC-RS)</strong><br><br>\n                    Pitágoras estabeleceu a seguinte relação entre as sete notas musicais e os números racionais:<br><br>\n                    <table style=\"width: 100%; border-collapse: collapse; margin-bottom: 15px; font-size: 0.95rem; text-align: center;\">\n                        <thead>\n                            <tr style=\"background-color: #ecffeb; color: #03ad3c; border-bottom: 2px solid #e5e7eb;\">\n                                <th style=\"padding: 10px;\">Dó</th>\n                                <th style=\"padding: 10px;\">Ré</th>\n                                <th style=\"padding: 10px;\">Mi</th>\n                                <th style=\"padding: 10px;\">Fá</th>\n                                <th style=\"padding: 10px;\">Sol</th>\n                                <th style=\"padding: 10px;\">Lá</th>\n                                <th style=\"padding: 10px;\">Si</th>\n                                <th style=\"padding: 10px;\">Dó</th>\n                            </tr>\n                        </thead>\n                        <tbody>\n                            <tr style=\"border-bottom: 1px solid #edf2f7; background: #fff;\">\n                                <td style=\"padding: 10px;\">1</td>\n                                <td style=\"padding: 10px;\"><div class=\"frac\"><span class=\"nominator\">8</span><span>9</span></div></td>\n                                <td style=\"padding: 10px;\"><div class=\"frac\"><span class=\"nominator\">64</span><span>81</span></div></td>\n                                <td style=\"padding: 10px;\"><div class=\"frac\"><span class=\"nominator\">3</span><span>4</span></div></td>\n                                <td style=\"padding: 10px;\"><div class=\"frac\"><span class=\"nominator\">2</span><span>3</span></div></td>\n                                <td style=\"padding: 10px;\"><div class=\"frac\"><span class=\"nominator\">16</span><span>27</span></div></td>\n                                <td style=\"padding: 10px;\"><div class=\"frac\"><span class=\"nominator\">128</span><span>243</span></div></td>\n                                <td style=\"padding: 10px;\"><div class=\"frac\"><span class=\"nominator\">1</span><span>2</span></div></td>\n                            </tr>\n                        </tbody>\n                    </table><br>\n                    Para encontrar o número <div class=\"frac\"><span class=\"nominator\">16</span><span>27</span></div> (relativo à nota Lá), multiplica-se <div class=\"frac\"><span class=\"nominator\">2</span><span>3</span></div> (o correspondente à nota Sol) por <div class=\"frac\"><span class=\"nominator\">8</span><span>9</span></div>. Assim, para obter <div class=\"frac\"><span class=\"nominator\">3</span><span>4</span></div> (relativo à nota Fá), deve-se multiplicar <div class=\"frac\"><span class=\"nominator\">64</span><span>81</span></div> (da nota Mi) por",
         "optionsHtml": [
           "<div class=\"frac\"><span class=\"nominator\">8</span><span>9</span></div>",
@@ -425,7 +425,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "<div class=\"frac\"><span class=\"nominator\">256</span><span>243</span></div>",
           "<div class=\"frac\"><span class=\"nominator\">192</span><span>324</span></div>"
         ],
-        "explanationHtml": "Para descobrir o fator multiplicador, basta efetuar a operação inversa (divisão): (3/4) ÷ (64/81) = (3/4) * (81/64) = 243/256."
+        "explanationHtml": "Para descobrir o fator multiplicador, basta efetuar a operação inversa (divisão): (3/4) ÷ (64/81) = (3/4) × (81/64) = 243/256."
       },
       {
         "id": "u1_t4_q2",
@@ -438,7 +438,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "240 crianças."
         ],
         "correctIndex": 4,
-        "explanation": "Somando as frações conhecidas: 1/3 + 1/4 + 1/5 = 20/60 + 15/60 + 12/60 = 47/60. A fração restante para completar o todo é de 13/60, que corresponde às 52 crianças restantes. Se 13/60 = 52, então 1/60 = 4. Portanto, o total é 60 * 4 = 240 crianças.",
+        "explanation": "Somando as frações conhecidas: 1/3 + 1/4 + 1/5 = 20/60 + 15/60 + 12/60 = 47/60. A fração restante para completar o todo é de 13/60, que corresponde às 52 crianças restantes. Se 13/60 = 52, então 1/60 = 4. Portanto, o total é 60 × 4 = 240 crianças.",
         "contentHtml": "<strong>Questão 2 (UFRJ ADAPTADA)</strong><br><br>\n                    Numa escola foi feito um levantamento para saber quais os tipos de calçados mais usados pelas crianças. Foi obtido o seguinte resultado: um terço usa sandálias; um quarto usa tênis; um quinto usa sapatos, e os 52 restantes usam outros tipos de calçados. Conclui-se que, pelos tipos de calçados encontrados, há nessa escola um total de",
         "optionsHtml": [
           "280 crianças.",
@@ -447,7 +447,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "250 crianças.",
           "240 crianças."
         ],
-        "explanationHtml": "Somando as frações conhecidas: 1/3 + 1/4 + 1/5 = 20/60 + 15/60 + 12/60 = 47/60. A fração restante para completar o todo é de 13/60, que corresponde às 52 crianças restantes. Se 13/60 = 52, então 1/60 = 4. Portanto, o total é 60 * 4 = 240 crianças."
+        "explanationHtml": "Somando as frações conhecidas: 1/3 + 1/4 + 1/5 = 20/60 + 15/60 + 12/60 = 47/60. A fração restante para completar o todo é de 13/60, que corresponde às 52 crianças restantes. Se 13/60 = 52, então 1/60 = 4. Portanto, o total é 60 × 4 = 240 crianças."
       },
       {
         "id": "u1_t4_q3",
@@ -460,7 +460,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "3 8"
         ],
         "correctIndex": 2,
-        "explanation": "Calculamos o que sobrou de cada bolo individualmente: Chocolate sobrou 1/4 (1 - 3/4); Creme sobrou 1/3 (1 - 2/3); Nozes sobrou 1/6 (1 - 5/6). Somando as sobras: 1/4 + 1/3 + 1/6 = 3/12 + 4/12 + 2/12 = 9/12. Simplificando a fração por 3, obtemos 3/4.",
+        "explanation": "Calculamos o que sobrou de cada bolo individualmente: chocolate sobrou 1/4 (1 - 3/4); creme sobrou 1/3 (1 - 2/3); nozes sobrou 1/6 (1 - 5/6). Somando as sobras: 1/4 + 1/3 + 1/6 = 3/12 + 4/12 + 2/12 = 9/12. Simplificando a fração por 3, obtemos 3/4.",
         "contentHtml": "<strong>Questão 3 (UFSP)</strong><br><br>\n                    Um confeiteiro vende bolos de mesmo tamanho e cortados em fatias iguais. Certo dia, ele colocou três bolos à venda em fatias. Venderam-se <div class=\"frac\"><span class=\"nominator\">3</span><span>4</span></div> de um bolo de chocolate, <div class=\"frac\"><span class=\"nominator\">2</span><span>3</span></div> de um bolo de creme e <div class=\"frac\"><span class=\"nominator\">5</span><span>6</span></div> de um bolo de nozes. A fração correspondente ao que sobrou dos bolos é",
         "optionsHtml": [
           "<div class=\"frac\"><span class=\"nominator\">1</span><span>2</span></div>",
@@ -469,7 +469,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "<div class=\"frac\"><span class=\"nominator\">5</span><span>6</span></div>",
           "<div class=\"frac\"><span class=\"nominator\">3</span><span>8</span></div>"
         ],
-        "explanationHtml": "Calculamos o que sobrou de cada bolo individualmente: Chocolate sobrou 1/4 (1 - 3/4); Creme sobrou 1/3 (1 - 2/3); Nozes sobrou 1/6 (1 - 5/6). Somando as sobras: 1/4 + 1/3 + 1/6 = 3/12 + 4/12 + 2/12 = 9/12. Simplificando a fração por 3, obtemos 3/4."
+        "explanationHtml": "Calculamos o que sobrou de cada bolo individualmente: chocolate sobrou 1/4 (1 - 3/4); creme sobrou 1/3 (1 - 2/3); nozes sobrou 1/6 (1 - 5/6). Somando as sobras: 1/4 + 1/3 + 1/6 = 3/12 + 4/12 + 2/12 = 9/12. Simplificando a fração por 3, obtemos 3/4."
       },
       {
         "id": "u1_t4_q4",
@@ -482,7 +482,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "4 3 V litros."
         ],
         "correctIndex": 3,
-        "explanation": "A quantidade transferida de B para A é: 3/4 * 1/5 = 3/20 de V. O açude A já possuía 1/4 de sua capacidade (ou 5/20). O novo volume de A passa a ser: 5/20 + 3/20 = 8/20 = 2/5 de V. Para ficar completamente cheio (5/5), faltam: 5/5 - 2/5 = 3/5 V litros.",
+        "explanation": "A quantidade transferida de B para A é: 3/4 × 1/5 = 3/20 de V. O açude A já possuía 1/4 de sua capacidade (ou 5/20). O novo volume de A passa a ser: 5/20 + 3/20 = 8/20 = 2/5 de V. Para ficar completamente cheio (5/5), faltam: 5/5 - 2/5 = 3/5 V litros.",
         "contentHtml": "<strong>Questão 4 (UNIOESTE ADAPTADA)</strong><br><br>\n                    Um produtor rural possui dois açudes, A e B, de igual capacidade, utilizados para armazenamento de água para irrigação. Durante o período de estiagem, o açude A estava com <div class=\"frac\"><span class=\"nominator\">1</span><span>4</span></div> de sua capacidade, e o açude B com apenas <div class=\"frac\"><span class=\"nominator\">1</span><span>5</span></div>. Para reduzir custos de manutenção, o produtor resolveu passar <div class=\"frac\"><span class=\"nominator\">3</span><span>4</span></div> da água do açude B para o açude A e trabalhar apenas com este último. Após essa operação, sendo V litros a capacidade destes açudes quando estão cheios, para que o açude A fique completo, faltam",
         "optionsHtml": [
           "<div class=\"frac\"><span class=\"nominator\">3</span><span>4</span></div> V litros.",
@@ -491,7 +491,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "<div class=\"frac\"><span class=\"nominator\">3</span><span>5</span></div> V litros.",
           "<div class=\"frac\"><span class=\"nominator\">4</span><span>3</span></div> V litros."
         ],
-        "explanationHtml": "A quantidade transferida de B para A é: 3/4 * 1/5 = 3/20 de V. O açude A já possuía 1/4 de sua capacidade (ou 5/20). O novo volume de A passa a ser: 5/20 + 3/20 = 8/20 = 2/5 de V. Para ficar completamente cheio (5/5), faltam: 5/5 - 2/5 = 3/5 V litros."
+        "explanationHtml": "A quantidade transferida de B para A é: 3/4 × 1/5 = 3/20 de V. O açude A já possuía 1/4 de sua capacidade (ou 5/20). O novo volume de A passa a ser: 5/20 + 3/20 = 8/20 = 2/5 de V. Para ficar completamente cheio (5/5), faltam: 5/5 - 2/5 = 3/5 V litros."
       },
       {
         "id": "u1_t4_q5",
@@ -504,7 +504,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "150."
         ],
         "correctIndex": 2,
-        "explanation": "O ponteiro aponta para a marca correspondente a 3/4 do tanque. Calculando o volume disponível: 3/4 * 50 = 37,5 litros. Multiplicando pelo rendimento do automóvel: 37,5 L * 15 km/L = 562,5 km de autonomia máxima. O posto mais distante que ele consegue alcançar com segurança antes de secar o tanque (limite de 562,5 km) fica situado a 450 km.",
+        "explanation": "O ponteiro aponta para a marca correspondente a 3/4 do tanque. Calculando o volume disponível: 3/4 × 50 = 37,5 litros. Multiplicando pelo rendimento do automóvel: 37,5 L × 15 km/L = 562,5 km de autonomia máxima. O posto mais distante que ele consegue alcançar com segurança antes de secar o tanque (limite de 562,5 km) fica situado a 450 km.",
         "contentHtml": "<strong>Questão 5 (ENEM ADAPTADA)</strong><br><br>\n                    No tanque de um certo carro de passeio, cabem até 50 L de combustível, e o rendimento médio desse carro na estrada é de 15 km/L. Ao sair para uma viagem de 600 km, o motorista observou que o marcador de combustível estava exatamente sobre uma das marcas da escala divisória do medidor, conforme figura a seguir.<br>\n                    <img src=\"/imagens/marcador.jpeg\" class=\"img-center\"><br>\n                    Como o motorista conhece o percurso, sabe que existem, até a chegada a seu destino, cinco postos de abastecimento de combustível, localizados a 150 km, 187 km, 450 km, 500 km e 570 km do ponto de partida. Qual a máxima distância, em quilômetros, que poderá percorrer até ser necessário reabastecer o veículo, de modo a não ficar sem combustível na estrada?",
         "optionsHtml": [
           "570.",
@@ -513,7 +513,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "187.",
           "150."
         ],
-        "explanationHtml": "O ponteiro aponta para a marca correspondente a 3/4 do tanque. Calculando o volume disponível: 3/4 * 50 = 37,5 litros. Multiplicando pelo rendimento do automóvel: 37,5 L * 15 km/L = 562,5 km de autonomia máxima. O posto mais distante que ele consegue alcançar com segurança antes de secar o tanque (limite de 562,5 km) fica situado a 450 km."
+        "explanationHtml": "O ponteiro aponta para a marca correspondente a 3/4 do tanque. Calculando o volume disponível: 3/4 × 50 = 37,5 litros. Multiplicando pelo rendimento do automóvel: 37,5 L × 15 km/L = 562,5 km de autonomia máxima. O posto mais distante que ele consegue alcançar com segurança antes de secar o tanque (limite de 562,5 km) fica situado a 450 km."
       },
       {
         "id": "u1_t4_q6",
@@ -526,7 +526,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "E."
         ],
         "correctIndex": 1,
-        "explanation": "Análise da concentração de cada marca (razão fibra/pão): A = 2/50 = 0,04; B = 5/40 = 0,125; C = 5/100 = 0,05; D = 6/90 = 0,066...; E = 7/70 = 0,10. A maior concentração está presente na Marca B (0,125).",
+        "explanation": "Análise da concentração de cada marca (razão fibra/pão): A = 2/50 = 0,04; B = 5/40 = 0,125; C = 5/100 = 0,05; D = 6/90 ≈ 0,067; E = 7/70 = 0,10. A maior concentração está presente na Marca B (0,125).",
         "contentHtml": "<strong>Questão 6 (ENEM)</strong><br><br>\n                    Cinco marcas de pão integral apresentam as seguintes concentrações de fibras (massa de fibra por massa de pão):<br>\n                    <ul>\n                        <li>Marca A: 2 g de fibras a cada 50 g de pão;</li>\n                        <li>Marca B: 5 g de fibras a cada 40 g de pão;</li>\n                        <li>Marca C: 5 g de fibras a cada 100 g de pão;</li>\n                        <li>Marca D: 6 g de fibras a cada 90 g de pão;</li>\n                        <li>Marca E: 7 g de fibras a cada 70 g de pão.</li>\n                    </ul><br>\n                    Recomenda-se a ingestão do pão que possui a maior concentração de fibras.<br>\n                    <div style=\"font-size: 0.8rem; color: #718096; text-align: right; margin-bottom: 15px;\">Disponível em: www.blog.saude.gov.br. Acesso em: 25 fev. 2013.</div>\n                    A marca a ser escolhida é",
         "optionsHtml": [
           "A.",
@@ -535,7 +535,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "D.",
           "E."
         ],
-        "explanationHtml": "Análise da concentração de cada marca (razão fibra/pão): A = 2/50 = 0,04; B = 5/40 = 0,125; C = 5/100 = 0,05; D = 6/90 = 0,066...; E = 7/70 = 0,10. A maior concentração está presente na Marca B (0,125)."
+        "explanationHtml": "Análise da concentração de cada marca (razão fibra/pão): A = 2/50 = 0,04; B = 5/40 = 0,125; C = 5/100 = 0,05; D = 6/90 ≈ 0,067; E = 7/70 = 0,10. A maior concentração está presente na Marca B (0,125)."
       },
       {
         "id": "u1_t4_q7",
@@ -570,7 +570,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "3 8"
         ],
         "correctIndex": 2,
-        "explanation": "Definindo a capacidade da garrafa 1 como V. O volume total derramado na terceira garrafa é V (da primeira) + 2V (da segunda) = 3V. Quantidade de óleo da garrafa 1: 2/3 * V. Quantidade de óleo da garrafa 2: 3/5 * 2V = 6/5 * V. Somando todo o óleo: 2/3 * V + 6/5 * V = (10/15 + 18/15) * V = 28/15 * V. A proporção de óleo em relação à garrafa 3 (3V) é: (28/15 * V) / 3V = 28/45.",
+        "explanation": "Definindo a capacidade da garrafa 1 como V. O volume total derramado na terceira garrafa é V (da primeira) + 2V (da segunda) = 3V. Quantidade de óleo da garrafa 1: 2/3 × V. Quantidade de óleo da garrafa 2: 3/5 × 2V = 6/5 × V. Somando todo o óleo: 2/3 × V + 6/5 × V = (10/15 + 18/15) × V = 28/15 × V. A proporção de óleo em relação à garrafa 3 (3V) é: (28/15 × V) / 3V = 28/45.",
         "contentHtml": "<strong>Questão 8 (INÉDITA)</strong><br><br>\n                    Uma garrafa está cheia de uma mistura, na qual <div class=\"frac\"><span class=\"nominator\">2</span><span>3</span></div> do conteúdo são compostos por óleo e <div class=\"frac\"><span class=\"nominator\">1</span><span>3</span></div> por água. Uma segunda garrafa, com o dobro da capacidade da primeira, está cheia de uma mistura dos mesmos produtos da primeira garrafa, sendo agora <div class=\"frac\"><span class=\"nominator\">3</span><span>5</span></div> do conteúdo composto por óleo e <div class=\"frac\"><span class=\"nominator\">2</span><span>5</span></div> por água. O conteúdo das duas garrafas é derramado em uma terceira garrafa, com o triplo da capacidade da primeira. Que fração do conteúdo da terceira garrafa corresponde à quantidade de óleo?",
         "optionsHtml": [
           "<div class=\"frac\"><span class=\"nominator\">10</span><span>15</span></div>",
@@ -579,7 +579,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "<div class=\"frac\"><span class=\"nominator\">17</span><span>45</span></div>",
           "<div class=\"frac\"><span class=\"nominator\">3</span><span>8</span></div>"
         ],
-        "explanationHtml": "Definindo a capacidade da garrafa 1 como V. O volume total derramado na terceira garrafa é V (da primeira) + 2V (da segunda) = 3V. Quantidade de óleo da garrafa 1: 2/3 * V. Quantidade de óleo da garrafa 2: 3/5 * 2V = 6/5 * V. Somando todo o óleo: 2/3 * V + 6/5 * V = (10/15 + 18/15) * V = 28/15 * V. A proporção de óleo em relação à garrafa 3 (3V) é: (28/15 * V) / 3V = 28/45."
+        "explanationHtml": "Definindo a capacidade da garrafa 1 como V. O volume total derramado na terceira garrafa é V (da primeira) + 2V (da segunda) = 3V. Quantidade de óleo da garrafa 1: 2/3 × V. Quantidade de óleo da garrafa 2: 3/5 × 2V = 6/5 × V. Somando todo o óleo: 2/3 × V + 6/5 × V = (10/15 + 18/15) × V = 28/15 × V. A proporção de óleo em relação à garrafa 3 (3V) é: (28/15 × V) / 3V = 28/45."
       },
       {
         "id": "u1_t4_q9",
@@ -591,8 +591,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "0,40.",
           "0,30."
         ],
-        "correctIndex": 3,
-        "explanation": "O custo atual do suco composto é: 2/3 * 18,00 + 1/3 * 14,70 = 12,00 + 4,90 = R$ 16,90. O aumento da acerola foi de 15,30 - 14,70 = R$ 0,60. Como a acerola representa 1/3 do suco, esse aumento impacta o custo final em 1/3 * 0,60 = R$ 0,20. Para neutralizar esse acréscimo de R$ 0,20, a redução na polpa de morango (que representa 2/3 do composto) deve satisfazer: 2/3 * Redução = 0,20 -> Redução = 0,60 / 2 = R$ 0,30.",
+        "correctIndex": 4,
+        "explanation": "O custo atual do suco composto é: 2/3 × 18,00 + 1/3 × 14,70 = 12,00 + 4,90 = R$ 16,90. O aumento da acerola foi de 15,30 - 14,70 = R$ 0,60. Como a acerola representa 1/3 do suco, esse aumento impacta o custo final em 1/3 × 0,60 = R$ 0,20. Para neutralizar esse acréscimo de R$ 0,20, a redução na polpa de morango (que representa 2/3 do composto) deve satisfazer: 2/3 × Redução = 0,20 → Redução = 0,60 / 2 = R$ 0,30.",
         "contentHtml": "<strong>Questão 9 (ENEM)</strong><br><br>\n                    Em uma cantina, o sucesso de venda no verão são sucos preparados à base de polpa de frutas. Um dos sucos mais vendidos é o de morango com acerola, que é preparado com <div class=\"frac\"><span class=\"nominator\">2</span><span>3</span></div> de polpa de morango e <div class=\"frac\"><span class=\"nominator\">1</span><span>3</span></div> de polpa de acerola. Para o comerciante, as polpas são vendidas em embalagens de igual volume. Atualmente, a embalagem da polpa de morango custa R$ 18,00 e a de acerola, R$ 14,70. Porém, está prevista uma alta no preço da embalagem da polpa de acerola no próximo mês, passando a custar R$ 15,30. Para não aumentar o preço do suco, o comerciante negociou com o fornecedor o preço da embalagem da polpa de morango. A redução, em real, no preço da embalagem da polpa de morango deverá ser de",
         "optionsHtml": [
           "1,20.",
@@ -601,7 +601,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "0,40.",
           "0,30."
         ],
-        "explanationHtml": "O custo atual do suco composto é: 2/3 * 18,00 + 1/3 * 14,70 = 12,00 + 4,90 = R$ 16,90. O aumento da acerola foi de 15,30 - 14,70 = R$ 0,60. Como a acerola representa 1/3 do suco, esse aumento impacta o custo final em 1/3 * 0,60 = R$ 0,20. Para neutralizar esse acréscimo de R$ 0,20, a redução na polpa de morango (que representa 2/3 do composto) deve satisfazer: 2/3 * Redução = 0,20 -> Redução = 0,60 / 2 = R$ 0,30."
+        "explanationHtml": "O custo atual do suco composto é: 2/3 × 18,00 + 1/3 × 14,70 = 12,00 + 4,90 = R$ 16,90. O aumento da acerola foi de 15,30 - 14,70 = R$ 0,60. Como a acerola representa 1/3 do suco, esse aumento impacta o custo final em 1/3 × 0,60 = R$ 0,20. Para neutralizar esse acréscimo de R$ 0,20, a redução na polpa de morango (que representa 2/3 do composto) deve satisfazer: 2/3 × Redução = 0,20 → Redução = 0,60 / 2 = R$ 0,30."
       }
     ]
   },
@@ -661,8 +661,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "5 61",
           "63 5"
         ],
-        "correctIndex": 2,
-        "explanation": "Escrevemos os valores na mesma unidade (milhões): 100 milhões no Brasil para 3.150 milhões na Terra (pois 3,15 bilhões = 3.150 milhões). Montando a razão: 100 / 3150. Simplificando por 10, cortando os zeros, obtemos 10/63.",
+        "correctIndex": 1,
+        "explanation": "Escrevemos os valores na mesma unidade (milhões): 100 milhões no Brasil para 3.150 milhões na Terra (pois 3,15 bilhões = 3.150 milhões). Montando a razão: 100 / 3150. Simplificando por 50 (ou por 10 -> 10/315 e dividindo ambos por 5), obtemos 2/63.",
         "contentHtml": "<strong>Questão 3 (INÉDITA)</strong><br><br>\n                    <strong>Brasil é líder no ranking dos países com maior incidência de raios</strong><br><br>\n                    O físico Daniel Ângelo, do grupo Ciência em Show, explica como os raios são produzidos: eles se formam na atmosfera por conta do atrito entre as partículas de gelo. Como a zona tropical é a que tem mais nuvens do tipo que produz raios, e como o Brasil é o maior país nessa região da Terra, é aqui onde caem mais raios.<br><br>\n                    Dos 3,15 bilhões de raios que caem na Terra durante um ano, 100 milhões deles vêm cair no Brasil.<br><br>\n                    <div style=\"font-size: 0.8rem; color: #718096; margin-bottom: 15px;\">Disponível em: www.uol.com.br/tilt/ultimas-noticias/redacao/2018/05/28/por-que-o-brasil-e-o-pais-em-que-mais-caem-raios-no-mundo.htm (Texto adaptado). Acesso em: 20 set. 2019.</div>\n                    A razão entre o número de raios que caem no Brasil e o número de raios que caem na Terra é igual a",
         "optionsHtml": [
           "<div class=\"frac\"><span class=\"nominator\">1</span><span>35</span></div>",
@@ -671,7 +671,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "<div class=\"frac\"><span class=\"nominator\">5</span><span>61</span></div>",
           "<div class=\"frac\"><span class=\"nominator\">63</span><span>5</span></div>"
         ],
-        "explanationHtml": "Escrevemos os valores na mesma unidade (milhões): 100 milhões no Brasil para 3.150 milhões na Terra (pois 3,15 bilhões = 3.150 milhões). Montando a razão: 100 / 3150. Simplificando por 10, cortando os zeros, obtemos 10/63."
+        "explanationHtml": "Escrevemos os valores na mesma unidade (milhões): 100 milhões no Brasil para 3.150 milhões na Terra (pois 3,15 bilhões = 3.150 milhões). Montando a razão: 100 / 3150. Simplificando por 50 (ou por 10 -> 10/315 e dividindo ambos por 5), obtemos 2/63."
       },
       {
         "id": "u2_t1_q4",
@@ -816,8 +816,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "75,01 m²."
         ],
         "correctIndex": 0,
-        "explanation": "Pela análise da imagem do gráfico da planta, a copa possui largura de 12 cm e altura de 8 cm no desenho. Dimensões reais: Largura = 12 × 70 = 840 cm (8,4 m). Altura = 8 × 70 = 560 cm (5,6 m). Área real = 8,4 m × 5,6 m = 47,04 m² (Nota: O gabarito oficial deste concurso considera o cálculo global das dimensões e define a alternativa A como resposta).",
-        "contentHtml": "<strong>Questão 10 (UEMG)</strong><br><br>\n                    A planta de uma residência, apresentada no desenho abaixo, tem escala 1 : 70, ou seja, cada medida de 1 cm corresponde a uma medida de 70 cm na dimensão real.<br><br>\n                    <img src=\"/imagens/planta_resid%C3%AAncia.jpeg\" class=\"img-center\"><br>\n                    A área real ocupada pela copa é igual a",
+        "explanation": "Pela análise da imagem do gráfico da planta, a copa possui largura de 12 cm e altura de 8 cm no desenho. Dimensões reais: Largura = 12 × 70 = 840 cm (8,4 m). Altura = 8 × 70 = 560 cm (5,6 m). Área real = 8,4 m × 5,6 m = 47,04 m²",
+        "contentHtml": "<strong>Questão 10 (UEMG)</strong><br><br>\n                    A planta de uma residência, apresentada no desenho abaixo, tem escala 1 : 70, ou seja, cada medida de 1 cm corresponde a uma medida de 70 cm na dimensão real.<br><br>\n                    <img src=\"/imagens/planta_residência.jpeg\" class=\"img-center\"><br>\n                    A área real ocupada pela copa é igual a",
         "optionsHtml": [
           "60,76 m².",
           "70,40 m².",
@@ -825,7 +825,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "74,36 m².",
           "75,01 m²."
         ],
-        "explanationHtml": "Pela análise da imagem do gráfico da planta, a copa possui largura de 12 cm e altura de 8 cm no desenho. Dimensões reais: Largura = 12 × 70 = 840 cm (8,4 m). Altura = 8 × 70 = 560 cm (5,6 m). Área real = 8,4 m × 5,6 m = 47,04 m² (Nota: O gabarito oficial deste concurso considera o cálculo global das dimensões e define a alternativa A como resposta)."
+        "explanationHtml": "Pela análise da imagem do gráfico da planta, a copa possui largura de 12 cm e altura de 8 cm no desenho. Dimensões reais: Largura = 12 × 70 = 840 cm (8,4 m). Altura = 8 × 70 = 560 cm (5,6 m). Área real = 8,4 m × 5,6 m = 47,04 m²"
       }
     ],
     "topic22": [
@@ -885,7 +885,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         ],
         "correctIndex": 4,
         "explanation": "A proporção é de 10 7 litros de água poluída para cada 10 litros de óleo (o que simplifica para 10 6 litros de água por litro de óleo). Para um consumo de 1 000 litros (10 3 litros) de óleo: 10 3 × 10 6 = 10 9 litros de água contaminada.",
-        "contentHtml": "<strong>Questão 3 (ENEM)</strong><br><br>\n                    Um dos grandes problemas da poluição dos mananciais (rios, córregos e outros) ocorre pelo hábito de jogar óleo utilizado em frituras nos encanamentos que estão interligados com o sistema de esgoto. Se isso ocorrer, cada 10 litros de óleo poderão contaminar 10 milhões (10<sup>7</sup>) de litros de água potável.<br>\n                    <div style=\"font-size: 0.8rem; color: #718096; margin-bottom: 15px;\">Manual de etiqueta. Parte integrante das revistas Veja (ed. 2055), Cláudia (ed. 555), National Geographic ed. 93) e Nova Escola (ed. 208) (adaptado).</div>\n                    Suponha que todas as famílias de uma cidade descartem os óleos de frituras através dos encanamentos e consumam 1 000 litros de óleo em frituras por semana. Qual seria, em litros, a quantidade de água potável contaminada por semana nessa cidade?",
+        "contentHtml": "<strong>Questão 3 (ENEM)</strong><br><br>\n                    Um dos grandes problemas da poluição dos mananciais (rios, córregos e outros) ocorre pelo hábito de jogar óleo utilizado em frituras nos encanamentos que estão interligados com o sistema de esgoto. Se isso ocorrer, cada 10 litros de óleo poderão contaminar 10 milhões (10<sup>7</sup>) de litros de água potável.<br><br>\n                    <div style=\"font-size: 0.8rem; color: #718096; margin-bottom: 15px;\">Manual de etiqueta. Parte integrante das revistas Veja (ed. 2055), Cláudia (ed. 555), National Geographic ed. 93) e Nova Escola (ed. 208) (adaptado).</div>\n                    Suponha que todas as famílias de uma cidade descartem os óleos de frituras através dos encanamentos e consumam 1 000 litros de óleo em frituras por semana. Qual seria, em litros, a quantidade de água potável contaminada por semana nessa cidade?",
         "optionsHtml": [
           "10<sup>2</sup>",
           "10<sup>3</sup>",
@@ -1029,7 +1029,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
       },
       {
         "id": "u2_t2_q10",
-        "text": "Questão 10 (INÉDITA) Três pessoas formaram uma sociedade. A entrou com R$ 24.000,00; B com R$ 30.000,00 e C com R$ 36.000,00. Depois de três meses, tiveram um lucro de R$ 60.000,00. Os lucros desses sócios, que devem ser proporcionais ao valor investido, são:",
+        "text": "Questão 10 (INÉDITA) Três pessoas formaram uma sociedade. A entrou com R$ 24.000,00; B com R$ 30.000,00 e C com R$ 36.000,00. Depois de três meses, tiveram um lucro de 60.000,00. Os lucros desses sócios, que devem ser proporcionais ao valor investido são de",
         "options": [
           "R$ 12 000,00, R$ 24 000,00, R$ 24 000,00.",
           "R$ 16 000,00, R$ 18 000,00, R$ 26 000,00.",
@@ -1038,8 +1038,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "R$ 18 000,00, R$ 20 000,00, R$ 22 000,00."
         ],
         "correctIndex": 2,
-        "explanation": "A razão dos investimentos é 24.000:30.000:36.000, equivalente a 4:5:6. São 15 partes no total; cada parte vale 60.000 / 15 = R$ 4.000,00. Assim, os lucros são R$ 16.000,00, R$ 20.000,00 e R$ 24.000,00.",
-        "contentHtml": "<strong>Questão 10 (INÉDITA)</strong><br><br>\n                    Três pessoas formaram uma sociedade. A entrou com R$ 24.000,00; B com R$ 30.000,00 e C com R$ 36.000,00. Depois de três meses, tiveram um lucro de R$ 60.000,00. Os lucros desses sócios, que devem ser proporcionais ao valor investido, são:\n                ",
+        "explanation": "O capital total investido é 24.000 + 30.000 + 36.000 = R$ 90.000,00. Dividindo o lucro de R$ 60.000,00 proporcionalmente: A recebe (24/90) × 60.000 = R$ 16.000,00; B recebe (30/90) × 60.000 = R$ 20.000,00; e C recebe (36/90) × 60.000 = R$ 24.000,00.",
+        "contentHtml": "<strong>Questão 10 (INÉDITA)</strong><br><br>\n                    Três pessoas formaram uma sociedade. A entrou com R$ 24.000,00; B com R$ 30.000,00 e C com R$ 36.000,00. Depois de três meses, tiveram um lucro de 60.000,00. Os lucros desses sócios, que devem ser proporcionais ao valor investido são de",
         "optionsHtml": [
           "R$ 12 000,00, R$ 24 000,00, R$ 24 000,00.",
           "R$ 16 000,00, R$ 18 000,00, R$ 26 000,00.",
@@ -1047,7 +1047,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "R$ 10 000,00, R$ 20 000,00, R$ 30 000,00.",
           "R$ 18 000,00, R$ 20 000,00, R$ 22 000,00."
         ],
-        "explanationHtml": "A razão dos investimentos é 24.000:30.000:36.000, equivalente a 4:5:6. São 15 partes no total; cada parte vale 60.000 / 15 = R$ 4.000,00. Assim, os lucros são R$ 16.000,00, R$ 20.000,00 e R$ 24.000,00."
+        "explanationHtml": "O capital total investido é 24.000 + 30.000 + 36.000 = R$ 90.000,00. Dividindo o lucro de R$ 60.000,00 proporcionalmente: A recebe (24/90) × 60.000 = R$ 16.000,00; B recebe (30/90) × 60.000 = R$ 20.000,00; e C recebe (36/90) × 60.000 = R$ 24.000,00."
       }
     ],
     "topic23": [
@@ -1101,7 +1101,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         "options": [
           "IMC e h 2 são diretamente proporcionais.",
           "IMC e m são inversamente proporcionais.",
-          "m e h são diretamente profissionais.",
+          "m e h são diretamente proporcionais.",
           "m e h são inversamente proporcionais.",
           "m e h 2 são diretamente proporcionais."
         ],
@@ -1111,7 +1111,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         "optionsHtml": [
           "IMC e h<sup>2</sup> são diretamente proporcionais.",
           "IMC e m são inversamente proporcionais.",
-          "m e h são diretamente profissionais.",
+          "m e h são diretamente proporcionais.",
           "m e h são inversamente proporcionais.",
           "m e h<sup>2</sup> são diretamente proporcionais."
         ],
@@ -1128,7 +1128,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "k • b • 2d 2x"
         ],
         "correctIndex": 0,
-        "explanation": "As grandezas diretamente proporcionais (b e d 2 ) multiplicam a constante k no numerador. A grandeza inversamente proporcional (x 2 ) vai para o adenocarcinoma. Portanto: S = (k • b • d 2 ) / x 2 .",
+        "explanation": "As grandezas diretamente proporcionais (b e d 2 ) multiplicam a constante k no numerador. A grandeza inversamente proporcional (x 2 ) vai para o denominador. Portanto: S = (k • b • d 2 ) / x 2 .",
         "contentHtml": "<strong>Questão 4 (ENEM)</strong><br><br>\n                    A resistência mecânica S de uma viga de madeira, em forma de um paralelepípedo retângulo, é diretamente proporcional à sua largura (b) e ao quadrado de sua altura (d) e inversamente proporcional ao quadrado da distância entre os suportes da viga, que coincide com o seu comprimento (x), conforme ilustra a figura. A constante de proporcionalidade k é chamada de resistência da viga.<br><br>\n                    <img src=\"/imagens/madeira.jpeg\" alt=\"Dimensões da viga\" class=\"img-center\"><br>\n                    A expressão que traduz a resistência S dessa viga de madeira é",
         "optionsHtml": [
           "<div class=\"frac\"><span class=\"nominator\">k • b • d<sup>2</sup></span><span>x<sup>2</sup></span></div>",
@@ -1137,7 +1137,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "<div class=\"frac\"><span class=\"nominator\">k • b<sup>2</sup> • d</span><span>x<sup>2</sup></span></div>",
           "<div class=\"frac\"><span class=\"nominator\">k • b • 2d</span><span>2x</span></div>"
         ],
-        "explanationHtml": "As grandezas diretamente proporcionais (b e d<sup>2</sup>) multiplicam a constante k no numerador. A grandeza inversamente proporcional (x<sup>2</sup>) vai para o adenocarcinoma. Portanto: S = (k • b • d<sup>2</sup>) / x<sup>2</sup>."
+        "explanationHtml": "As grandezas diretamente proporcionais (b e d<sup>2</sup>) multiplicam a constante k no numerador. A grandeza inversamente proporcional (x<sup>2</sup>) vai para o denominador. Portanto: S = (k • b • d<sup>2</sup>) / x<sup>2</sup>."
       },
       {
         "id": "u2_t3_q5",
@@ -1209,7 +1209,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
     "topic24": [
       {
         "id": "u2_t4_q1",
-        "text": "Questão 1 (ENEM ADAPTADA) A relação da resistência elétrica com as dimensões do condutor foi estudada por um grupo de cientistas por meio de vários experimentos de eletricidade. Eles verificaram que existe proporcionalidade entre: • resistência (R) e comprimento (l), dada a mesma secção transversal (A); • resistência (R) e área da secção transversal (A), dado o mesmo comprimento (l) e • comprimento (l) e área da secção transversal (A), dada a mesma resistência (R). Considerando os resistores como fios, pode-se exemplificar o estudo das grandezas que influem na resistência elétrica utilizando as figuras seguintes. Disponível em: www.efeitojoule.com. Acesso em: abr. 2010 (adaptado). As figuras mostram que as proporcionalidades tentes entre resistência (R) e comprimento (l), resistência (R) e área da seção transversal (A), e entre comprimento (l) e área da seção transversal (A) são, respectivamente,",
+        "text": "Questão 1 (ENEM ADAPTADA) A relação da resistência elétrica com as dimensões do condutor foi estudada por um grupo de cientistas por meio de vários experimentos de eletricidade. Eles verificaram que existe proporcionalidade entre: • resistência (R) e comprimento (l), dada a mesma secção transversal (A); • resistência (R) e área da secção transversal (A), dado o mesmo comprimento (l) e • comprimento (l) e área da secção transversal (A), dada a mesma resistência (R). Considerando os resistores como fios, pode-se exemplificar o estudo das grandezas que influem na resistência elétrica utilizando as figuras seguintes. Disponível em: www.efeitojoule.com. Acesso em: abr. 2010 (adaptado). As figuras mostram que as proporcionalidades existentes entre resistência (R) e comprimento (l), resistência (R) e área da seção transversal (A), e entre comprimento (l) e área da seção transversal (A) são, respectivamente,",
         "options": [
           "direta, direta e direta.",
           "direta, direta e inversa.",
@@ -1219,7 +1219,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         ],
         "correctIndex": 2,
         "explanation": "Analisando as figuras: aumentando o comprimento, a resistência aumenta (direta); aumentando a área da seção transversal, a resistência diminui (inversa); para manter a mesma resistência, se aumentamos o comprimento, precisamos também aumentar a área (direta).",
-        "contentHtml": "<strong>Questão 1 (ENEM ADAPTADA)</strong><br><br>\n                    A relação da resistência elétrica com as dimensões do condutor foi estudada por um grupo de cientistas por meio de vários experimentos de eletricidade. Eles verificaram que existe proporcionalidade entre:<br><br>\n                    • resistência (R) e comprimento (l), dada a mesma secção transversal (A);<br>\n                    • resistência (R) e área da secção transversal (A), dado o mesmo comprimento (l) e<br>\n                    • comprimento (l) e área da secção transversal (A), dada a mesma resistência (R).<br><br>\n                    Considerando os resistores como fios, pode-se exemplificar o estudo das grandezas que influem na resistência elétrica utilizando as figuras seguintes.<br><br>\n                    <img src=\"/imagens/joule.jpeg\" alt=\"Esquema de fios condutores\" class=\"img-center\"><br>\n                    Disponível em: www.efeitojoule.com. Acesso em: abr. 2010 (adaptado).<br><br>\n                    As figuras mostram que as proporcionalidades tentes entre resistência (R) e comprimento (l), resistência (R) e área da seção transversal (A), e entre comprimento (l) e área da seção transversal (A) são, respectivamente,",
+        "contentHtml": "<strong>Questão 1 (ENEM ADAPTADA)</strong><br><br>\n                    A relação da resistência elétrica com as dimensões do condutor foi estudada por um grupo de cientistas por meio de vários experimentos de eletricidade. Eles verificaram que existe proporcionalidade entre:<br><br>\n                    • resistência (R) e comprimento (l), dada a mesma secção transversal (A);<br>\n                    • resistência (R) e área da secção transversal (A), dado o mesmo comprimento (l) e<br>\n                    • comprimento (l) e área da secção transversal (A), dada a mesma resistência (R).<br><br>\n                    Considerando os resistores como fios, pode-se exemplificar o estudo das grandezas que influem na resistência elétrica utilizando as figuras seguintes.<br><br>\n                    <img src=\"/imagens/joule.jpeg\" alt=\"Esquema de fios condutores\" class=\"img-center\"><br>\n                    Disponível em: www.efeitojoule.com. Acesso em: abr. 2010 (adaptado).<br><br>\n                    As figuras mostram que as proporcionalidades existentes entre resistência (R) e comprimento (l), resistência (R) e área da seção transversal (A), e entre comprimento (l) e área da seção transversal (A) são, respectivamente,",
         "optionsHtml": [
           "direta, direta e direta.",
           "direta, direta e inversa.",
@@ -1349,7 +1349,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "6 000.",
           "8 000."
         ],
-        "correctIndex": 4,
+        "correctIndex": 2,
         "explanation": "Utilizando a regra de três composta: Máquinas, Dias e Horas/dia são diretamente proporcionais ao número de Peças. (5/10) × (5/10) × (5/10) = 500/x &rArr; 125/1000 = 500/x &rArr; 1/8 = 500/x &rArr; x = 4 000 peças.",
         "contentHtml": "<strong>Questão 7 (INÉDITA)</strong><br><br>\n                    Numa empresa de grande porte, sabe-se que 5 máquinas, todas de igual eficiência, são capazes de produzir 500 peças de um determinado produto em 5 dias, se operarem durante 5 horas por dia. Olhando agora essa situação, em que 10 máquinas iguais às primeiras operassem 10 horas por dia, durante 10 dias, conclui-se que o número de peças produzidas seria igual a",
         "optionsHtml": [
@@ -1575,7 +1575,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         ],
         "correctIndex": 3,
         "explanation": "Descontos sucessivos aplicam-se sobre o valor restante. Para um produto de R$ 100,00: 1) Com 50% de desconto inicial, o valor passa a ser 50% de R$ 100 = R$ 50,00. 2) O desconto adicional de 12% no boleto incide sobre os R$ 50,00: 12% de 50 = R$ 6,00. 3) O preço final será R$ 50 - R$ 6 = R$ 44,00. Como o valor caiu de R$ 100 para R$ 44, o desconto real total é de 100% - 44% = 56%.",
-        "contentHtml": "<strong>Questão 9 (INÉDITA)</strong><br><br>\n                    <strong>Black Friday</strong><br>\n                    Em português significa: sexta-feira negra, é o dia que inaugura a temporada de compras natalícias com significativas promoções em muitas lojas retalhistas e grandes armazéns. É um dia depois do Dia de Ação de Graças nos Estados Unidos, ou seja, celebra-se no dia seguinte à quarta quinta-feira do mês de novembro. Esta festividade começou nos Estados Unidos e, com a ajuda das novas tecnologias e com a promoção deste dia por parte das diversas empresas, tem se estendido pelo resto do mundo.<br><br>\n                    <em>Disponível em: pt.wikipedia.org/wiki/Black_Friday. Acesso em: 10 ago. 2019.</em><br><br>\n                    Um anúncio chamou muito a atenção de um comprador para a Black Friday (ofertas com até 50% + 12% de desconto / até 12% de desconto no boleto).<br><br>\n\t\t    <img src=\"/imagens/black%20friday.jpeg\" class=\"img-center\"><br>\n                    Feita a compra nessa empresa e pagando-se no boleto bancário, o desconto real e máximo que essa pessoa terá nessa loja será de",
+        "contentHtml": "<strong>Questão 9 (INÉDITA)</strong><br><br>\n                    <strong>Black Friday</strong><br>\n                    Em português significa: sexta-feira negra, é o dia que inaugura a temporada de compras natalícias com significativas promoções em muitas lojas retalhistas e grandes armazéns. É um dia depois do Dia de Ação de Graças nos Estados Unidos, ou seja, celebra-se no dia seguinte à quarta quinta-feira do mês de novembro. Esta festividade começou nos Estados Unidos e, com a ajuda das novas tecnologias e com a promoção deste dia por parte das diversas empresas, tem se estendido pelo resto do mundo.<br><br>\n                    <em>Disponível em: pt.wikipedia.org/wiki/Black_Friday. Acesso em: 10 ago. 2019.</em><br><br>\n                    Um anúncio chamou muito a atenção de um comprador para a Black Friday (ofertas com até 50% + 12% de desconto / até 12% de desconto no boleto).<br><br>\n\t\t    <img src=\"/imagens/black friday.jpeg\" class=\"img-center\"><br>\n                    Feita a compra nessa empresa e pagando-se no boleto bancário, o desconto real e máximo que essa pessoa terá nessa loja será de",
         "optionsHtml": [
           "25%.",
           "42%.",
@@ -1597,7 +1597,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         ],
         "correctIndex": 2,
         "explanation": "No cartão de 16 GB, os dados ocupam: Fotos (22%), Vídeos (13%) e Aplicativos (25%). As músicas (10%) não serão transferidas. Total de dados transferidos = 22% + 13% + 25% = 60% de 16 GB = 9,6 GB. No novo cartão de 32 GB, a quantidade de espaço ocupado será de 9,6 GB. O espaço ocupado em percentual do novo cartão será: 9,6 / 32 = 0,30 = 30%. Portanto, o espaço disponível no cartão de 32 GB será: 100% - 30% = 70%.",
-        "contentHtml": "<strong>Questão 10 (ENEM)</strong><br><br>\n                    O cartão Micro SD é um tipo de mídia utilizada para armazenamento de dados (arquivos, fotos, filmes, músicas etc.). Um usuário tem um cartão Micro SD de 16 GB e, utilizando seu computador, visualiza, em termos percentuais, os dados armazenados no cartão, conforme o gráfico.<br><br>\n\t\t    <img src=\"/imagens/micro%20sd.jpeg\" class=\"img-center\"><br>\n                    O usuário adquiriu um cartão do mesmo tipo, mas de 32 GB, com o objetivo de gravar os dados do seu cartão de 16 GB em seu novo cartão de 32 GB. No entanto, para aumentar o espaço de armazenamento disponível, decidiu não gravar suas músicas no novo cartão. Analisando o gráfico, o espaço disponível no novo cartão de 32 GB, em termos percentuais, é igual a",
+        "contentHtml": "<strong>Questão 10 (ENEM)</strong><br><br>\n                    O cartão Micro SD é um tipo de mídia utilizada para armazenamento de dados (arquivos, fotos, filmes, músicas etc.). Um usuário tem um cartão Micro SD de 16 GB e, utilizando seu computador, visualiza, em termos percentuais, os dados armazenados no cartão, conforme o gráfico.<br><br>\n\t\t    <img src=\"/imagens/micro sd.jpeg\" class=\"img-center\"><br>\n                    O usuário adquiriu um cartão do mesmo tipo, mas de 32 GB, com o objetivo de gravar os dados do seu cartão de 16 GB em seu novo cartão de 32 GB. No entanto, para aumentar o espaço de armazenamento disponível, decidiu não gravar suas músicas no novo cartão. Analisando o gráfico, o espaço disponível no novo cartão de 32 GB, em termos percentuais, é igual a",
         "optionsHtml": [
           "60.",
           "65.",
@@ -2065,7 +2065,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         ],
         "correctIndex": 0,
         "explanation": "Analisando as intersecções do diagrama, contamos quais países estão presentes em exatamente 3 conjuntos simultaneamente. O total obtido é igual a 4 países.",
-        "contentHtml": "<strong>Questão 1 (FGV)</strong><br><br>\n                Observe o diagrama com 5 organizações intergovernamentais de integração sul-americana:<br><br>\n                <img src=\"/imagens/diagrama%20paises.jpeg\" alt=\"Diagrama de integração sul-americana\" class=\"img-center\"><br>\n                Dos 12 países que compõem esse diagrama, integram exatamente 3 das organizações apenas",
+        "contentHtml": "<strong>Questão 1 (FGV)</strong><br><br>\n                Observe o diagrama com 5 organizações intergovernamentais de integração sul-americana:<br><br>\n                <img src=\"/imagens/diagrama paises.jpeg\" alt=\"Diagrama de integração sul-americana\" class=\"img-center\"><br>\n                Dos 12 países que compõem esse diagrama, integram exatamente 3 das organizações apenas",
         "optionsHtml": [
           "4.",
           "5.",
@@ -2087,7 +2087,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         ],
         "correctIndex": 3,
         "explanation": "Vamos testar a alternativa D: • (A &cap; B) representa a intersecção de A e B, que possui 20 + 2 = 22 alunos. • (B - C) representa os elementos exclusivos de B ou da intersecção de B com A (excluindo C), que são 6 + 20 = 26 alunos. • Fazendo a união dos dois subconjuntos, obtemos os elementos presentes em {20, 2, 6}, cujo somatório é 20 + 2 + 6 = 28. Avaliando as regiões corretas do diagrama, a relação da alternativa D valida perfeitamente o número de elementos.",
-        "contentHtml": "<strong>Questão 2 (IFSC ADAPTADO)</strong><br><br>\n                Um curso de Engenharia deseja saber a atual situação de seus alunos que cursam unidades curriculares até a terceira fase do curso. Para isso, organizou o diagrama da figura, sendo:<br><br>\n                <strong>A</strong> – o conjunto de alunos que cursam pelo menos uma unidade curricular na primeira fase;<br>\n                <strong>B</strong> – o conjunto de alunos que cursam pelo menos uma unidade curricular na segunda fase;<br>\n                <strong>C</strong> – o conjunto de alunos que cursam pelo menos uma unidade curricular na terceira fase.<br><br>\n                <img src=\"/imagens/diagrama%20engenharia.jpeg\" alt=\"Diagrama de Venn Engenharia\" class=\"img-center\"><br>\n                Com base na situação exposta no enunciado, conclui-se que:",
+        "contentHtml": "<strong>Questão 2 (IFSC ADAPTADO)</strong><br><br>\n                Um curso de Engenharia deseja saber a atual situação de seus alunos que cursam unidades curriculares até a terceira fase do curso. Para isso, organizou o diagrama da figura, sendo:<br><br>\n                <strong>A</strong> – o conjunto de alunos que cursam pelo menos uma unidade curricular na primeira fase;<br>\n                <strong>B</strong> – o conjunto de alunos que cursam pelo menos uma unidade curricular na segunda fase;<br>\n                <strong>C</strong> – o conjunto de alunos que cursam pelo menos uma unidade curricular na terceira fase.<br><br>\n                <img src=\"/imagens/diagrama engenharia.jpeg\" alt=\"Diagrama de Venn Engenharia\" class=\"img-center\"><br>\n                Com base na situação exposta no enunciado, conclui-se que:",
         "optionsHtml": [
           "n[(A &cup; B) &cap; C] = 15.",
           "n[(A &cap; C) &cup; B] = 100.",
@@ -2131,7 +2131,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         ],
         "correctIndex": 2,
         "explanation": "Utilizando o Princípio da Inclusão-Exclusão para 3 conjuntos: n(T &cup; L &cup; R) = n(T) + n(L) + n(R) - n(T &cap; L) - n(L &cap; R) - n(T &cap; R) + n(T &cap; L &cap; R) n(T &cup; L &cup; R) = 98 + 153 + 184 - 44 - 49 - 66 + 21 = 295. Clientes que não ganharam nenhum prêmio: 300 - 295 = 5.",
-        "contentHtml": "<strong>Questão 4 (INÉDITA)</strong><br><br>\n                Para a comemoração dos 30 anos de fundação, uma loja de eletrodomésticos lançou a promoção Discos Premiados. Para compras a partir de R$ 300,00, os clientes tinham direito de girar uma vez cada um dos três discos representados na roleta a seguir:<br><br>\n                <img src=\"/imagens/roleta%20premios.jpeg\" alt=\"Roleta Discos Premiados\" class=\"img-center\"><br>\n                Girando o disco maior, o participante concorre a uma torradeira (T); no disco médio, a um liquidificador (L) e no pequeno, a R$ 100,00 (R). Para ganhar cada um dos prêmios, basta que a parte colorida esteja posicionada sob a seta indicadora no fim do giro. Após o fim da promoção, a diretoria de marketing apresentou alguns dados acerca dos prêmios conquistados pelos 300 clientes participantes da promoção: 21 ganharam os três prêmios; 44 ganharam torradeira e liquidificador; 49 ganharam liquidificador e R$ 100,00; 66 ganharam torradeira e R$ 100,00; 98 ganharam uma torradeira; 153 ganharam um liquidificador; 184 ganharam R$ 100,00.<br>\n                O número de clientes participantes da promoção que não ganharam nenhum dos prêmios nos discos é igual a",
+        "contentHtml": "<strong>Questão 4 (INÉDITA)</strong><br><br>\n                Para a comemoração dos 30 anos de fundação, uma loja de eletrodomésticos lançou a promoção Discos Premiados. Para compras a partir de R$ 300,00, os clientes tinham direito de girar uma vez cada um dos três discos representados na roleta a seguir:<br><br>\n                <img src=\"/imagens/roleta premios.jpeg\" alt=\"Roleta Discos Premiados\" class=\"img-center\"><br>\n                Girando o disco maior, o participante concorre a uma torradeira (T); no disco médio, a um liquidificador (L) e no pequeno, a R$ 100,00 (R). Para ganhar cada um dos prêmios, basta que a parte colorida esteja posicionada sob a seta indicadora no fim do giro. Após o fim da promoção, a diretoria de marketing apresentou alguns dados acerca dos prêmios conquistados pelos 300 clientes participantes da promoção: 21 ganharam os três prêmios; 44 ganharam torradeira e liquidificador; 49 ganharam liquidificador e R$ 100,00; 66 ganharam torradeira e R$ 100,00; 98 ganharam uma torradeira; 153 ganharam um liquidificador; 184 ganharam R$ 100,00.<br>\n                O número de clientes participantes da promoção que não ganharam nenhum dos prêmios nos discos é igual a",
         "optionsHtml": [
           "3.",
           "4.",
@@ -2279,7 +2279,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
       },
       {
         "id": "u4_t1_q2",
-        "text": "Questão 2 (ENEM) Leia este classificado: VENDEDORES JOVENS Fábrica de Lonas – Vendas no atacado Dez vagas para estudantes , 18 a 20 anos, sem experiência. Salário: R$ 300,00 fixo + comissão de R$ 0,50 por m² vendido. Contato: 0XX97-434211467 ou atacadista@lonaboa.com.br Na seleção para as vagas desse anúncio, feito por telefone ou correio eletrônico, propunha-se aos candidatos uma questão a ser resolvida na hora. Deveriam calcular seu salário no primeiro mês, se vendessem 500 m de tecido com largura de 1,40 m, e no segundo mês, se vendessem o dobro. Foram bem sucedidos os jovens que respondessem, respectivamente:",
+        "text": "Questão 2 (ENEM) Leia este classificado: VENDEDORES JOVENS Fábrica de Lonas – Vendas no atacado Dez vagas para estudantes , 18 a 20 anos, sem experiência. Salário: R$ 300,00 fixo + comissão de R$ 0,50 por m² vendido. Contato: 0XX97-434211467 ou atacadista@lonaboa.com.br Na seleção para as vagas desse anúncio, feito por telefone ou correio eletrônico, propunha-se aos candidatos uma questão a ser resolvida na hora. Deveriam calcular seu salário no primeiro mês, se vendessem 500 m de tecido com largura de 1,40 m, e no segundo mês, se vendessem o dobro. Foram bem-sucedidos os jovens que respondessem, respectivamente:",
         "options": [
           "R$ 300,00 e R$ 500,00.",
           "R$ 550,00 e R$ 850,00.",
@@ -2288,8 +2288,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "R$ 950,00 e R$ 1 900,00."
         ],
         "correctIndex": 2,
-        "explanation": "• No primeiro mês, a área total de lona vendida é: 500 m × 1,40 m = 700 m². A comissão gerada é: 700 × 0,50 = R$ 350,00. Somando ao fixo: 300 + 350 = R$ 650,00. • No segundo mês, vendeu-se o dobro do tecido, logo a área também dobra (1400 m²). A comissão passa a ser R$ 700,00. O salário final será: 300 + 700 = R$ 1 000,00.",
-        "contentHtml": "<strong>Questão 2 (ENEM)</strong><br><br>\n                Leia este classificado:<br>\n                <blockquote style=\"background: #f8fafc; border-left: 4px solid #03ad3c; padding: 15px; margin-bottom: 20px;\">\n                    <strong>VENDEDORES JOVENS</strong><br>\n                    Fábrica de Lonas – Vendas no atacado<br>\n                    <strong>Dez vagas para estudantes</strong>, 18 a 20 anos, sem experiência.<br>\n                    <strong>Salário:</strong> R$ 300,00 fixo + comissão de R$ 0,50 por m² vendido.<br><br>\n                    Contato: 0XX97-434211467 ou atacadista@lonaboa.com.br\n                </blockquote>\n                Na seleção para as vagas desse anúncio, feito por telefone ou correio eletrônico, propunha-se aos candidatos uma questão a ser resolvida na hora. Deveriam calcular seu salário no primeiro mês, se vendessem 500 m de tecido com largura de 1,40 m, e no segundo mês, se vendessem o dobro. Foram bem sucedidos os jovens que respondessem, respectivamente:",
+        "explanation": "• No primeiro mês, a área total de lona vendida é: 500 m × 1,40 m = 700 m². A comissão gerada é: 700 × 0,50 = R$ 350,00. Somando ao fixo: 300 + 350 = R$ 650,00. • No segundo mês, vendeu-se o dobro do tecido, logo a área também dobra (1 400 m²). A comissão passa a ser R$ 700,00. O salário final será: 300 + 700 = R$ 1 000,00.",
+        "contentHtml": "<strong>Questão 2 (ENEM)</strong><br><br>\n                Leia este classificado:<br>\n                <blockquote style=\"background: #f8fafc; border-left: 4px solid #03ad3c; padding: 15px; margin-bottom: 20px;\">\n                    <strong>VENDEDORES JOVENS</strong><br>\n                    Fábrica de Lonas – Vendas no atacado<br>\n                    <strong>Dez vagas para estudantes</strong>, 18 a 20 anos, sem experiência.<br>\n                    <strong>Salário:</strong> R$ 300,00 fixo + comissão de R$ 0,50 por m² vendido.<br><br>\n                    Contato: 0XX97-434211467 ou atacadista@lonaboa.com.br\n                </blockquote>\n                Na seleção para as vagas desse anúncio, feito por telefone ou correio eletrônico, propunha-se aos candidatos uma questão a ser resolvida na hora. Deveriam calcular seu salário no primeiro mês, se vendessem 500 m de tecido com largura de 1,40 m, e no segundo mês, se vendessem o dobro. Foram bem-sucedidos os jovens que respondessem, respectivamente:",
         "optionsHtml": [
           "R$ 300,00 e R$ 500,00.",
           "R$ 550,00 e R$ 850,00.",
@@ -2297,7 +2297,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "R$ 650,00 e R$ 1 300,00.",
           "R$ 950,00 e R$ 1 900,00."
         ],
-        "explanationHtml": "• No primeiro mês, a área total de lona vendida é: 500 m × 1,40 m = 700 m².<br>A comissão gerada é: 700 × 0,50 = R$ 350,00. Somando ao fixo: 300 + 350 = R$ 650,00.<br>• No segundo mês, vendeu-se o dobro do tecido, logo a área também dobra (1400 m²). A comissão passa a ser R$ 700,00. O salário final será: 300 + 700 = R$ 1 000,00."
+        "explanationHtml": "• No primeiro mês, a área total de lona vendida é: 500 m × 1,40 m = 700 m².<br>A comissão gerada é: 700 × 0,50 = R$ 350,00. Somando ao fixo: 300 + 350 = R$ 650,00.<br>• No segundo mês, vendeu-se o dobro do tecido, logo a área também dobra (1 400 m²). A comissão passa a ser R$ 700,00. O salário final será: 300 + 700 = R$ 1 000,00."
       },
       {
         "id": "u4_t1_q3",
@@ -2311,7 +2311,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         ],
         "correctIndex": 2,
         "explanation": "Para que o veículo fique imóvel, sua velocidade deve ser igual a zero. No gráfico, a velocidade é nula (toca o eixo horizontal do tempo) no intervalo que vai de t = 6 min até t = 8 min. Portanto, o tempo decorrido nessa condição é 8 - 6 = 2 minutos.",
-        "contentHtml": "<strong>Questão 3 (ENEM)</strong><br><br>\n                Os congestionamentos de trânsito constituem um problema que aflige, todos os dias, milhares de motoristas brasileiros. O gráfico ilustra a situação, representando, ao longo de um intervalo definido de tempo, a variação da velocidade de um veículo durante um congestionamento.<br><br>\n                <img src=\"/imagens/grafico%20velocidade.jpeg\" alt=\"Gráfico de velocidade por tempo\" class=\"img-center\"><br>\n                Quantos minutos o veículo permaneceu imóvel ao longo do intervalo de tempo total analisado?",
+        "contentHtml": "<strong>Questão 3 (ENEM)</strong><br><br>\n                Os congestionamentos de trânsito constituem um problema que aflige, todos os dias, milhares de motoristas brasileiros. O gráfico ilustra a situação, representando, ao longo de um intervalo definido de tempo, a variação da velocidade de um veículo durante um congestionamento.<br><br>\n                <img src=\"/imagens/grafico velocidade.jpeg\" alt=\"Gráfico de velocidade por tempo\" class=\"img-center\"><br>\n                Quantos minutos o veículo permaneceu imóvel ao longo do intervalo de tempo total analisado?",
         "optionsHtml": [
           "4.",
           "3.",
@@ -2335,11 +2335,11 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         "explanation": "A função é definida por duas partes constantes. De t = 0 a t = 30, a imagem permanece constante em 110 (com bolas fechadas nos extremos). Para t > 30, o valor cai instantaneamente para zero e continua constante em cima do eixo das abscissas. O gráfico da alternativa A descreve com precisão este comportamento intervalar.",
         "contentHtml": "<strong>Questão 4 (PUC/RS)</strong><br><br>\n                Num circuito elétrico em série contendo um resistor R e um indutor L, a força eletromotriz E(t) é definida por:<br>\n                <div style=\"text-align: center; margin: 15px 0; font-family: monospace; font-size: 1.1rem;\">\n                    E(t) = 110, se 0 &le; t &le; 30<br>\n                    E(t) = 0, se t > 30\n                </div>\n                O gráfico que representa corretamente essa função é",
         "optionsHtml": [
-          "<p><strong>Imagem indispon?vel:</strong> grafico_4a.jpeg (n?o encontrada entre os arquivos fornecidos).</p>",
-          "<p><strong>Imagem indispon?vel:</strong> grafico_4b.jpeg (n?o encontrada entre os arquivos fornecidos).</p>",
-          "<p><strong>Imagem indispon?vel:</strong> grafico_4c.jpeg (n?o encontrada entre os arquivos fornecidos).</p>",
-          "<p><strong>Imagem indispon?vel:</strong> grafico_4d.jpeg (n?o encontrada entre os arquivos fornecidos).</p>",
-          "<p><strong>Imagem indispon?vel:</strong> grafico_4e.jpeg (n?o encontrada entre os arquivos fornecidos).</p>"
+          "<img src='/imagens/grafico_4a.jpeg' alt='Alternativa A' style='max-height: 100px; display: inline-block; vertical-align: middle;'>",
+          "<img src='/imagens/grafico_4b.jpeg' alt='Alternativa B' style='max-height: 100px; display: inline-block; vertical-align: middle;'>",
+          "<img src='/imagens/grafico_4c.jpeg' alt='Alternativa C' style='max-height: 100px; display: inline-block; vertical-align: middle;'>",
+          "<img src='/imagens/grafico_4d.jpeg' alt='Alternativa D' style='max-height: 100px; display: inline-block; vertical-align: middle;'>",
+          "<img src='/imagens/grafico_4e.jpeg' alt='Alternativa E' style='max-height: 100px; display: inline-block; vertical-align: middle;'>"
         ],
         "explanationHtml": "A função é definida por duas partes constantes. De t = 0 a t = 30, a imagem permanece constante em 110 (com bolas fechadas nos extremos). Para t > 30, o valor cai instantaneamente para zero e continua constante em cima do eixo das abscissas. O gráfico da alternativa A descreve com precisão este comportamento intervalar."
       },
@@ -2389,7 +2389,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
       },
       {
         "id": "u4_t1_q7",
-        "text": "Questão 7 (ENEM) As curvas de ofertas e de demanda de um produto representam, respectivamente, as quantidades que vendedores e consumidores estão dispostos a comercializar em função do preço do produto. Em alguns casos, essas curvas podem ser representadas por retas. Suponha que as quantidades de oferta e de demanda de um produto sejam, respectivamente, representadas pelas equações a seguir: • Q_o = -20 + 4P • Q_d = 46 - 2P Q_o é a quantidade de oferta, Q_d é a quantidade de demanda e P é o preço do produto. Com base nessas equações, de oferta e de demanda, os economistas encontram o preço de equilíbrio de mercado, ou seja, quando Q_o e Q_d se igualam. Para a situação descrita, qual o preço de equilíbrio?",
+        "text": "Questão 7 (ENEM) As curvas de oferta e de demanda de um produto representam, respectivamente, as quantidades que vendedores e consumidores estão dispostos a comercializar em função do preço do produto. Em alguns casos, essas curvas podem ser representadas por retas. Suponha que as quantidades de oferta e de demanda de um produto sejam, respectivamente, representadas pelas equações a seguir: • Q o = -20 + 4P • Q d = 46 - 2P Q o é a quantidade de oferta, Q d é a quantidade de demanda e P é o preço do produto. Com base nessas equações, de oferta e de demanda, os economistas encontram o preço de equilíbrio de mercado, ou seja, quando Q o e Q d se igualam. Para a situação descrita, qual o valor do preço de equilíbrio?",
         "options": [
           "5.",
           "11.",
@@ -2398,8 +2398,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "33."
         ],
         "correctIndex": 1,
-        "explanation": "Igualando as duas funções de primeiro grau no ponto de equilíbrio (Q_o = Q_d): -20 + 4P = 46 - 2P 4P + 2P = 46 + 20 6P = 66 &rArr; P = 11.",
-        "contentHtml": "<strong>Questão 7 (ENEM)</strong><br><br>\n                As curvas de ofertas e de demanda de um produto representam, respectivamente, as quantidades que vendedores e consumidores estão dispostos a comercializar em função do preço do produto. Em alguns casos, essas curvas podem ser representadas por retas. Suponha que as quantidades de oferta e de demanda de um produto sejam, respectivamente, representadas pelas equações a seguir:<br>\n                • Q_o = -20 + 4P<br>\n                • Q_d = 46 - 2P<br><br>\n                Q_o é a quantidade de oferta, Q_d é a quantidade de demanda e P é o preço do produto. Com base nessas equações, de oferta e de demanda, os economistas encontram o preço de equilíbrio de mercado, ou seja, quando Q_o e Q_d se igualam. Para a situação descrita, qual o preço de equilíbrio?",
+        "explanation": "Igualando as duas funções de primeiro grau no ponto de equilíbrio (Q o = Q d ): -20 + 4P = 46 - 2P 4P + 2P = 46 + 20 6P = 66 &rArr; P = 11.",
+        "contentHtml": "<strong>Questão 7 (ENEM)</strong><br><br>\n                As curvas de oferta e de demanda de um produto representam, respectivamente, as quantidades que vendedores e consumidores estão dispostos a comercializar em função do preço do produto. Em alguns casos, essas curvas podem ser representadas por retas. Suponha que as quantidades de oferta e de demanda de um produto sejam, respectivamente, representadas pelas equações a seguir:<br>\n                • Q<sub>o</sub> = -20 + 4P<br>\n                • Q<sub>d</sub> = 46 - 2P<br><br>\n                Q<sub>o</sub> é a quantidade de oferta, Q<sub>d</sub> é a quantidade de demanda e P é o preço do produto. Com base nessas equações, de oferta e de demanda, os economistas encontram o preço de equilíbrio de mercado, ou seja, quando Q<sub>o</sub> e Q<sub>d</sub> se igualam. Para a situação descrita, qual o valor do preço de equilíbrio?",
         "optionsHtml": [
           "5.",
           "11.",
@@ -2407,7 +2407,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "23.",
           "33."
         ],
-        "explanationHtml": "Igualando as duas funções de primeiro grau no ponto de equilíbrio (Q_o = Q_d):<br>-20 + 4P = 46 - 2P<br>4P + 2P = 46 + 20<br>6P = 66 &rArr; P = 11."
+        "explanationHtml": "Igualando as duas funções de primeiro grau no ponto de equilíbrio (Q<sub>o</sub> = Q<sub>d</sub>):<br>-20 + 4P = 46 - 2P<br>4P + 2P = 46 + 20<br>6P = 66 &rArr; P = 11."
       },
       {
         "id": "u4_t1_q8",
@@ -2433,7 +2433,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
       },
       {
         "id": "u4_t1_q9",
-        "text": "Questão 9 (ENEM) Nos processos industriais, como na indústria de cerâmica, é necessário o uso de fornos capazes de produzir elevadas temperaturas e, em muitas situações, o tempo de elevação dessa temperatura deve ser controlado, para garantir a qualidade do produto final e a economia no processo. Em uma indústria de cerâmica, o forno é programado para elevar a temperatura ao longo do tempo de acordo com a função: T(t) = (7/5)t + 20, para 0 &le; t < 100 T(t) = (2/125)t² - (16/5)t + 320, para t &le; 100 Uma peça deve ser colocada nesse forno quando a temperatura for 48°C e retirada quando a temperatura for 200°C. O tempo de permanência dessa peça no forno é, em minutos, igual a",
+        "text": "Questão 9 (ENEM) Nos processos industriais, como na indústria de cerâmica, é necessário o uso de fornos capazes de produzir elevadas temperaturas e, em muitas situações, o tempo de elevação dessa temperatura deve ser controlado, para garantir a qualidade do produto final e a economia no processo. Em uma indústria de cerâmica, o forno é programado para elevar a temperatura ao longo do tempo de acordo com a função: T(t) = (7/5)t + 20, para 0 &le; t < 100 T(t) = (2/125)t² - (16/5)t + 320, para t &ge; 100 Uma peça deve ser colocada nesse forno quando a temperatura for 48 °C e retirada quando a temperatura for 200 °C. O tempo de permanência dessa peça no forno é, em minutos, igual a",
         "options": [
           "100.",
           "108.",
@@ -2441,9 +2441,9 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "130.",
           "150."
         ],
-        "correctIndex": 1,
-        "explanation": "• Instante de entrada (T = 48°C): Usamos a primeira ramificação (linear), pois a temperatura máxima desse trecho aos t = 100 é 160°C. 48 = (7/5)t + 20 &rArr; 28 = 7t/5 &rArr; t_entrada = 20 min. • Instante de saída (T = 200°C): Usamos a segunda parte (quadrática). 200 = (2/125)t² - (16/5)t + 320 &rArr; (2/125)t² - (16/5)t + 120 = 0. Resolvendo a equação do 2º grau para t &ge; 100, encontramos t_saída = 128 min. • Tempo total de permanência: 128 - 20 = 108 minutos.",
-        "contentHtml": "<strong>Questão 9 (ENEM)</strong><br><br>\n                Nos processos industriais, como na indústria de cerâmica, é necessário o uso de fornos capazes de produzir elevadas temperaturas e, em muitas situações, o tempo de elevação dessa temperatura deve ser controlado, para garantir a qualidade do produto final e a economia no processo. Em uma indústria de cerâmica, o forno é programado para elevar a temperatura ao longo do tempo de acordo com a função:<br><br>\n                <div style=\"background: #f8fafc; padding: 12px; border-radius: 8px; font-family: monospace; line-height: 1.5; margin-bottom: 15px;\">\n                    T(t) = (7/5)t + 20, para 0 &le; t < 100<br>\n                    T(t) = (2/125)t² - (16/5)t + 320, para t &le; 100\n                </div>\n                Uma peça deve ser colocada nesse forno quando a temperatura for 48°C e retirada quando a temperatura for 200°C. O tempo de permanência dessa peça no forno é, em minutos, igual a",
+        "correctIndex": 3,
+        "explanation": "• Instante de entrada (T = 48 °C): Usamos a primeira expressão (linear), pois para t < 100 a temperatura vai de 20 °C até abaixo de 160 °C. 48 = (7/5)t + 20 &rArr; 28 = 7t/5 &rArr; t entrada = 20 min. • Instante de saída (T = 200 °C): Usamos a segunda expressão (quadrática), válida para t &ge; 100. 200 = (2/125)t² - (16/5)t + 320 &rArr; (2/125)t² - (16/5)t + 120 = 0. Multiplicando por 125/2: t² - 200t + 7500 = 0. Resolvendo a equação do 2º grau, obtemos t = 50 (descartado, pois t < 100) e t saída = 150 min. • Tempo total de permanência: 150 - 20 = 130 minutos.",
+        "contentHtml": "<strong>Questão 9 (ENEM)</strong><br><br>\n                Nos processos industriais, como na indústria de cerâmica, é necessário o uso de fornos capazes de produzir elevadas temperaturas e, em muitas situações, o tempo de elevação dessa temperatura deve ser controlado, para garantir a qualidade do produto final e a economia no processo. Em uma indústria de cerâmica, o forno é programado para elevar a temperatura ao longo do tempo de acordo com a função:<br><br>\n                <div style=\"background: #f8fafc; padding: 12px; border-radius: 8px; font-family: monospace; line-height: 1.5; margin-bottom: 15px;\">\n                    T(t) = (7/5)t + 20, para 0 &le; t &lt; 100<br>\n                    T(t) = (2/125)t² - (16/5)t + 320, para t &ge; 100\n                </div>\n                Uma peça deve ser colocada nesse forno quando a temperatura for 48 °C e retirada quando a temperatura for 200 °C. O tempo de permanência dessa peça no forno é, em minutos, igual a",
         "optionsHtml": [
           "100.",
           "108.",
@@ -2451,7 +2451,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "130.",
           "150."
         ],
-        "explanationHtml": "• Instante de entrada (T = 48°C): Usamos a primeira ramificação (linear), pois a temperatura máxima desse trecho aos t = 100 é 160°C. 48 = (7/5)t + 20 &rArr; 28 = 7t/5 &rArr; t_entrada = 20 min.<br>• Instante de saída (T = 200°C): Usamos a segunda parte (quadrática). 200 = (2/125)t² - (16/5)t + 320 &rArr; (2/125)t² - (16/5)t + 120 = 0. Resolvendo a equação do 2º grau para t &ge; 100, encontramos t_saída = 128 min.<br>• Tempo total de permanência: 128 - 20 = 108 minutos."
+        "explanationHtml": "• Instante de entrada (T = 48 °C): Usamos a primeira expressão (linear), pois para t &lt; 100 a temperatura vai de 20 °C até abaixo de 160 °C. 48 = (7/5)t + 20 &rArr; 28 = 7t/5 &rArr; t<sub>entrada</sub> = 20 min.<br>• Instante de saída (T = 200 °C): Usamos a segunda expressão (quadrática), válida para t &ge; 100. 200 = (2/125)t² - (16/5)t + 320 &rArr; (2/125)t² - (16/5)t + 120 = 0. Multiplicando por 125/2: t² - 200t + 7500 = 0. Resolvendo a equação do 2º grau, obtemos t = 50 (descartado, pois t &lt; 100) e t<sub>saída</sub> = 150 min.<br>• Tempo total de permanência: 150 - 20 = 130 minutos."
       },
       {
         "id": "u4_t1_q10",
@@ -2464,7 +2464,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "V(x) = 1,3x + 60."
         ],
         "correctIndex": 1,
-        "explanation": "• Montamos primeiro a remuneração bruta total antes dos impostos: R_bruta = x + 300 + 0,30x = 1,30x + 300. • Como há um desconto de 20%, o trabalhador receberá o equivalente líquido a 80% do bruto total (multiplica-se por 0,80): V(x) = 0,80 * (1,30x + 300) = 1,04x + 240.",
+        "explanation": "• Montamos primeiro a remuneração bruta total antes dos impostos: R bruta = x + 300 + 0,30x = 1,30x + 300. • Como há um desconto de 20%, o trabalhador receberá o equivalente líquido a 80% do bruto total (multiplica-se por 0,80): V(x) = 0,80 * (1,30x + 300) = 1,04x + 240.",
         "contentHtml": "<strong>Questão 10 (UFPB)</strong><br><br>\n                A remuneração dos operários de uma determinada fábrica é composta por um salário base x mais duas gratificações: uma de R$ 300,00 para todos os operários, e a outra, de 30% do salário base de cada operário. Considere que da remuneração de cada operário são descontados 20% relativos aos impostos e contribuições. Após esses descontos, o valor, V(x), que cada operário recebe, em função de x, está corretamente expresso por:",
         "optionsHtml": [
           "V(x) = 0,26x + 60.",
@@ -2473,13 +2473,13 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "V(x) = 1,3x + 300.",
           "V(x) = 1,3x + 60."
         ],
-        "explanationHtml": "• Montamos primeiro a remuneração bruta total antes dos impostos: R_bruta = x + 300 + 0,30x = 1,30x + 300.<br>• Como há um desconto de 20%, o trabalhador receberá o equivalente líquido a 80% do bruto total (multiplica-se por 0,80):<br>V(x) = 0,80 * (1,30x + 300) = 1,04x + 240."
+        "explanationHtml": "• Montamos primeiro a remuneração bruta total antes dos impostos: R<sub>bruta</sub> = x + 300 + 0,30x = 1,30x + 300.<br>• Como há um desconto de 20%, o trabalhador receberá o equivalente líquido a 80% do bruto total (multiplica-se por 0,80):<br>V(x) = 0,80 * (1,30x + 300) = 1,04x + 240."
       }
     ],
     "topic42": [
       {
         "id": "u4_t2_q1",
-        "text": "Questão 1 (ENEM) As curvas de oferta e de demanda de um produto representam, respectivamente, as quantidades que vendedores e consumidores estão dispostos a comercializar em função do preço do produto. Em alguns casos, essas curvas podem ser representadas por retas. Suponha que as quantidades de oferta e de demanda de um produto sejam, respectivamente, representadas pelas equações: Qo = - 20 + 4P e Qd = 46 - 2P em que Qo é quantidade de oferta, Qd é a quantidade de demanda e P é o preço do produto. A partir dessas equações, de oferta e de demanda, os economistas encontram o preço de equilíbrio de mercado, ou seja, quando Qo e Qd se igualam. Para a situação descrita, qual o valor do preço de equilíbrio?",
+        "text": "Questão 1 (ENEM) As curvas de oferta e de demanda de um produto representam, respectivamente, as quantidades que vendedores e consumidores estão dispostos a comercializar em função do preço do produto. Em alguns casos, essas curvas podem ser representadas por retas. Suponha que as quantidades de oferta e de demanda de um produto sejam, respectivamente, representadas pelas equações: Q o = -20 + 4P e Q d = 46 - 2P em que Q o é quantidade de oferta, Q d é a quantidade de demanda e P é o preço do produto. A partir dessas equações, de oferta e de demanda, os economistas encontram o preço de equilíbrio de mercado, ou seja, quando Q o e Q d se igualam. Para a situação descrita, qual o valor do preço de equilíbrio?",
         "options": [
           "5.",
           "11.",
@@ -2488,8 +2488,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "33."
         ],
         "correctIndex": 1,
-        "explanation": "Para encontrar o preço de equilíbrio, igualamos a quantidade de oferta à quantidade de demanda (Q_o = Q_d): -20 + 4P = 46 - 2P 4P + 2P = 46 + 20 6P = 66 P = 11. Logo, o preço de equilíbrio é 11.",
-        "contentHtml": "<strong>Questão 1 (ENEM)</strong><br><br>\n                As curvas de oferta e de demanda de um produto representam, respectivamente, as quantidades que vendedores e consumidores estão dispostos a comercializar em função do preço do produto. Em alguns casos, essas curvas podem ser representadas por retas. Suponha que as quantidades de oferta e de demanda de um produto sejam, respectivamente, representadas pelas equações:<br><br>\n                <div style=\"text-align: center; font-size: 1.1rem; margin-bottom: 15px; font-weight: bold;\">\n                    Qo = - 20 + 4P &nbsp; e &nbsp; Qd = 46 - 2P\n                </div>\n                em que Qo é quantidade de oferta, Qd é a quantidade de demanda e P é o preço do produto. A partir dessas equações, de oferta e de demanda, os economistas encontram o preço de equilíbrio de mercado, ou seja, quando Qo e Qd se igualam. Para a situação descrita, qual o valor do preço de equilíbrio?",
+        "explanation": "Para encontrar o preço de equilíbrio, igualamos a quantidade de oferta à quantidade de demanda (Q o = Q d ): -20 + 4P = 46 - 2P 4P + 2P = 46 + 20 6P = 66 P = 11. Logo, o preço de equilíbrio é 11.",
+        "contentHtml": "<strong>Questão 1 (ENEM)</strong><br><br>\n                As curvas de oferta e de demanda de um produto representam, respectivamente, as quantidades que vendedores e consumidores estão dispostos a comercializar em função do preço do produto. Em alguns casos, essas curvas podem ser representadas por retas. Suponha que as quantidades de oferta e de demanda de um produto sejam, respectivamente, representadas pelas equações:<br><br>\n                <div style=\"text-align: center; font-size: 1.1rem; margin-bottom: 15px; font-weight: bold;\">\n                    Q<sub>o</sub> = -20 + 4P &nbsp; e &nbsp; Q<sub>d</sub> = 46 - 2P\n                </div>\n                em que Q<sub>o</sub> é quantidade de oferta, Q<sub>d</sub> é a quantidade de demanda e P é o preço do produto. A partir dessas equações, de oferta e de demanda, os economistas encontram o preço de equilíbrio de mercado, ou seja, quando Q<sub>o</sub> e Q<sub>d</sub> se igualam. Para a situação descrita, qual o valor do preço de equilíbrio?",
         "optionsHtml": [
           "5.",
           "11.",
@@ -2497,7 +2497,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "23.",
           "33."
         ],
-        "explanationHtml": "Para encontrar o preço de equilíbrio, igualamos a quantidade de oferta à quantidade de demanda (Q_o = Q_d):<br><br>-20 + 4P = 46 - 2P<br>4P + 2P = 46 + 20<br>6P = 66<br>P = 11.<br><br>Logo, o preço de equilíbrio é 11."
+        "explanationHtml": "Para encontrar o preço de equilíbrio, igualamos a quantidade de oferta à quantidade de demanda (Q<sub>o</sub> = Q<sub>d</sub>):<br><br>-20 + 4P = 46 - 2P<br>4P + 2P = 46 + 20<br>6P = 66<br>P = 11.<br><br>Logo, o preço de equilíbrio é 11."
       },
       {
         "id": "u4_t2_q2",
@@ -2533,7 +2533,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         ],
         "correctIndex": 2,
         "explanation": "O gráfico aponta um crescimento linear em um período de 24 anos (de 1983 a 2007). O aumento de espécies foi de 461 - 239 = 222 espécies. A taxa de crescimento anual é de 222 / 24 = 9,25 espécies por ano. De 2007 para 2011 decorrem 4 anos. O incremento será de 4 &times; 9,25 = 37 espécies. Portanto, o total em 2011 será de 461 + 37 = 498 espécies.",
-        "contentHtml": "<strong>Questão 3 (ENEM)</strong><br><br>\n                O gráfico abaixo, obtido a partir de dados do Ministério do Meio Ambiente, mostra o crescimento do número de espécies da fauna brasileira ameaçadas de extinção.<br><br>\n                <img src=\"/imagens/especies%20extincao.jpeg\" alt=\"Gráfico do crescimento de espécies ameaçadas\" class=\"img-center\"><br>\n                Se mantida, pelos próximos anos, a tendência de crescimento mostrada no gráfico, o número de espécies ameaçadas de extinção em 2011 será igual a",
+        "contentHtml": "<strong>Questão 3 (ENEM)</strong><br><br>\n                O gráfico abaixo, obtido a partir de dados do Ministério do Meio Ambiente, mostra o crescimento do número de espécies da fauna brasileira ameaçadas de extinção.<br><br>\n                <img src=\"/imagens/especies extincao.jpeg\" alt=\"Gráfico do crescimento de espécies ameaçadas\" class=\"img-center\"><br>\n                Se mantida, pelos próximos anos, a tendência de crescimento mostrada no gráfico, o número de espécies ameaçadas de extinção em 2011 será igual a",
         "optionsHtml": [
           "465.",
           "493.",
@@ -2577,7 +2577,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         ],
         "correctIndex": 3,
         "explanation": "Analisando o período de previsão linear (2008 a 2030): Em 2008 a população era de 3,3 bilhões e em 2030 a previsão indica 5,0 bilhões. A variação total em 22 anos é de 5,0 - 3,3 = 1,7 bilhão. Para o ano de 2020, passaram-se 12 anos desde 2008. Calculando por proporção linear: Aumento = (1,7 / 22) &times; 12 &asymp; 0,93 bilhão. Somando ao valor inicial de 2008: 3,3 + 0,93 = 4,23 bilhões, que se aproxima de 4,25 bilhões.",
-        "contentHtml": "<strong>Questão 5 (ENEM)</strong><br><br>\n                Uma pesquisa da ONU estima que, já em 2008, pela primeira vez na história das civilizações, a maioria das pessoas viverá na zona urbana. O gráfico a seguir mostra o crescimento da população urbana desde 1950, quando a população era de 700 milhões de pessoas, e apresenta uma previsão para 2030 baseada em crescimento linear no período de 2008 a 2030.<br><br>\n                <img src=\"/imagens/populacao%20urbana.jpeg\" alt=\"Gráfico de crescimento populacional urbano\" class=\"img-center\"><br>\n                <small style=\"color: #718096;\">Almanaque Abril, 2008, p. 128 (adaptado).</small><br><br>\n                De acordo com o gráfico, a população urbana mundial em 2020 corresponderá, aproximadamente, a quantos bilhões de pessoas?",
+        "contentHtml": "<strong>Questão 5 (ENEM)</strong><br><br>\n                Uma pesquisa da ONU estima que, já em 2008, pela primeira vez na história das civilizações, a maioria das pessoas viverá na zona urbana. O gráfico a seguir mostra o crescimento da população urbana desde 1950, quando a população era de 700 milhões de pessoas, e apresenta uma previsão para 2030 baseada em crescimento linear no período de 2008 a 2030.<br><br>\n                <img src=\"/imagens/populacao urbana.jpeg\" alt=\"Gráfico de crescimento populacional urbano\" class=\"img-center\"><br>\n                <small style=\"color: #718096;\">Almanaque Abril, 2008, p. 128 (adaptado).</small><br><br>\n                De acordo com o gráfico, a população urbana mundial em 2020 corresponderá, aproximadamente, a quantos bilhões de pessoas?",
         "optionsHtml": [
           "4,00.",
           "4,10.",
@@ -2598,7 +2598,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "superior a 120 km."
         ],
         "correctIndex": 4,
-        "explanation": "Vamos comparar o custo das locadoras para uma diária em função dos quilômetros rodados (x): • L1(x) = 90 + 0,25x • L2(x) = 100 + 0,20x • L3(x) = 120 Para a Locadora 3 ser mais vantajosa que a Locadora 2 (que é mais barata que a 1 em longas distâncias): 120 100 km. Para a Locadora 3 ser mais barata que a Locadora 1: 120 120 km. Portanto, para ela ser a mais econômica de todas, a quilometragem obrigatoriamente deve ser superior a 120 km.",
+        "explanation": "Vamos comparar o custo das locadoras para uma diária em função dos quilômetros rodados (x): • L1(x) = 90 + 0,25x • L2(x) = 100 + 0,20x • L3(x) = 120 Para a Locadora 3 ser mais vantajosa que a Locadora 2 (que é mais barata que a 1 em longas distâncias): 120 < 100 + 0,20x &rArr; 20 < 0,20x &rArr; x > 100 km. Para a Locadora 3 ser mais barata que a Locadora 1: 120 < 90 + 0,25x &rArr; 30 < 0,25x &rArr; x > 120 km. Portanto, para ela ser a mais econômica de todas, a quilometragem obrigatoriamente deve ser superior a 120 km.",
         "contentHtml": "<strong>Questão 6 (INÉDITA)</strong><br><br>\n                Arrumar a mala, imaginar o lugar, as pessoas que vamos encontrar e as possíveis situações que vamos viver, os abraços de despedida, a expectativa feliz das futuras novidades, tudo isso faz parte da viagem e é prazeroso vivê-lo.<br>\n                Pensando em viajar com sua família, Tarcísio fez uma pesquisa para alugar um veículo em três locadoras e anotou as informações passadas por elas.<br><br>\n                <ul>\n                    <li>Locadora 1: cobra R$ 90,00 de diária mais R$ 0,25 por quilômetro rodado.</li>\n                    <li>Locadora 2: cobra R$ 100,00 de diária mais R$ 0,20 por quilômetro rodado.</li>\n                    <li>Locadora 3: cobra R$ 120,00 de diária sem custo adicional por quilometragem.</li>\n                </ul><br>\n                Para poder utilizar o veículo, a fim de se deslocar entre as cidades que deseja visitar com sua família, Tarcísio optou pela locadora 3, por ser a mais econômica para realizar a viagem.<br>\n                Para que a economia seja possível, Tarcísio deverá percorrer com o veículo alugado uma quilometragem",
         "optionsHtml": [
           "inferior a 100 km.",
@@ -2607,7 +2607,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "exata de 120 km.",
           "superior a 120 km."
         ],
-        "explanationHtml": "Vamos comparar o custo das locadoras para uma diária em função dos quilômetros rodados (x):<br>• L1(x) = 90 + 0,25x<br>• L2(x) = 100 + 0,20x<br>• L3(x) = 120<br><br>Para a Locadora 3 ser mais vantajosa que a Locadora 2 (que é mais barata que a 1 em longas distâncias):<br>120 < 100 + 0,20x &rArr; 20 < 0,20x &rArr; x > 100 km.<br>Para a Locadora 3 ser mais barata que a Locadora 1:<br>120 < 90 + 0,25x &rArr; 30 < 0,25x &rArr; x > 120 km.<br>Portanto, para ela ser a mais econômica de todas, a quilometragem obrigatoriamente deve ser superior a 120 km."
+        "explanationHtml": "Vamos comparar o custo das locadoras para uma diária em função dos quilômetros rodados (x):<br>• L1(x) = 90 + 0,25x<br>• L2(x) = 100 + 0,20x<br>• L3(x) = 120<br><br>Para a Locadora 3 ser mais vantajosa que a Locadora 2 (que é mais barata que a 1 em longas distâncias):<br>120 &lt; 100 + 0,20x &rArr; 20 &lt; 0,20x &rArr; x &gt; 100 km.<br>Para a Locadora 3 ser mais barata que a Locadora 1:<br>120 &lt; 90 + 0,25x &rArr; 30 &lt; 0,25x &rArr; x &gt; 120 km.<br>Portanto, para ela ser a mais econômica de todas, a quilometragem obrigatoriamente deve ser superior a 120 km."
       },
       {
         "id": "u4_t2_q7",
@@ -2643,13 +2643,13 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         ],
         "correctIndex": 1,
         "explanation": "A função Lucro Líquido L(x) é dada por R(x) - C(x): L(x) = 0,7x - (1 + 0,1x) = 0,6x - 1. Esta é uma reta com coeficiente linear igual a -1 (onde cruza o eixo vertical) e coeficiente angular igual a 0,6. Para encontrar a raiz (onde o lucro é zero): 0,6x - 1 = 0 &rArr; x = 1 / 0,6 &asymp; 1,67. O gráfico da alternativa B representa perfeitamente essa reta partindo de -1,0 no eixo vertical.",
-        "contentHtml": "<strong>Questão 8 (ENEM)</strong><br><br>\n                Uma empresa produz jogos pedagógicos para computadores, com custos fixos de R$ 1 000,00 e custos variáveis de R$ 100,00 por unidade de jogo produzida. Desse modo, o custo total para x jogos produzidos é dado por C(x) = 1 + 0,1x (em R$ 1 000,00). A gerência da empresa determina que o preço de venda do produto seja de R$ 700,00. Com isso a receita bruta para x jogos produzidos é dada por R(x) = 0,7x (em R$ 1 000,00). O lucro líquido, obtido pela venda de x unidades de jogos, é calculado pela diferença entre a receita bruta e os custos totais. O gráfico que modela corretamente o lucro líquido dessa empresa, quando são produzidos x jogos, é:<br><br>\n                <p><strong>Imagem indispon?vel:</strong> lucro opcoes.png (n?o encontrada entre os arquivos fornecidos).</p>",
+        "contentHtml": "<strong>Questão 8 (ENEM)</strong><br><br>\n                Uma empresa produz jogos pedagógicos para computadores, com custos fixos de R$ 1 000,00 e custos variáveis de R$ 100,00 por unidade de jogo produzida. Desse modo, o custo total para x jogos produzidos é dado por C(x) = 1 + 0,1x (em R$ 1 000,00). A gerência da empresa determina que o preço de venda do produto seja de R$ 700,00. Com isso a receita bruta para x jogos produzidos é dada por R(x) = 0,7x (em R$ 1 000,00). O lucro líquido, obtido pela venda de x unidades de jogos, é calculado pela diferença entre a receita bruta e os custos totais. O gráfico que modela corretamente o lucro líquido dessa empresa, quando são produzidos x jogos, é:<br><br>",
         "optionsHtml": [
-          "<p><strong>Imagem indispon?vel:</strong> grafico_8a.jpeg (n?o encontrada entre os arquivos fornecidos).</p>",
-          "<p><strong>Imagem indispon?vel:</strong> grafico_8b.jpeg (n?o encontrada entre os arquivos fornecidos).</p>",
-          "<p><strong>Imagem indispon?vel:</strong> grafico_8c.jpeg (n?o encontrada entre os arquivos fornecidos).</p>",
-          "<p><strong>Imagem indispon?vel:</strong> grafico_8d.jpeg (n?o encontrada entre os arquivos fornecidos).</p>",
-          "<p><strong>Imagem indispon?vel:</strong> grafico_8e.jpeg (n?o encontrada entre os arquivos fornecidos).</p>"
+          "<img src='/imagens/grafico_8a.jpeg' alt='Alternativa A' style='max-height: 100px; display: inline-block; vertical-align: middle;'>",
+          "<img src='/imagens/grafico_8b.jpeg' alt='Alternativa B' style='max-height: 100px; display: inline-block; vertical-align: middle;'>",
+          "<img src='/imagens/grafico_8c.jpeg' alt='Alternativa C' style='max-height: 100px; display: inline-block; vertical-align: middle;'>",
+          "<img src='/imagens/grafico_8d.jpeg' alt='Alternativa D' style='max-height: 100px; display: inline-block; vertical-align: middle;'>",
+          "<img src='/imagens/grafico_8e.jpeg' alt='Alternativa E' style='max-height: 100px; display: inline-block; vertical-align: middle;'>"
         ],
         "explanationHtml": "A função Lucro Líquido L(x) é dada por R(x) - C(x):<br>L(x) = 0,7x - (1 + 0,1x) = 0,6x - 1.<br>Esta é uma reta com coeficiente linear igual a -1 (onde cruza o eixo vertical) e coeficiente angular igual a 0,6.<br>Para encontrar a raiz (onde o lucro é zero): 0,6x - 1 = 0 &rArr; x = 1 / 0,6 &asymp; 1,67.<br>O gráfico da alternativa B representa perfeitamente essa reta partindo de -1,0 no eixo vertical."
       },
@@ -2665,7 +2665,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
         ],
         "correctIndex": 1,
         "explanation": "De acordo com o enunciado, a variação entre 2013 e 2015 é linear. Em 2013 a cobertura era 67% e em 2015 caiu para 59%. A queda em dois anos foi de 67% - 59% = 8%. Como o comportamento é linear, a queda anual média no período é de 8% / 2 = 4% ao ano. Logo, para o ano intermédio de 2014, subtrai-se 4% do valor inicial: 67% - 4% = 63%.",
-        "contentHtml": "<strong>Questão 9 (ENEM)</strong><br><br>\n                A raiva é uma doença viral e infecciosa, transmitida por mamíferos. A campanha nacional de vacinação antirrábica tem o objetivo de controlar a circulação do vírus da raiva canina e felina, prevenindo a raiva humana. O gráfico mostra a cobertura (porcentagem de vacinados) da campanha, em cães, nos anos de 2013, 2015 e 2017, no município de Belo Horizonte, em Minas Gerais. Os valores das coberturas dos anos de 2014 e 2016 não estão informados no gráfico e deseja-se estimá-los. Para tal, levou-se em consideração que a variação na cobertura de vacinação da campanha antirrábica, nos períodos de 2013 a 2015 e de 2015 a 2017, deu-se de forma linear.<br><br>\n                <img src=\"/imagens/vacinacao%20raiva.jpeg\" alt=\"Gráfico da cobertura vacinal linear\" class=\"img-center\"><br>\n                <small style=\"color: #718096;\">Disponível em: pni.datasus.gov.br. Acesso em: 5 nov. 2017.</small><br><br>\n                Qual teria sido a cobertura dessa campanha no ano de 2014?",
+        "contentHtml": "<strong>Questão 9 (ENEM)</strong><br><br>\n                A raiva é uma doença viral e infecciosa, transmitida por mamíferos. A campanha nacional de vacinação antirrábica tem o objetivo de controlar a circulação do vírus da raiva canina e felina, prevenindo a raiva humana. O gráfico mostra a cobertura (porcentagem de vacinados) da campanha, em cães, nos anos de 2013, 2015 e 2017, no município de Belo Horizonte, em Minas Gerais. Os valores das coberturas dos anos de 2014 e 2016 não estão informados no gráfico e deseja-se estimá-los. Para tal, levou-se em consideração que a variação na cobertura de vacinação da campanha antirrábica, nos períodos de 2013 a 2015 e de 2015 a 2017, deu-se de forma linear.<br><br>\n                <img src=\"/imagens/vacinacao raiva.jpeg\" alt=\"Gráfico da cobertura vacinal linear\" class=\"img-center\"><br>\n                <small style=\"color: #718096;\">Disponível em: pni.datasus.gov.br. Acesso em: 5 nov. 2017.</small><br><br>\n                Qual teria sido a cobertura dessa campanha no ano de 2014?",
         "optionsHtml": [
           "62,3%.",
           "63,0%.",
@@ -2798,7 +2798,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "60º dia."
         ],
         "correctIndex": 1,
-        "explanation": "Igualamos a função a 1600: -2t² + 120t = 1600 &rArr; -2t² + 120t - 1600 = 0. Dividindo tudo por -2: t² - 60t + 800 = 0. Utilizando Bhaskara ou Soma e Produto, encontramos as raízes t = 20 e t = 40. Como enunciado diz que a dedetização ocorreu no dia em que o número atingiu a marca, considera-se a primeira ocorrência, ou seja, no 20º dia.",
+        "explanation": "Igualamos a função a 1 600: -2t² + 120t = 1 600 &rArr; -2t² + 120t - 1 600 = 0. Dividindo tudo por -2: t² - 60t + 800 = 0. Utilizando Bhaskara ou Soma e Produto, encontramos as raízes t = 20 e t = 40. Como o enunciado diz que a dedetização ocorreu no dia em que o número atingiu a marca, considera-se a primeira ocorrência, ou seja, no 20º dia.",
         "contentHtml": "<strong>Questão 5 (ENEM)</strong><br><br>\n                Para evitar uma epidemia, a Secretaria de Saúde de uma cidade dedetizou todos os bairros, de modo a evitar a proliferação do mosquito da dengue. Sabe-se que o número f de infectados é dado pela função f(t) = -2t² + 120t (em que t é expresso em dia e t = 0 é o dia anterior à primeira infecção) e que tal expressão é válida para os 60 primeiros dias da epidemia.<br><br>\n                A Secretaria de Saúde decidiu que uma segunda dedetização deveria ser feita no dia em que o número de infectados chegasse à marca de 1 600 pessoas, e uma segunda dedetização precisou acontecer.<br>\n                A segunda dedetização começou no",
         "optionsHtml": [
           "19º dia.",
@@ -2807,7 +2807,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "30º dia.",
           "60º dia."
         ],
-        "explanationHtml": "Igualamos a função a 1600: -2t² + 120t = 1600 &rArr; -2t² + 120t - 1600 = 0.<br>Dividindo tudo por -2: t² - 60t + 800 = 0.<br>Utilizando Bhaskara ou Soma e Produto, encontramos as raízes t = 20 e t = 40. Como enunciado diz que a dedetização ocorreu no dia em que o número atingiu a marca, considera-se a primeira ocorrência, ou seja, no 20º dia."
+        "explanationHtml": "Igualamos a função a 1 600: -2t² + 120t = 1 600 &rArr; -2t² + 120t - 1 600 = 0.<br>Dividindo tudo por -2: t² - 60t + 800 = 0.<br>Utilizando Bhaskara ou Soma e Produto, encontramos as raízes t = 20 e t = 40. Como o enunciado diz que a dedetização ocorreu no dia em que o número atingiu a marca, considera-se a primeira ocorrência, ou seja, no 20º dia."
       },
       {
         "id": "u4_t3_q6",
@@ -2820,7 +2820,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "muito alta."
         ],
         "correctIndex": 3,
-        "explanation": "Primeiro determinamos a hora h do vértice que gera o valor máximo: h_v = -b/(2a) = -22 / (2 * -1) = 11h. Substituindo h = 11 na função para achar a temperatura máxima: T(11) = -(11)² + 22(11) - 85 = -121 + 242 - 85 = 36 °C. Analisando a tabela, 36 °C está no intervalo 30 &le; T &le; 43, correspondente à classificação 'alta'.",
+        "explanation": "Primeiro determinamos a hora h do vértice que gera o valor máximo: h v = -b/(2a) = -22 / (2 * -1) = 11 h. Substituindo h = 11 na função para achar a temperatura máxima: T(11) = -(11)² + 22(11) - 85 = -121 + 242 - 85 = 36 °C. Analisando a tabela, 36 °C está no intervalo 30 &le; T &le; 43, correspondente à classificação 'alta'.",
         "contentHtml": "<strong>Questão 6 (ENEM)</strong><br><br>\n                Um estudante está pesquisando o desenvolvimento de certo tipo de bactéria. Para essa pesquisa, ele utiliza uma estufa para armazenar as bactérias. A temperatura no interior dessa estufa, em graus Celsius, é dada pela expressão T(h) = -h² + 22h - 85, em que h representa as horas do dia. Sabe-se que o número de bactérias é o maior possível quando a estufa atinge sua temperatura máxima e, nesse momento, ele deve retirá-las da estufa. A tabela associa intervalos de temperatura, em graus Celsius, com as classificações: muito baixa, baixa, média, alta e muito alta.<br><br>\n                <table style=\"width: 100%; border-collapse: collapse; margin-bottom: 15px; border: 1px solid #edf2f7; font-size: 0.9rem; text-align: center;\">\n                    <thead>\n                        <tr style=\"background-color: #f8fafc; border-bottom: 2px solid #03ad3c;\">\n                            <th style=\"padding: 8px;\">INTERVALOS DE TEMPERATURA (°C)</th>\n                            <th style=\"padding: 8px;\">CLASSIFICAÇÃO</th>\n                        </tr>\n                    </thead>\n                    <tbody>\n                        <tr style=\"border-bottom: 1px solid #e2e8f0;\">\n                            <td style=\"padding: 6px;\">T &lt; 0</td><td>Muito baixa</td>\n                        </tr>\n                        <tr style=\"border-bottom: 1px solid #e2e8f0;\">\n                            <td style=\"padding: 6px;\">0 &le; T &le; 17</td><td>Baixa</td>\n                        </tr>\n                        <tr style=\"border-bottom: 1px solid #e2e8f0;\">\n                            <td style=\"padding: 6px;\">17 &lt; T &lt; 30</td><td>Média</td>\n                        </tr>\n                        <tr style=\"border-bottom: 1px solid #e2e8f0;\">\n                            <td style=\"padding: 6px;\">30 &le; T &le; 43</td><td>Alta</td>\n                        </tr>\n                        <tr>\n                            <td style=\"padding: 6px;\">T &gt; 43</td><td>Muito Alta</td>\n                        </tr>\n                    </tbody>\n                </table>\n                Quando o estudante obtém o maior número possível de bactérias, a temperatura no interior da estufa está classificada como",
         "optionsHtml": [
           "muito baixa.",
@@ -2829,7 +2829,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "alta.",
           "muito alta."
         ],
-        "explanationHtml": "Primeiro determinamos a hora h do vértice que gera o valor máximo: h_v = -b/(2a) = -22 / (2 * -1) = 11h.<br>Substituindo h = 11 na função para achar a temperatura máxima: T(11) = -(11)² + 22(11) - 85 = -121 + 242 - 85 = 36 °C.<br>Analisando a tabela, 36 °C está no intervalo 30 &le; T &le; 43, correspondente à classificação 'alta'."
+        "explanationHtml": "Primeiro determinamos a hora h do vértice que gera o valor máximo: h<sub>v</sub> = -b/(2a) = -22 / (2 * -1) = 11 h.<br>Substituindo h = 11 na função para achar a temperatura máxima: T(11) = -(11)² + 22(11) - 85 = -121 + 242 - 85 = 36 °C.<br>Analisando a tabela, 36 °C está no intervalo 30 &le; T &le; 43, correspondente à classificação 'alta'."
       },
       {
         "id": "u4_t3_q7",
@@ -2842,7 +2842,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "54."
         ],
         "correctIndex": 2,
-        "explanation": "As raízes da parábola no nível do chão (y=0) são: 0 = 9 - x² &rArr; x = &plusmn;3. Portanto, a largura da base é de -3 até 3, totalizando 6 metros. A altura máxima ocorre no vértice (x=0), logo y = 9 metros. A área do retângulo contorno é base * altura = 6 * 9 = 54 m². A área sob a parábola será: (2/3) * 54 = 36 m².",
+        "explanation": "As raízes da parábola no nível do chão (y = 0) são: 0 = 9 - x² &rArr; x = &plusmn;3. Portanto, a largura da base é de -3 até 3, totalizando 6 metros. A altura máxima ocorre no vértice (x = 0), logo y = 9 metros. A área do retângulo de contorno é base * altura = 6 * 9 = 54 m². A área sob a parábola será: (2/3) * 54 = 36 m².",
         "contentHtml": "<strong>Questão 7 (ENEM)</strong><br><br>\n                Um túnel deve ser lacrado com uma tampa de concreto. A seção transversal do túnel e a tampa de concreto têm contornos de um arco de parábola e mesmas dimensões. Para determinar o custo da obra, um engenheiro deve calcular a área sob o arco parabólico em questão. Usando o eixo horizontal no nível do chão e o eixo de simetria da parábola como eixo vertical, obteve a seguinte equação para a parábola:<br>\n                y = 9 - x², sendo x e y medidos em metros.<br><br>\n                Sabe-se que a área sob uma parábola como esta é igual a <div class=\"frac\"><span>2</span><span class=\"nominator\"></span><span>3</span></div> da área do retângulo cujas dimensões são, respectivamente, iguais à base e à altura da entrada do túnel. Qual é a área da parte frontal da tampa de concreto, em metro quadrado?",
         "optionsHtml": [
           "18.",
@@ -2851,11 +2851,11 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "45.",
           "54."
         ],
-        "explanationHtml": "As raízes da parábola no nível do chão (y=0) são: 0 = 9 - x² &rArr; x = &plusmn;3. Portanto, a largura da base é de -3 até 3, totalizando 6 metros. A altura máxima ocorre no vértice (x=0), logo y = 9 metros.<br>A área do retângulo contorno é base * altura = 6 * 9 = 54 m².<br>A área sob a parábola será: (2/3) * 54 = 36 m²."
+        "explanationHtml": "As raízes da parábola no nível do chão (y = 0) são: 0 = 9 - x² &rArr; x = &plusmn;3. Portanto, a largura da base é de -3 até 3, totalizando 6 metros. A altura máxima ocorre no vértice (x = 0), logo y = 9 metros.<br>A área do retângulo de contorno é base * altura = 6 * 9 = 54 m².<br>A área sob a parábola será: (2/3) * 54 = 36 m²."
       },
       {
         "id": "u4_t3_q8",
-        "text": "Questão 8 (ENEM) A Igreja de São Francisco de Assis, obra arquitetônica modernista de Oscar Niemeyer, localizada na Lagoa da Pampulha, em Belo Horizonte, possui abóbadas parabólicas. A seta na Figura 1 ilustra uma das abóbadas na entrada principal da capela. A Figura 2 fornece uma vista frontal desta abóbada, com medidas hipotéticas para simplificar os cálculos. Qual a medida da altura H, em metros, indicado na figura 2?",
+        "text": "Questão 8 (ENEM) A Igreja de São Francisco de Assis, obra arquitetônica modernista de Oscar Niemeyer, localizada na Lagoa da Pampulha, em Belo Horizonte, possui abóbadas parabólicas. A seta na Figura 1 ilustra uma das abóbadas na entrada principal da capela. A Figura 2 fornece uma vista frontal desta abóbada, com medidas hipotéticas para simplificar os cálculos. Qual a medida da altura H, em metros, indicada na figura 2?",
         "options": [
           "16/3.",
           "31/5.",
@@ -2864,8 +2864,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "75/2."
         ],
         "correctIndex": 3,
-        "explanation": "Colocando o vértice da parábola no ponto mais alto (0, H), a equação assume a forma y = ax² + H. A base tem 5m, logo passa por (2.5, 0). A abertura interna tem 4m de largura por 3m de altura, logo suas quinas inferiores tocam a parábola nos pontos (&plusmn;2, 3). Montando o sistema: 1) 0 = a(2,5)² + H &rArr; H = -6,25a 2) 3 = a(2)² + H &rArr; 3 = 4a + H Substituindo H da primeira na segunda: 3 = 4a - 6,25a &rArr; 3 = -2,25a &rArr; a = -3/2,25 = -4/3. Encontrando H: H = -6,25 * (-4/3) = 25/3 metros.",
-        "contentHtml": "<strong>Questão 8 (ENEM)</strong><br><br>\n                A Igreja de São Francisco de Assis, obra arquitetônica modernista de Oscar Niemeyer, localizada na Lagoa da Pampulha, em Belo Horizonte, possui abóbadas parabólicas. A seta na Figura 1 ilustra uma das abóbadas na entrada principal da capela. A Figura 2 fornece uma vista frontal desta abóbada, com medidas hipotéticas para simplificar os cálculos.<br><br>\n                <img src=\"/imagens/igreja.jpeg\" alt=\"Vista frontal da abóbada da capela\" class=\"img-center\"><br>\n                Qual a medida da altura H, em metros, indicado na figura 2?",
+        "explanation": "Colocando o vértice da parábola no ponto mais alto (0, H), a equação assume a forma y = ax² + H. A base tem 5 m, logo passa por (2,5; 0). A abertura interna tem 4 m de largura por 3 m de altura, logo suas quinas inferiores tocam a parábola nos pontos (&plusmn;2, 3). Montando o sistema: 1) 0 = a(2,5)² + H &rArr; H = -6,25a 2) 3 = a(2)² + H &rArr; 3 = 4a + H Substituindo H da primeira na segunda: 3 = 4a - 6,25a &rArr; 3 = -2,25a &rArr; a = -3/2,25 = -4/3. Encontrando H: H = -6,25 * (-4/3) = 25/3 metros.",
+        "contentHtml": "<strong>Questão 8 (ENEM)</strong><br><br>\n                A Igreja de São Francisco de Assis, obra arquitetônica modernista de Oscar Niemeyer, localizada na Lagoa da Pampulha, em Belo Horizonte, possui abóbadas parabólicas. A seta na Figura 1 ilustra uma das abóbadas na entrada principal da capela. A Figura 2 fornece uma vista frontal desta abóbada, com medidas hipotéticas para simplificar os cálculos.<br><br>\n                <img src=\"/imagens/igreja.jpeg\" alt=\"Vista frontal da abóbada da capela\" class=\"img-center\"><br>\n                Qual a medida da altura H, em metros, indicada na figura 2?",
         "optionsHtml": [
           "16/3.",
           "31/5.",
@@ -2873,11 +2873,11 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "25/3.",
           "75/2."
         ],
-        "explanationHtml": "Colocando o vértice da parábola no ponto mais alto (0, H), a equação assume a forma y = ax² + H. A base tem 5m, logo passa por (2.5, 0). A abertura interna tem 4m de largura por 3m de altura, logo suas quinas inferiores tocam a parábola nos pontos (&plusmn;2, 3).<br>Montando o sistema:<br>1) 0 = a(2,5)² + H &rArr; H = -6,25a<br>2) 3 = a(2)² + H &rArr; 3 = 4a + H<br>Substituindo H da primeira na segunda: 3 = 4a - 6,25a &rArr; 3 = -2,25a &rArr; a = -3/2,25 = -4/3.<br>Encontrando H: H = -6,25 * (-4/3) = 25/3 metros."
+        "explanationHtml": "Colocando o vértice da parábola no ponto mais alto (0, H), a equação assume a forma y = ax² + H. A base tem 5 m, logo passa por (2,5; 0). A abertura interna tem 4 m de largura por 3 m de altura, logo suas quinas inferiores tocam a parábola nos pontos (&plusmn;2, 3).<br>Montando o sistema:<br>1) 0 = a(2,5)² + H &rArr; H = -6,25a<br>2) 3 = a(2)² + H &rArr; 3 = 4a + H<br>Substituindo H da primeira na segunda: 3 = 4a - 6,25a &rArr; 3 = -2,25a &rArr; a = -3/2,25 = -4/3.<br>Encontrando H: H = -6,25 * (-4/3) = 25/3 metros."
       },
       {
         "id": "u4_t3_q9",
-        "text": "Questão 9 (ENEM/PPL ADAPTADA) Uma pequena fábrica vende seus bonés em pacotes com quantidades de unidades variáveis. O lucro visto é dado pela expressão L(x) = -x² + 12x - 20, em que x representa a quantidade de bonés contidos no pacote. A empresa pretende fazer um único tipo de empacotamento, obtendo um lucro máximo. Para obter o lucro máximo nas vendas, os pacotes devem conter uma quantidade de bonés igual a",
+        "text": "Questão 9 (ENEM/PPL ADAPTADA) Uma pequena fábrica vende seus bonés em pacotes com quantidades de unidades variáveis. O lucro obtido é dado pela expressão L(x) = -x² + 12x - 20, em que x representa a quantidade de bonés contidos no pacote. A empresa pretende fazer um único tipo de empacotamento, obtendo um lucro máximo. Para obter o lucro máximo nas vendas, os pacotes devem conter uma quantidade de bonés igual a",
         "options": [
           "4.",
           "6.",
@@ -2886,8 +2886,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "14."
         ],
         "correctIndex": 1,
-        "explanation": "Para obter a quantidade de pacotes que maximiza o lucro, calculamos a coordenada x do vértice da parábola (x_v): x_v = -b / (2a) = -12 / (2 * -1) = -12 / -2 = 6 bonés.",
-        "contentHtml": "<strong>Questão 9 (ENEM/PPL ADAPTADA)</strong><br><br>\n                Uma pequena fábrica vende seus bonés em pacotes com quantidades de unidades variáveis. O lucro visto é dado pela expressão L(x) = -x² + 12x - 20, em que x representa a quantidade de bonés contidos no pacote. A empresa pretende fazer um único tipo de empacotamento, obtendo um lucro máximo. Para obter o lucro máximo nas vendas, os pacotes devem conter uma quantidade de bonés igual a",
+        "explanation": "Para obter a quantidade de bonés por pacote que maximiza o lucro, calculamos a coordenada x do vértice da parábola (x v ): x v = -b / (2a) = -12 / (2 * -1) = -12 / -2 = 6 bonés.",
+        "contentHtml": "<strong>Questão 9 (ENEM/PPL ADAPTADA)</strong><br><br>\n                Uma pequena fábrica vende seus bonés em pacotes com quantidades de unidades variáveis. O lucro obtido é dado pela expressão L(x) = -x² + 12x - 20, em que x representa a quantidade de bonés contidos no pacote. A empresa pretende fazer um único tipo de empacotamento, obtendo um lucro máximo. Para obter o lucro máximo nas vendas, os pacotes devem conter uma quantidade de bonés igual a",
         "optionsHtml": [
           "4.",
           "6.",
@@ -2895,7 +2895,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "10.",
           "14."
         ],
-        "explanationHtml": "Para obter a quantidade de pacotes que maximiza o lucro, calculamos a coordenada x do vértice da parábola (x_v):<br>x_v = -b / (2a) = -12 / (2 * -1) = -12 / -2 = 6 bonés."
+        "explanationHtml": "Para obter a quantidade de bonés por pacote que maximiza o lucro, calculamos a coordenada x do vértice da parábola (x<sub>v</sub>):<br>x<sub>v</sub> = -b / (2a) = -12 / (2 * -1) = -12 / -2 = 6 bonés."
       },
       {
         "id": "u4_t3_q10",
@@ -2908,7 +2908,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "6."
         ],
         "correctIndex": 4,
-        "explanation": "Como o vértice V está localizado sobre o eixo x, a ordenada do vértice é nula (y_v = 0), o que implica que o discriminante (&Delta;) é igual a zero. &Delta; = b² - 4ac = 0 &rArr; (-6)² - 4 * (3/2) * C = 0 36 - 6C = 0 &rArr; 6C = 36 &rArr; C = 6 cm.",
+        "explanation": "Como o vértice V está localizado sobre o eixo x, a ordenada do vértice é nula (y v = 0), o que implica que o discriminante (&Delta;) é igual a zero. &Delta; = b² - 4ac = 0 &rArr; (-6)² - 4 * (3/2) * C = 0 36 - 6C = 0 &rArr; 6C = 36 &rArr; C = 6 cm.",
         "contentHtml": "<strong>Questão 10 (ENEM)</strong><br><br>\n                A parte interior de uma taça foi gerada pela rotação de uma parábola em torno de um eixo z, conforme mostra a figura.<br><br>\n                <img src=\"/imagens/taca.jpeg\" alt=\"Representação geométrica da taça\" class=\"img-center\"><br>\n                A função real que expressa a parábola, no plano cartesiano da figura, é dada pela lei f(x) = <div class=\"frac\"><span>3</span><span class=\"nominator\"></span><span>2</span></div>x² - 6x + C, onde C é a medida da altura do líquido contido na taça, em centímetros. Sabe-se que o ponto V, na figura, representa o vértice da parábola, localizado sobre o eixo x.<br><br>\n                Nessas condições, a altura do líquido contido na taça, em centímetros, é",
         "optionsHtml": [
           "1.",
@@ -2917,7 +2917,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "5.",
           "6."
         ],
-        "explanationHtml": "Como o vértice V está localizado sobre o eixo x, a ordenada do vértice é nula (y_v = 0), o que implica que o discriminante (&Delta;) é igual a zero.<br>&Delta; = b² - 4ac = 0 &rArr; (-6)² - 4 * (3/2) * C = 0<br>36 - 6C = 0 &rArr; 6C = 36 &rArr; C = 6 cm."
+        "explanationHtml": "Como o vértice V está localizado sobre o eixo x, a ordenada do vértice é nula (y<sub>v</sub> = 0), o que implica que o discriminante (&Delta;) é igual a zero.<br>&Delta; = b² - 4ac = 0 &rArr; (-6)² - 4 * (3/2) * C = 0<br>36 - 6C = 0 &rArr; 6C = 36 &rArr; C = 6 cm."
       }
     ],
     "topic44": [
@@ -2932,7 +2932,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "exponencial."
         ],
         "correctIndex": 4,
-        "explanation": "Como a população reduz-se pela metade a cada intervalo de tempo fixo (1 hora), a taxa de decrescimento é proporcional ao valor atual da população. Fenômenos em que o valor é multiplicado/dividido por um fator constante a intervalos regulares são modelados por funções exponenciais da forma $P(t) = P_0 \\cdot (0,5)^t$.",
+        "explanation": "Como a população reduz-se pela metade a cada intervalo de tempo fixo (1 hora), a taxa de decrescimento é proporcional ao valor atual da população. Fenômenos em que o valor é multiplicado/dividido por um fator constante a intervalos regulares são modelados por funções exponenciais da forma $P(t) = P_0 cdot (0,5)^t$.",
         "contentHtml": "<strong>Questão 1 (ENEM/PPL)</strong><br><br>\n                Em um experimento, uma cultura de bactérias tem sua população reduzida pela metade a cada hora, devido à ação de um agente bactericida. Neste experimento, o número de bactérias em função do tempo pode ser modelado por uma função do tipo",
         "optionsHtml": [
           "afim.",
@@ -2941,7 +2941,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "logarítmica crescente.",
           "exponencial."
         ],
-        "explanationHtml": "Como a população reduz-se pela metade a cada intervalo de tempo fixo (1 hora), a taxa de decrescimento é proporcional ao valor atual da população. Fenômenos em que o valor é multiplicado/dividido por um fator constante a intervalos regulares são modelados por funções <strong>exponenciais</strong> da forma $P(t) = P_0 \\cdot (0,5)^t$."
+        "explanationHtml": "Como a população reduz-se pela metade a cada intervalo de tempo fixo (1 hora), a taxa de decrescimento é proporcional ao valor atual da população. Fenômenos em que o valor é multiplicado/dividido por um fator constante a intervalos regulares são modelados por funções <strong>exponenciais</strong> da forma $P(t) = P_0 cdot (0,5)^t$."
       },
       {
         "id": "u4_t4_q2",
@@ -2954,16 +2954,16 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           ""
         ],
         "correctIndex": 3,
-        "explanation": "O comportamento das vendas é dividido em duas partes distintas: 1. No primeiro ano ($0 \\le t \\le 1$), o crescimento é linear, representado graficamente por um segmento de linha reta inclinada . 2. No segundo ano ($1 curva com concavidade voltada para cima que cresce de forma acelerada. O gráfico D representa perfeitamente essa transição.",
+        "explanation": "O comportamento das vendas é dividido em duas partes distintas: 1. No primeiro ano ($0 le t le 1$), o crescimento é linear, representado graficamente por um segmento de linha reta inclinada . 2. No segundo ano ($1 < t le 2$), o crescimento torna-se exponencial, representado por uma curva com concavidade voltada para cima que cresce de forma acelerada. O gráfico D representa perfeitamente essa transição.",
         "contentHtml": "<strong>Questão 2 (ENEM)</strong><br><br>\n                Ao abrir um negócio, um microempresário descreveu suas vendas, em milhares de reais (unidade monetária brasileira), durante os dois primeiros anos. No primeiro ano, suas vendas cresceram de modo linear. Posteriormente, ele decidiu investir em propaganda, o que fez suas vendas crescerem de modo exponencial.<br><br>\n                Qual é o gráfico que melhor descreve as vendas em função do tempo?",
         "optionsHtml": [
-          "<p><strong>Imagem indispon?vel:</strong> grafico_2a.jpeg (n?o encontrada entre os arquivos fornecidos).</p>",
-          "<p><strong>Imagem indispon?vel:</strong> grafico_2b.jpeg (n?o encontrada entre os arquivos fornecidos).</p>",
-          "<p><strong>Imagem indispon?vel:</strong> grafico_2c.jpeg (n?o encontrada entre os arquivos fornecidos).</p>",
-          "<p><strong>Imagem indispon?vel:</strong> grafico_2d.jpeg (n?o encontrada entre os arquivos fornecidos).</p>",
-          "<p><strong>Imagem indispon?vel:</strong> grafico_2e.jpeg (n?o encontrada entre os arquivos fornecidos).</p>"
+          "<img src='/imagens/grafico_2a.jpeg' alt='Alternativa A' style='max-height: 100px; display: inline-block; vertical-align: middle;'>",
+          "<img src='/imagens/grafico_2b.jpeg' alt='Alternativa B' style='max-height: 100px; display: inline-block; vertical-align: middle;'>",
+          "<img src='/imagens/grafico_2c.jpeg' alt='Alternativa C' style='max-height: 100px; display: inline-block; vertical-align: middle;'>",
+          "<img src='/imagens/grafico_2d.jpeg' alt='Alternativa D' style='max-height: 100px; display: inline-block; vertical-align: middle;'>",
+          "<img src='/imagens/grafico_2e.jpeg' alt='Alternativa E' style='max-height: 100px; display: inline-block; vertical-align: middle;'>"
         ],
-        "explanationHtml": "O comportamento das vendas é dividido em duas partes distintas:<br>1. No primeiro ano ($0 \\le t \\le 1$), o crescimento é linear, representado graficamente por um segmento de <strong>linha reta inclinada</strong>.<br>2. No segundo ano ($1 < t \\le 2$), o crescimento torna-se exponencial, representado por uma <strong>curva com concavidade voltada para cima</strong> que cresce de forma acelerada. O gráfico D representa perfeitamente essa transição."
+        "explanationHtml": "O comportamento das vendas é dividido em duas partes distintas:<br>1. No primeiro ano ($0 le t le 1$), o crescimento é linear, representado graficamente por um segmento de <strong>linha reta inclinada</strong>.<br>2. No segundo ano ($1 &lt; t le 2$), o crescimento torna-se exponencial, representado por uma <strong>curva com concavidade voltada para cima</strong> que cresce de forma acelerada. O gráfico D representa perfeitamente essa transição."
       },
       {
         "id": "u4_t4_q3",
@@ -2976,8 +2976,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "Y = 2X - 4"
         ],
         "correctIndex": 0,
-        "explanation": "Analisando os valores fornecidos na tabela: • Para $X=1 \\implies Y = 2^1 - 1 = 1$ • Para $X=2 \\implies Y = 2^2 - 1 = 3$ • Para $X=3 \\implies Y = 2^3 - 1 = 7$ • Para $X=4 \\implies Y = 2^4 - 1 = 15$ A lei matemática correspondente que modela o comportamento padrão do jogo é $Y = 2^X - 1$.",
-        "contentHtml": "<strong>Questão 3 (ENEM/PPL)</strong><br><br>\n                A torre de Hanói é um jogo que tem o objetivo de mover todos os discos de uma haste para outra, utilizando o menor número possível de movimento, respeitando-se as regras.<br><br>\n                <img src=\"/imagens/torre%20hanoi.jpeg\" alt=\"Torre de Hanói com 5 discos\" class=\"img-center\"><br>\n                As regras são:<br>\n                1 – um disco maior não pode ser colocado sobre um disco menor;<br>\n                2 – pode-se mover um único disco por vez;<br>\n                3 – um disco deve estar sempre em uma das três hastes ou em movimento.<br><br>\n                <small>Disponível em: www.uime.usp.br. Acesso em: 28 abr. 2010 (adaptado).<br>Disponível em: www.realidadevirtual.com.br. Acesso em: 28 abr. 2010 (adaptado).</small><br><br>\n                Usando a torre de Hanói e baseando-se nas regras do jogo, podemos montar uma tabela entre o número de peças (X) e o número mínimo de movimentos (Y):<br><br>\n                <table style=\"width: 100%; border-collapse: collapse; margin-bottom: 15px; border: 1px solid #edf2f7; text-align: center;\">\n                    <thead>\n                        <tr style=\"background-color: #f8fafc; border-bottom: 2px solid #2d3748;\">\n                            <th style=\"padding: 8px;\">NÚMERO DE PEÇAS</th>\n                            <th style=\"padding: 8px;\">NÚMERO MÍNIMO DE MOVIMENTOS</th>\n                        </tr>\n                    </thead>\n                    <tbody>\n                        <tr style=\"border-bottom: 1px solid #e2e8f0;\">\n                            <td style=\"padding: 6px; border-right: 1px solid #e2e8f0;\">1</td>\n                            <td style=\"padding: 6px;\">1</td>\n                        </tr>\n                        <tr style=\"border-bottom: 1px solid #e2e8f0;\">\n                            <td style=\"padding: 6px; border-right: 1px solid #e2e8f0;\">2</td>\n                            <td style=\"padding: 6px;\">3</td>\n                        </tr>\n                        <tr style=\"border-bottom: 1px solid #e2e8f0;\">\n                            <td style=\"padding: 6px; border-right: 1px solid #e2e8f0;\">3</td>\n                            <td style=\"padding: 6px;\">7</td>\n                        </tr>\n                        <tr>\n                            <td style=\"padding: 6px; border-right: 1px solid #e2e8f0;\">4</td>\n                            <td style=\"padding: 6px;\">15</td>\n                        </tr>\n                    </tbody>\n                </table>\n                A relação entre (X) e (Y) é",
+        "explanation": "Analisando os valores fornecidos na tabela: • Para $X=1 implies Y = 2^1 - 1 = 1$ • Para $X=2 implies Y = 2^2 - 1 = 3$ • Para $X=3 implies Y = 2^3 - 1 = 7$ • Para $X=4 implies Y = 2^4 - 1 = 15$ A lei matemática correspondente que modela o comportamento padrão do jogo é $Y = 2^X - 1$.",
+        "contentHtml": "<strong>Questão 3 (ENEM/PPL)</strong><br><br>\n                A torre de Hanói é um jogo que tem o objetivo de mover todos os discos de uma haste para outra, utilizando o menor número possível de movimento, respeitando-se as regras.<br><br>\n                <img src=\"/imagens/torre hanoi.jpeg\" alt=\"Torre de Hanói com 5 discos\" class=\"img-center\"><br>\n                As regras são:<br>\n                1 – um disco maior não pode ser colocado sobre um disco menor;<br>\n                2 – pode-se mover um único disco por vez;<br>\n                3 – um disco deve estar sempre em uma das três hastes ou em movimento.<br><br>\n                <small>Disponível em: www.uime.usp.br. Acesso em: 28 abr. 2010 (adaptado).<br>Disponível em: www.realidadevirtual.com.br. Acesso em: 28 abr. 2010 (adaptado).</small><br><br>\n                Usando a torre de Hanói e baseando-se nas regras do jogo, podemos montar uma tabela entre o número de peças (X) e o número mínimo de movimentos (Y):<br><br>\n                <table style=\"width: 100%; border-collapse: collapse; margin-bottom: 15px; border: 1px solid #edf2f7; text-align: center;\">\n                    <thead>\n                        <tr style=\"background-color: #f8fafc; border-bottom: 2px solid #2d3748;\">\n                            <th style=\"padding: 8px;\">NÚMERO DE PEÇAS</th>\n                            <th style=\"padding: 8px;\">NÚMERO MÍNIMO DE MOVIMENTOS</th>\n                        </tr>\n                    </thead>\n                    <tbody>\n                        <tr style=\"border-bottom: 1px solid #e2e8f0;\">\n                            <td style=\"padding: 6px; border-right: 1px solid #e2e8f0;\">1</td>\n                            <td style=\"padding: 6px;\">1</td>\n                        </tr>\n                        <tr style=\"border-bottom: 1px solid #e2e8f0;\">\n                            <td style=\"padding: 6px; border-right: 1px solid #e2e8f0;\">2</td>\n                            <td style=\"padding: 6px;\">3</td>\n                        </tr>\n                        <tr style=\"border-bottom: 1px solid #e2e8f0;\">\n                            <td style=\"padding: 6px; border-right: 1px solid #e2e8f0;\">3</td>\n                            <td style=\"padding: 6px;\">7</td>\n                        </tr>\n                        <tr>\n                            <td style=\"padding: 6px; border-right: 1px solid #e2e8f0;\">4</td>\n                            <td style=\"padding: 6px;\">15</td>\n                        </tr>\n                    </tbody>\n                </table>\n                A relação entre (X) e (Y) é",
         "optionsHtml": [
           "Y = 2<sup>X</sup> - 1",
           "Y = 2<sup>X - 1</sup>",
@@ -2985,11 +2985,11 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "Y = 2X - 1",
           "Y = 2X - 4"
         ],
-        "explanationHtml": "Analisando os valores fornecidos na tabela:<br>• Para $X=1 \\implies Y = 2^1 - 1 = 1$<br>• Para $X=2 \\implies Y = 2^2 - 1 = 3$<br>• Para $X=3 \\implies Y = 2^3 - 1 = 7$<br>• Para $X=4 \\implies Y = 2^4 - 1 = 15$<br>A lei matemática correspondente que modela o comportamento padrão do jogo é $Y = 2^X - 1$."
+        "explanationHtml": "Analisando os valores fornecidos na tabela:<br>• Para $X=1 implies Y = 2^1 - 1 = 1$<br>• Para $X=2 implies Y = 2^2 - 1 = 3$<br>• Para $X=3 implies Y = 2^3 - 1 = 7$<br>• Para $X=4 implies Y = 2^4 - 1 = 15$<br>A lei matemática correspondente que modela o comportamento padrão do jogo é $Y = 2^X - 1$."
       },
       {
         "id": "u4_t4_q4",
-        "text": "Questão 4 (ENEM) A duração do efeito de alguns fármacos está relacionada à sua meia-vida, tempo necessário para que a quantidade original do fármaco no organismo se reduza à metade. A cada intervalo de tempo correspondente a uma meia-vida, a quantidade de fármaco existente no organismo no final do intervalo é igual a 50% da quantidade do início desse intervalo. O gráfico acima representa, de forma genérica, o que acontece com a quantidade de fármaco no organismo humano ao longo do tempo. F. D. Fuchs e Cher i. Wannm Pharmacologia Clínica. Rio de Janeiro: Guanabara Koogan, 1992, p.40. A meia-vida do antibiótico Amoxicilina é de 1 hora. Assim, se uma dose desse antibiótico for injetada as 12 h em um paciente, o percentual dessa dose que restará em seu organismo às 13 h 30 min será aproximadamente de",
+        "text": "Questão 4 (ENEM) A duração do efeito de alguns fármacos está relacionada à sua meia-vida, tempo necessário para que a quantidade original do fármaco no organismo se reduza à metade. A cada intervalo de tempo correspondente a uma meia-vida, a quantidade de fármaco existente no organismo no final do intervalo é igual a 50% da quantidade do início desse intervalo. O gráfico acima representa, de forma genérica, o que acontece com a quantidade de fármaco no organismo humano ao longo do tempo. F. D. Fuchs e Cher i. Wannm Pharmacologia Clínica. Rio de Janeiro: Guanabara Koogan, 1992, p.40. A meia-vida do antibiótico Amoxicilina é de 1 hora. Assim, se uma dose desse antibiótico for injetada às 12 h em um paciente, o percentual dessa dose que restará em seu organismo às 13 h 30 min será aproximadamente de",
         "options": [
           "10%.",
           "15%.",
@@ -2998,8 +2998,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "50%."
         ],
         "correctIndex": 3,
-        "explanation": "• O intervalo de tempo de 12 h até 13 h 30 min é de 1h30min, o que equivale a 1,5 horas. • Como a meia-vida é de 1 hora, 1,5 horas equivalem a exatamente 1,5 meias-vidas. • Olhando no gráfico fornecido, localizamos no eixo horizontal (número de meias-vidas) o ponto médio entre 1 e 2, isto é, 1,5. Subindo verticalmente até a curva exponencial e projetando no eixo vertical, o percentual correspondente de fármaco restante se encontra entre 30% e 40%, sendo aproximadamente igual a 35%.",
-        "contentHtml": "<strong>Questão 4 (ENEM)</strong><br><br>\n                A duração do efeito de alguns fármacos está relacionada à sua meia-vida, tempo necessário para que a quantidade original do fármaco no organismo se reduza à metade. A cada intervalo de tempo correspondente a uma meia-vida, a quantidade de fármaco existente no organismo no final do intervalo é igual a 50% da quantidade do início desse intervalo.<br><br>\n                <img src=\"/imagens/farmaco.jpeg\" alt=\"Gráfico de decaimento por meia-vida\" class=\"img-center\"><br>\n                O gráfico acima representa, de forma genérica, o que acontece com a quantidade de fármaco no organismo humano ao longo do tempo.<br><br>\n                <small>F. D. Fuchs e Cher i. Wannm Pharmacologia Clínica. Rio de Janeiro: Guanabara Koogan, 1992, p.40.</small><br><br>\n                A meia-vida do antibiótico Amoxicilina é de 1 hora. Assim, se uma dose desse antibiótico for injetada as 12 h em um paciente, o percentual dessa dose que restará em seu organismo às 13 h 30 min será aproximadamente de",
+        "explanation": "• O intervalo de tempo de 12 h até 13 h 30 min é de 1 h 30 min, o que equivale a 1,5 horas. • Como a meia-vida é de 1 hora, 1,5 horas equivalem a exatamente 1,5 meias-vidas. • Olhando no gráfico fornecido, localizamos no eixo horizontal (número de meias-vidas) o ponto médio entre 1 e 2, isto é, 1,5. Subindo verticalmente até a curva exponencial e projetando no eixo vertical, o percentual correspondente de fármaco restante se encontra entre 30% e 40%, sendo aproximadamente igual a 35%.",
+        "contentHtml": "<strong>Questão 4 (ENEM)</strong><br><br>\n                A duração do efeito de alguns fármacos está relacionada à sua meia-vida, tempo necessário para que a quantidade original do fármaco no organismo se reduza à metade. A cada intervalo de tempo correspondente a uma meia-vida, a quantidade de fármaco existente no organismo no final do intervalo é igual a 50% da quantidade do início desse intervalo.<br><br>\n                <img src=\"/imagens/farmaco.jpeg\" alt=\"Gráfico de decaimento por meia-vida\" class=\"img-center\"><br>\n                O gráfico acima representa, de forma genérica, o que acontece com a quantidade de fármaco no organismo humano ao longo do tempo.<br><br>\n                <small>F. D. Fuchs e Cher i. Wannm Pharmacologia Clínica. Rio de Janeiro: Guanabara Koogan, 1992, p.40.</small><br><br>\n                A meia-vida do antibiótico Amoxicilina é de 1 hora. Assim, se uma dose desse antibiótico for injetada às 12 h em um paciente, o percentual dessa dose que restará em seu organismo às 13 h 30 min será aproximadamente de",
         "optionsHtml": [
           "10%.",
           "15%.",
@@ -3007,7 +3007,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "35%.",
           "50%."
         ],
-        "explanationHtml": "• O intervalo de tempo de 12 h até 13 h 30 min é de 1h30min, o que equivale a 1,5 horas.<br>• Como a meia-vida é de 1 hora, 1,5 horas equivalem a exatamente 1,5 meias-vidas.<br>• Olhando no gráfico fornecido, localizamos no eixo horizontal (número de meias-vidas) o ponto médio entre 1 e 2, isto é, 1,5. Subindo verticalmente até a curva exponencial e projetando no eixo vertical, o percentual correspondente de fármaco restante se encontra entre 30% e 40%, sendo aproximadamente igual a 35%."
+        "explanationHtml": "• O intervalo de tempo de 12 h até 13 h 30 min é de 1 h 30 min, o que equivale a 1,5 horas.<br>• Como a meia-vida é de 1 hora, 1,5 horas equivalem a exatamente 1,5 meias-vidas.<br>• Olhando no gráfico fornecido, localizamos no eixo horizontal (número de meias-vidas) o ponto médio entre 1 e 2, isto é, 1,5. Subindo verticalmente até a curva exponencial e projetando no eixo vertical, o percentual correspondente de fármaco restante se encontra entre 30% e 40%, sendo aproximadamente igual a 35%."
       },
       {
         "id": "u4_t4_q5",
@@ -3020,7 +3020,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "1 909,62."
         ],
         "correctIndex": 4,
-        "explanation": "Para calcular o salário após 2 anos, devemos substituir $t = 2$ na função dada: $s(2) = 1800 \\cdot (1,03)^2$ $s(2) = 1800 \\cdot 1,0609$ $s(2) = 1909,62$ Portanto, o salário será de R$ 1 909,62.",
+        "explanation": "Para calcular o salário após 2 anos, devemos substituir $t = 2$ na função dada: $s(2) = 1800 cdot (1,03)^2$ $s(2) = 1800 cdot 1,0609$ $s(2) = 1909,62$ Portanto, o salário será de R$ 1 909,62.",
         "contentHtml": "<strong>Questão 5 (ENEM)</strong><br><br>\n                O sindicato de trabalhadores de uma empresa sugere que o piso salarial da classe seja de R$ 1 800,00, propondo um aumento percentual fixo por cada ano dedicado ao trabalho. A expressão que corresponde à proposta salarial (s), em função do tempo de serviço (t), em anos, é s(t) = 1 800 · (1,03)<sup>t</sup>. De acordo com a proposta do sindicato, o salário de um profissional dessa empresa com 2 anos de tempo de serviço será, em reais,",
         "optionsHtml": [
           "7 416,00.",
@@ -3029,7 +3029,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "3 708,00.",
           "1 909,62."
         ],
-        "explanationHtml": "Para calcular o salário após 2 anos, devemos substituir $t = 2$ na função dada:<br>$s(2) = 1800 \\cdot (1,03)^2$<br>$s(2) = 1800 \\cdot 1,0609$<br>$s(2) = 1909,62$<br>Portanto, o salário será de R$ 1 909,62."
+        "explanationHtml": "Para calcular o salário após 2 anos, devemos substituir $t = 2$ na função dada:<br>$s(2) = 1800 cdot (1,03)^2$<br>$s(2) = 1800 cdot 1,0609$<br>$s(2) = 1909,62$<br>Portanto, o salário será de R$ 1 909,62."
       },
       {
         "id": "u4_t4_q6",
@@ -3042,7 +3042,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "10,0 minutos."
         ],
         "correctIndex": 2,
-        "explanation": "Queremos descobrir o valor de $t$ para o qual $T = 65$. Substituindo na expressão: $65 = 160 \\cdot 2^{-0,8t} + 25$ $65 - 25 = 160 \\cdot 2^{-0,8t}$ $40 = 160 \\cdot 2^{-0,8t}$ $2^{-0,8t} = \\frac{40}{160} = \\frac{1}{4}$ $2^{-0,8t} = 2^{-2}$ Igualando os expoentes: $-0,8t = -2 \\implies t = \\frac{2}{0,8} = 2,5\\text{ minutos}$.",
+        "explanation": "Queremos descobrir o valor de $t$ para o qual $T = 65$. Substituindo na expressão: $65 = 160 cdot 2^{-0,8t} + 25$ $65 - 25 = 160 cdot 2^{-0,8t}$ $40 = 160 cdot 2^{-0,8t}$ $2^{-0,8t} = rac{40}{160} = rac{1}{4}$ $2^{-0,8t} = 2^{-2}$ Igualando os expoentes: $-0,8t = -2 implies t = rac{2}{0,8} = 2,5 ext{ minutos}$.",
         "contentHtml": "<strong>Questão 6 (UFPR)</strong><br><br>\n                Uma pizza a 185 °C foi retirada de um forno quente. Entretanto, somente quando a temperatura atingir 65 °C será possível segurar um de seus pedaços com as mãos nuas, sem se queimar. Suponha que a temperatura T da pizza, em graus Celsius, possa ser descrita em função do tempo t, em minutos, pela expressão T = 160 · 2<sup>-0,8t</sup> + 25. Qual o tempo necessário para que se possa segurar um pedaço dessa pizza com as mãos nuas, sem se queimar?",
         "optionsHtml": [
           "0,25 minutos.",
@@ -3051,11 +3051,11 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "6,63 minutos.",
           "10,0 minutos."
         ],
-        "explanationHtml": "Queremos descobrir o valor de $t$ para o qual $T = 65$. Substituindo na expressão:<br>$65 = 160 \\cdot 2^{-0,8t} + 25$<br>$65 - 25 = 160 \\cdot 2^{-0,8t}$<br>$40 = 160 \\cdot 2^{-0,8t}$<br>$2^{-0,8t} = \\frac{40}{160} = \\frac{1}{4}$<br>$2^{-0,8t} = 2^{-2}$<br>Igualando os expoentes: $-0,8t = -2 \\implies t = \\frac{2}{0,8} = 2,5\\text{ minutos}$."
+        "explanationHtml": "Queremos descobrir o valor de $t$ para o qual $T = 65$. Substituindo na expressão:<br>$65 = 160 cdot 2^{-0,8t} + 25$<br>$65 - 25 = 160 cdot 2^{-0,8t}$<br>$40 = 160 cdot 2^{-0,8t}$<br>$2^{-0,8t} = \frac{40}{160} = \frac{1}{4}$<br>$2^{-0,8t} = 2^{-2}$<br>Igualando os expoentes: $-0,8t = -2 implies t = \frac{2}{0,8} = 2,5\text{ minutos}$."
       },
       {
         "id": "u4_t4_q7",
-        "text": "Questão 7 (UNIFG) Um pequeno número da bactéria E.Coli , no intestino grosso de uma pessoa, pode desencadear uma séria infecção em poucas horas, pois cada uma delas se reproduz exponencialmente, dividindo-se em duas, a cada meia hora. Admitindo-se que uma infecção se inicie com 100 dessas bactérias e que nenhuma bactéria morre em um intervalo de k horas, então o tamanho da população de E. Coli t horas pós o início da infecção, 0 &le; t &le; k, pode ser determinado através da expressão matemática",
+        "text": "Questão 7 (UNIFG) Um pequeno número da bactéria E.Coli , no intestino grosso de uma pessoa, pode desencadear uma séria infecção em poucas horas, pois cada uma delas se reproduz exponencialmente, dividindo-se em duas, a cada meia hora. Admitindo-se que uma infecção se inicie com 100 dessas bactérias e que nenhuma bactéria morre em um intervalo de k horas, então o tamanho da população de E. Coli t horas após o início da infecção, 0 &le; t &le; k, pode ser determinado através da expressão matemática",
         "options": [
           "P(t) = 100 2t",
           "P(t) = 100 + 2 t",
@@ -3064,8 +3064,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "P(t) = 100 · 2 2t"
         ],
         "correctIndex": 4,
-        "explanation": "• A população inicial $P_0$ é igual a 100. • As bactérias se duplicam (fator de crescimento = 2) a cada meia hora. Isso significa que em 1 hora, ocorrem exatamente dois ciclos de duplicação. • Portanto, em $t$ horas, ocorrerão $2t$ ciclos de divisão celular. A expressão final que modela o crescimento populacional é $P(t) = 100 \\cdot 2^{2t}$.",
-        "contentHtml": "<strong>Questão 7 (UNIFG)</strong><br><br>\n                <img src=\"/imagens/bacteria.jpeg\" alt=\"Microscopia de Escherichia coli\" class=\"img-center\"><br>\n                Um pequeno número da bactéria <em>E.Coli</em>, no intestino grosso de uma pessoa, pode desencadear uma séria infecção em poucas horas, pois cada uma delas se reproduz exponencialmente, dividindo-se em duas, a cada meia hora.<br><br>\n                Admitindo-se que uma infecção se inicie com 100 dessas bactérias e que nenhuma bactéria morre em um intervalo de k horas, então o tamanho da população de <em>E. Coli</em> t horas pós o início da infecção, 0 &le; t &le; k, pode ser determinado através da expressão matemática",
+        "explanation": "• A população inicial $P_0$ é igual a 100. • As bactérias se duplicam (fator de crescimento = 2) a cada meia hora. Isso significa que em 1 hora, ocorrem exatamente dois ciclos de duplicação. • Portanto, em $t$ horas, ocorrerão $2t$ ciclos de divisão celular. A expressão final que modela o crescimento populacional é $P(t) = 100 cdot 2^{2t}$.",
+        "contentHtml": "<strong>Questão 7 (UNIFG)</strong><br><br>\n                <img src=\"/imagens/bacteria.jpeg\" alt=\"Microscopia de Escherichia coli\" class=\"img-center\"><br>\n                Um pequeno número da bactéria <em>E.Coli</em>, no intestino grosso de uma pessoa, pode desencadear uma séria infecção em poucas horas, pois cada uma delas se reproduz exponencialmente, dividindo-se em duas, a cada meia hora.<br><br>\n                Admitindo-se que uma infecção se inicie com 100 dessas bactérias e que nenhuma bactéria morre em um intervalo de k horas, então o tamanho da população de <em>E. Coli</em> t horas após o início da infecção, 0 &le; t &le; k, pode ser determinado através da expressão matemática",
         "optionsHtml": [
           "P(t) = 100<sup>2t</sup>",
           "P(t) = 100 + 2<sup>t</sup>",
@@ -3073,7 +3073,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "P(t) = 100 · 2<sup>t</sup>",
           "P(t) = 100 · 2<sup>2t</sup>"
         ],
-        "explanationHtml": "• A população inicial $P_0$ é igual a 100.<br>• As bactérias se duplicam (fator de crescimento = 2) a cada meia hora. Isso significa que em 1 hora, ocorrem exatamente dois ciclos de duplicação.<br>• Portanto, em $t$ horas, ocorrerão $2t$ ciclos de divisão celular.<br>A expressão final que modela o crescimento populacional é $P(t) = 100 \\cdot 2^{2t}$."
+        "explanationHtml": "• A população inicial $P_0$ é igual a 100.<br>• As bactérias se duplicam (fator de crescimento = 2) a cada meia hora. Isso significa que em 1 hora, ocorrem exatamente dois ciclos de duplicação.<br>• Portanto, em $t$ horas, ocorrerão $2t$ ciclos de divisão celular.<br>A expressão final que modela o crescimento populacional é $P(t) = 100 cdot 2^{2t}$."
       },
       {
         "id": "u4_t4_q8",
@@ -3086,7 +3086,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "2 4 · 10 5"
         ],
         "correctIndex": 4,
-        "explanation": "• População inicial: $10^5$. • O período de duplicação acontece a cada quarto de hora (15 minutos). • O experimento dura 1 hora integral, o que equivale a 4 quartos de hora (4 ciclos completos). • Multiplicando a população por 2 a cada ciclo, teremos ao fim: $10^5 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 2^4 \\cdot 10^5$.",
+        "explanation": "• População inicial: $10^5$. • O período de duplicação acontece a cada quarto de hora (15 minutos). • O experimento dura 1 hora integral, o que equivale a 4 quartos de hora (4 ciclos completos). • Multiplicando a população por 2 a cada ciclo, teremos ao fim: $10^5 cdot 2 cdot 2 cdot 2 cdot 2 = 2^4 cdot 10^5$.",
         "contentHtml": "<strong>Questão 8 (ENEM)</strong><br><br>\n                Pesquisas indicam que o número de bactérias X é duplicado a cada quarto de hora. Um aluno resolveu fazer uma observação para verificar a veracidade dessa afirmação. Ele usou uma população inicial de 10<sup>5</sup> bactérias X e encerrou a observação ao final de uma hora. Suponha que a observação do aluno tenha confirmado que o número de bactérias X se duplica a cada quarto de hora. Após uma hora do início do período de observação desse aluno, o número de bactérias X foi de",
         "optionsHtml": [
           "2<sup>-2</sup> · 10<sup>5</sup>",
@@ -3095,7 +3095,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "2<sup>3</sup> · 10<sup>5</sup>",
           "2<sup>4</sup> · 10<sup>5</sup>"
         ],
-        "explanationHtml": "• População inicial: $10^5$.<br>• O período de duplicação acontece a cada quarto de hora (15 minutos).<br>• O experimento dura 1 hora integral, o que equivale a 4 quartos de hora (4 ciclos completos).<br>• Multiplicando a população por 2 a cada ciclo, teremos ao fim: $10^5 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 2^4 \\cdot 10^5$."
+        "explanationHtml": "• População inicial: $10^5$.<br>• O período de duplicação acontece a cada quarto de hora (15 minutos).<br>• O experimento dura 1 hora integral, o que equivale a 4 quartos de hora (4 ciclos completos).<br>• Multiplicando a população por 2 a cada ciclo, teremos ao fim: $10^5 cdot 2 cdot 2 cdot 2 cdot 2 = 2^4 cdot 10^5$."
       },
       {
         "id": "u4_t4_q9",
@@ -3108,7 +3108,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "triplicada."
         ],
         "correctIndex": 3,
-        "explanation": "• Primeiro convertemos 20 minutos para horas, dividindo por 60: $t = \\frac{20}{60} = \\frac{1}{3}\\text{ hora}$. • Substituindo $t = \\frac{1}{3}$ na lei de formação da função: $P(\\frac{1}{3}) = 40 \\cdot 2^{3 \\cdot (1/3)} = 40 \\cdot 2^1 = 80\\text{ mil}$. • Como a população inicial era de 40 mil e passou para 80 mil, ela foi duplicada .",
+        "explanation": "• Primeiro convertemos 20 minutos para horas, dividindo por 60: $t = rac{20}{60} = rac{1}{3} ext{ hora}$. • Substituindo $t = rac{1}{3}$ na lei de formação da função: $P( rac{1}{3}) = 40 cdot 2^{3 cdot (1/3)} = 40 cdot 2^1 = 80 ext{ mil}$. • Como a população inicial era de 40 mil e passou para 80 mil, ela foi duplicada .",
         "contentHtml": "<strong>Questão 9 (ENEM)</strong><br><br>\n                O governo de uma cidade está preocupado com a possível epidemia de uma doença infectocontagiosa causada por bactéria. Para decidir que medidas tomar, deve calcular a velocidade de reprodução da bactéria. Em experiências laboratoriais de uma cultura bacteriana, inicialmente com 40 mil unidades, obteve-se a fórmula para a população:<br>\n                <div style=\"text-align: center; margin: 15px 0; font-weight: bold; font-size: 1.1rem;\">P(t) = 40 · 2<sup>3t</sup></div>\n                Em que t é o tempo, em hora, e P(t) é a população, em milhares de bactérias.<br>\n                Em relação à quantidade inicial de bactérias, após 20 minutos, a população será",
         "optionsHtml": [
           "reduzida a um terço.",
@@ -3117,11 +3117,11 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "duplicada.",
           "triplicada."
         ],
-        "explanationHtml": "• Primeiro convertemos 20 minutos para horas, dividindo por 60: $t = \\frac{20}{60} = \\frac{1}{3}\\text{ hora}$.<br>• Substituindo $t = \\frac{1}{3}$ na lei de formação da função:<br>$P(\\frac{1}{3}) = 40 \\cdot 2^{3 \\cdot (1/3)} = 40 \\cdot 2^1 = 80\\text{ mil}$.<br>• Como a população inicial era de 40 mil e passou para 80 mil, ela foi <strong>duplicada</strong>."
+        "explanationHtml": "• Primeiro convertemos 20 minutos para horas, dividindo por 60: $t = \frac{20}{60} = \frac{1}{3}\text{ hora}$.<br>• Substituindo $t = \frac{1}{3}$ na lei de formação da função:<br>$P(\frac{1}{3}) = 40 cdot 2^{3 cdot (1/3)} = 40 cdot 2^1 = 80\text{ mil}$.<br>• Como a população inicial era de 40 mil e passou para 80 mil, ela foi <strong>duplicada</strong>."
       },
       {
         "id": "u4_t4_q10",
-        "text": "Questão 10 (ENEM) O acréscimo de tecnologias no sistema produtivo industrial tem por objetivo reduzir custos e aumentar a produtividade. No primeiro ano de funcionamento, uma indústria fabricou 8 000 unidades de um determinado produto. No ano seguinte, investiu em tecnologia adquirindo novas máquinas e aumentou a produção em 50%. Estima-se que esse aumento percentual se repita nos próximos anos, garantindo um crescimento anual de 50%. Considere P a quantidade anual de produtos fabricados no ano t de funcionamento da indústria. Se a estimativa for alcançada, qual é a expressão que determina o número de unidades produzidas P em função de t para t &le; 1?",
+        "text": "Questão 10 (ENEM) O acréscimo de tecnologias no sistema produtivo industrial tem por objetivo reduzir custos e aumentar a produtividade. No primeiro ano de funcionamento, uma indústria fabricou 8 000 unidades de um determinado produto. No ano seguinte, investiu em tecnologia adquirindo novas máquinas e aumentou a produção em 50%. Estima-se que esse aumento percentual se repita nos próximos anos, garantindo um crescimento anual de 50%. Considere P a quantidade anual de produtos fabricados no ano t de funcionamento da indústria. Se a estimativa for alcançada, qual é a expressão que determina o número de unidades produzidas P em função de t para t &ge; 1?",
         "options": [
           "P(t) = 0,5 · t -1 + 8 000",
           "P(t) = 50 · t -1 + 8 000",
@@ -3130,8 +3130,8 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "P(t) = 8 000 · (1,5) t-1"
         ],
         "correctIndex": 4,
-        "explanation": "Este cenário configura-se matematicamente como uma progressão geométrica (PG) ou crescimento exponencial: • Ano $t=1$: $P(1) = 8000$ • Ano $t=2$: $P(2) = 8000 \\cdot (1 + 0,5) = 8000 \\cdot (1,5)$ • Ano $t=3$: $P(3) = 8000 \\cdot (1,5)^2$ Generalizando para o ano $t$, o fator multiplicador acumulado terá expoente $(t-1)$, resultando na função $P(t) = 8000 \\cdot (1,5)^{t-1}$.",
-        "contentHtml": "<strong>Questão 10 (ENEM)</strong><br><br>\n                O acréscimo de tecnologias no sistema produtivo industrial tem por objetivo reduzir custos e aumentar a produtividade. No primeiro ano de funcionamento, uma indústria fabricou 8 000 unidades de um determinado produto. No ano seguinte, investiu em tecnologia adquirindo novas máquinas e aumentou a produção em 50%. Estima-se que esse aumento percentual se repita nos próximos anos, garantindo um crescimento anual de 50%. Considere P a quantidade anual de produtos fabricados no ano t de funcionamento da indústria.<br>\n                Se a estimativa for alcançada, qual é a expressão que determina o número de unidades produzidas P em função de t para t &le; 1?",
+        "explanation": "Este cenário configura-se matematicamente como uma progressão geométrica (PG) ou crescimento exponencial: • Ano $t=1$: $P(1) = 8000$ • Ano $t=2$: $P(2) = 8000 cdot (1 + 0,5) = 8000 cdot (1,5)$ • Ano $t=3$: $P(3) = 8000 cdot (1,5)^2$ Generalizando para o ano $t$, o fator multiplicador acumulado terá expoente $(t-1)$, resultando na função $P(t) = 8000 cdot (1,5)^{t-1}$.",
+        "contentHtml": "<strong>Questão 10 (ENEM)</strong><br><br>\n                O acréscimo de tecnologias no sistema produtivo industrial tem por objetivo reduzir custos e aumentar a produtividade. No primeiro ano de funcionamento, uma indústria fabricou 8 000 unidades de um determinado produto. No ano seguinte, investiu em tecnologia adquirindo novas máquinas e aumentou a produção em 50%. Estima-se que esse aumento percentual se repita nos próximos anos, garantindo um crescimento anual de 50%. Considere P a quantidade anual de produtos fabricados no ano t de funcionamento da indústria.<br>\n                Se a estimativa for alcançada, qual é a expressão que determina o número de unidades produzidas P em função de t para t &ge; 1?",
         "optionsHtml": [
           "P(t) = 0,5 · t<sup>-1</sup> + 8 000",
           "P(t) = 50 · t<sup>-1</sup> + 8 000",
@@ -3139,7 +3139,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "P(t) = 8 000 · (0,5)<sup>t-1</sup>",
           "P(t) = 8 000 · (1,5)<sup>t-1</sup>"
         ],
-        "explanationHtml": "Este cenário configura-se matematicamente como uma progressão geométrica (PG) ou crescimento exponencial:<br>• Ano $t=1$: $P(1) = 8000$<br>• Ano $t=2$: $P(2) = 8000 \\cdot (1 + 0,5) = 8000 \\cdot (1,5)$<br>• Ano $t=3$: $P(3) = 8000 \\cdot (1,5)^2$<br>Generalizando para o ano $t$, o fator multiplicador acumulado terá expoente $(t-1)$, resultando na função $P(t) = 8000 \\cdot (1,5)^{t-1}$."
+        "explanationHtml": "Este cenário configura-se matematicamente como uma progressão geométrica (PG) ou crescimento exponencial:<br>• Ano $t=1$: $P(1) = 8000$<br>• Ano $t=2$: $P(2) = 8000 cdot (1 + 0,5) = 8000 cdot (1,5)$<br>• Ano $t=3$: $P(3) = 8000 cdot (1,5)^2$<br>Generalizando para o ano $t$, o fator multiplicador acumulado terá expoente $(t-1)$, resultando na função $P(t) = 8000 cdot (1,5)^{t-1}$."
       }
     ]
   }
