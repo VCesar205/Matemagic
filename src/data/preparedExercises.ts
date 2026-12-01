@@ -2039,7 +2039,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "1 500 < x < 3 000.",
           "2 250 < x < 3 000."
         ],
-        "correctIndex": 4,
+        "correctIndex": 2,
         "explanation": "Para o guindaste (15 m = 1.500 cm): 1.500/1 ≤ x ≤ 1.500/0,5 → 1.500 ≤ x ≤ 3.000. Para a esteira (90 m = 9.000 cm): x < 9.000/4 → x < 2.250. Intercalando as duas condições para que ambas sejam satisfeitas ao mesmo tempo: 1.500 ≤ x < 2.250.",
         "contentHtml": "<strong>Questão 10 (ENEM)</strong><br><br>\n                Uma empresa de comunicação tem a tarefa de elaborar um material publicitário de um estaleiro para divulgar um novo navio, equipado com um guindaste de 15 m de altura e uma esteira de 90 m de comprimento. No desenho desse navio, a representação do guindaste deve ter sua altura entre 0,5 cm e 1 cm, enquanto a esteira deve apresentar comprimento superior a 4 cm. Todo o desenho deverá ser feito em uma escala 1 : x. Os valores possíveis para x são, apenas",
         "optionsHtml": [
