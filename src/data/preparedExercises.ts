@@ -1863,7 +1863,7 @@ export const PREPARED_EXERCISES_BY_UNIT: Record<string, Record<string, Question[
           "20",
           "40"
         ],
-        "correctIndex": 3,
+        "correctIndex": 4,
         "explanation": "Contando os segmentos na malha quadriculada da Casa até a Escola, temos 16 segmentos de 1 cm, totalizando 16 cm no desenho. Pela escala, 16 cm × 25.000 = 400.000 cm = 4 km por trajeto simples. Como ele fez ida e volta durante 5 dias, são 10 trajetos: 4 km × 10 = 40 km.",
         "contentHtml": "<strong>Questão 2 (ENEM)</strong><br><br>\n                A Secretaria de Saúde de um município avalia um programa que disponibiliza, para cada aluno de uma escola municipal, uma bicicleta, que deve ser usada no trajeto de ida e volta, entre sua casa e a escola. Na fase de implantação do programa, o aluno que morava mais distante da escola realizou sempre o mesmo trajeto, representado na figura, na escala 1 : 25 000, por um período de cinco dias.<br><br>\n                <img src=\"/imagens/malha.jpeg\" class=\"img-center\" alt=\"Malha do trajeto\">\n                Quantos quilômetros esse aluno percorreu na fase de implantação do programa?",
         "optionsHtml": [
